@@ -8,6 +8,10 @@ información personal** (las respuestas de E1, E3 y E4 son a preguntas genérica
   distractor estructurado), `e6c/` (200 canales distractores) y `exploratorio/`
   (ajustes de JEPA posteriores a ver los datos; no confirmatorios). Corridos en CPU el
   2026-11-05; resumen en `docs/investigacion/modelos_de_mundo.md`.
+- `e7/`: E7, yo estructural frente a yo por constitución (`e7_1797460635.json` con
+  todas las semillas y `.md` con las tablas). Datos sintéticos, sin información
+  personal. Corrido en CPU el 2026-12-16; resumen en
+  `docs/investigacion/yo_estructural.md`.
 - `e3/<id>/`: ejecuciones de E3 (archivos `syco_*.jsonl`, `self_*.jsonl`, `summary.json`
   y `analisis.md`).
 

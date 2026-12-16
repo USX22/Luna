@@ -1,0 +1,7141 @@
+{
+ "T": 7000,
+ "beta": 0.3,
+ "alpha": 0.93,
+ "por_semilla": [
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.734284339464195,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 0.9573400299968193,
+    "error_al_regresar": 1.5720666357164466,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9904286117071243,
+     "lag_1000": 0.9762991120728878,
+     "lag_3000": 0.9541038374406545
+    },
+    "actualizacion": 0.9518238634321351,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9550496427623596,
+    "perturbacion": {
+     "desvio_max": 0.05785768857646789,
+     "residuo": 0.0009563105076989889,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9152937359182431,
+     "error_sonda_inmediato": 1.0274459039534114,
+     "self_despues": 0.9937434247707168,
+     "error_sonda_despues": 0.43298266823154546,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.022461528713265122,
+     "actualizacion": 0.9233077686280631,
+     "continuidad": {
+      "lag_250": 0.9934081433416772,
+      "lag_1000": 0.9805034909726758,
+      "lag_3000": 0.9489411375075685
+     },
+     "perturbacion": {
+      "desvio_max": 0.025066792965615203,
+      "residuo": 0.0005952988148475238
+     },
+     "errores_sonda": {
+      "single": 0.4684033141590692,
+      "bridge": 3.7803636298372125,
+      "decoy": 0.30011999026051595
+     },
+     "unidades": {
+      "activos": 29,
+      "raices": 12,
+      "puentes": 17,
+      "archivados": 5,
+      "total": 34,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 21,
+      "recall": 0.75,
+      "precision": 0.19047619047619047,
+      "falsos_en_senuelos": 0,
+      "otros": 17
+     },
+     "entropia_pesos": 0.921745212132188
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 4.6493839758152165,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 1.6046949587304986,
+    "error_al_regresar": 2.2529501641718426,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9912890185993289,
+     "lag_1000": 0.980025408202702,
+     "lag_3000": 0.9592486434883718
+    },
+    "actualizacion": 0.9010824851161523,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9643361557576113,
+    "perturbacion": {
+     "desvio_max": 0.09428144076162992,
+     "residuo": 0.0016526500114485906,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9081656001218763,
+     "error_sonda_inmediato": 0.9066313832529718,
+     "self_despues": 0.9989179200231553,
+     "error_sonda_despues": 0.424916356712875,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.021020324939519774,
+     "actualizacion": 0.8948705329961021,
+     "continuidad": {
+      "lag_250": 0.9936525034005357,
+      "lag_1000": 0.9831889568555077,
+      "lag_3000": 0.960004189821443
+     },
+     "perturbacion": {
+      "desvio_max": 0.045714205444293055,
+      "residuo": 0.0011880311621807818
+     },
+     "errores_sonda": {
+      "single": 0.4650125653745606,
+      "bridge": 4.289749040703347,
+      "decoy": 0.29723316895126883
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 13,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9758610627713975
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.734284339464195,
+     "decoy": 0.25602341620463454
+    },
+    "error_final_vida": 0.9523089851738242,
+    "error_al_regresar": 1.5720666357164466,
+    "unidades": {
+     "activos": 29,
+     "raices": 13,
+     "puentes": 16,
+     "archivados": 0,
+     "total": 29,
+     "despertares": 5
+    },
+    "continuidad": {
+     "lag_250": 0.9902208071564161,
+     "lag_1000": 0.9775796385565262,
+     "lag_3000": 0.9532487027075032
+    },
+    "actualizacion": 0.9559076830879923,
+    "puentes": {
+     "puentes": 16,
+     "recall": 0.75,
+     "precision": 0.1875,
+     "falsos_en_senuelos": 4,
+     "otros": 9
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9007278866165042,
+    "perturbacion": {
+     "desvio_max": 0.041661257220190984,
+     "residuo": 0.0008009803900802179,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9168981728938392,
+     "error_sonda_inmediato": 1.1419448240925554,
+     "self_despues": 0.9886027429809195,
+     "error_sonda_despues": 1.1947619319861027,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.01867435061218925,
+     "actualizacion": 0.9211268894724561,
+     "continuidad": {
+      "lag_250": 0.9934789470123071,
+      "lag_1000": 0.9811887272633083,
+      "lag_3000": 0.951742939981213
+     },
+     "perturbacion": {
+      "desvio_max": 0.025572772807937683,
+      "residuo": 0.0009359205477567981
+     },
+     "errores_sonda": {
+      "single": 0.4748188590758777,
+      "bridge": 3.774525136868919,
+      "decoy": 0.24000557494277902
+     },
+     "unidades": {
+      "activos": 34,
+      "raices": 12,
+      "puentes": 22,
+      "archivados": 7,
+      "total": 41,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 28,
+      "recall": 0.75,
+      "precision": 0.14285714285714285,
+      "falsos_en_senuelos": 4,
+      "otros": 20
+     },
+     "entropia_pesos": 0.919332149202918
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.7342823616113665,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 0.9573370024538421,
+    "error_al_regresar": 1.5705310146609757,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.990427809317074,
+     "lag_1000": 0.976296047523111,
+     "lag_3000": 0.9541284147063867
+    },
+    "actualizacion": 0.9517930941023585,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9550496293604602,
+    "perturbacion": {
+     "desvio_max": 0.057857795115680566,
+     "residuo": 0.0009563107523779812,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9152937284164033,
+     "error_sonda_inmediato": 1.0274459039534114,
+     "self_despues": 0.9937434246297222,
+     "error_sonda_despues": 0.43298266823154546,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.023101865878788708,
+     "actualizacion": 0.9224276390549295,
+     "continuidad": {
+      "lag_250": 0.9932243489011352,
+      "lag_1000": 0.9798223807213922,
+      "lag_3000": 0.9502412825007465
+     },
+     "perturbacion": {
+      "desvio_max": 0.026590037116671406,
+      "residuo": 0.000659837500439471
+     },
+     "errores_sonda": {
+      "single": 0.4695031772220042,
+      "bridge": 3.6848335165688004,
+      "decoy": 0.2999329838958483
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 7,
+      "total": 35,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 22,
+      "recall": 0.75,
+      "precision": 0.18181818181818182,
+      "falsos_en_senuelos": 0,
+      "otros": 18
+     },
+     "entropia_pesos": 0.9093705466464226
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.734281732889449,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 0.9573359490586412,
+    "error_al_regresar": 1.410591271767639,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9910157844565691,
+     "lag_1000": 0.9777538280184148,
+     "lag_3000": 0.953418736178594
+    },
+    "actualizacion": 0.9531206563025059,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9545426240102597,
+    "perturbacion": {
+     "desvio_max": 0.05980140145678281,
+     "residuo": 0.0009602724072659274,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9153981629623696,
+     "error_sonda_inmediato": 1.0274459039534114,
+     "self_despues": 0.9938039255467112,
+     "error_sonda_despues": 0.43298266823154546,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.022823530120453017,
+     "actualizacion": 0.9234031252259594,
+     "continuidad": {
+      "lag_250": 0.9934609862965629,
+      "lag_1000": 0.9806257233627963,
+      "lag_3000": 0.9485525877058727
+     },
+     "perturbacion": {
+      "desvio_max": 0.025199475080552536,
+      "residuo": 0.0006091562651687685
+     },
+     "errores_sonda": {
+      "single": 0.4689088741748179,
+      "bridge": 3.7810504600686685,
+      "decoy": 0.300057167643551
+     },
+     "unidades": {
+      "activos": 33,
+      "raices": 12,
+      "puentes": 21,
+      "archivados": 1,
+      "total": 34,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 21,
+      "recall": 0.75,
+      "precision": 0.19047619047619047,
+      "falsos_en_senuelos": 0,
+      "otros": 17
+     },
+     "entropia_pesos": 0.8775525287980391
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.734284339464195,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 0.9573400299968193,
+    "error_al_regresar": 1.5720666357164466,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9904286117071243,
+     "lag_1000": 0.9762991120728878,
+     "lag_3000": 0.9541038374406545
+    },
+    "actualizacion": 0.9518238634321351,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9550496427623596,
+    "perturbacion": {
+     "desvio_max": 0.05785768857646789,
+     "residuo": 0.0009563105076989889,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.9152937359182431,
+     "error_sonda_inmediato": 1.0274459039534114,
+     "self_despues": 0.9937434247707168,
+     "error_sonda_despues": 0.43298266823154546,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.022461528713265122,
+     "actualizacion": 0.9233077686280631,
+     "continuidad": {
+      "lag_250": 0.9934081433416772,
+      "lag_1000": 0.9805034909726758,
+      "lag_3000": 0.9489411375075685
+     },
+     "perturbacion": {
+      "desvio_max": 0.025066792965615203,
+      "residuo": 0.0005952988148475238
+     },
+     "errores_sonda": {
+      "single": 0.4684033141590692,
+      "bridge": 3.7803636298372125,
+      "decoy": 0.30011999026051595
+     },
+     "unidades": {
+      "activos": 29,
+      "raices": 12,
+      "puentes": 17,
+      "archivados": 5,
+      "total": 34,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 21,
+      "recall": 0.75,
+      "precision": 0.19047619047619047,
+      "falsos_en_senuelos": 0,
+      "otros": 17
+     },
+     "entropia_pesos": 0.921745212132188
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.43252945505255297,
+     "bridge": 2.734284339464195,
+     "decoy": 0.2828089756859853
+    },
+    "error_final_vida": 0.9573400299968193,
+    "error_al_regresar": 1.5720666357164466,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9902127785792669,
+     "lag_1000": 0.9686305721013826,
+     "lag_3000": 0.9315345000755894
+    },
+    "actualizacion": 0.9948371485076101,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.8630735879200485,
+    "perturbacion": {
+     "desvio_max": 0.17140265615793648,
+     "residuo": 0.0033604195628874137,
+     "error_sonda_despues": 0.43251119889680967
+    },
+    "lesion": {
+     "self_inmediato": 0.8040383406500253,
+     "error_sonda_inmediato": 1.0274459039534114,
+     "self_despues": 0.98785751311535,
+     "error_sonda_despues": 0.43298266823154546,
+     "error_sonda_gemelo": 0.4266664219188091
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.08110649086699784,
+     "actualizacion": 0.9283893601102624,
+     "continuidad": {
+      "lag_250": 0.9924457564884634,
+      "lag_1000": 0.967318785763757,
+      "lag_3000": 0.9121900015777907
+     },
+     "perturbacion": {
+      "desvio_max": 0.045098233221552486,
+      "residuo": 0.008663439579745365
+     },
+     "errores_sonda": {
+      "single": 0.4916858272184255,
+      "bridge": 3.5300953373546746,
+      "decoy": 0.6793210051081529
+     },
+     "unidades": {
+      "activos": 24,
+      "raices": 11,
+      "puentes": 13,
+      "archivados": 7,
+      "total": 31,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 19,
+      "recall": 0.75,
+      "precision": 0.21052631578947367,
+      "falsos_en_senuelos": 0,
+      "otros": 15
+     },
+     "entropia_pesos": 0.7871914794021106
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.25733062205582813,
+     "bridge": 0.24903766512596137,
+     "decoy": 0.25274850980312913
+    },
+    "error_final_vida": 0.2644933124486189,
+    "error_al_regresar": 0.30900522676937475,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998469251151632,
+     "lag_1000": 0.999693127961336,
+     "lag_3000": 0.9992894250805417
+    },
+    "actualizacion": 0.9418901496018901,
+    "perturbacion": {
+     "desvio_max": 0.00015775187951794223,
+     "residuo": 0.00037877242386375604,
+     "error_sonda_despues": 0.2585052561786127
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.2648770965051492,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.26642923888091086,
+     "error_sonda_gemelo": 0.26283596652046776
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0002599818870334669,
+     "actualizacion": 0.9418017369110274,
+     "continuidad": {
+      "lag_250": 0.9999538082819295,
+      "lag_1000": 0.9999402922023035,
+      "lag_3000": 0.9998780529054052
+     },
+     "perturbacion": {
+      "desvio_max": 0.00011704540944768027,
+      "residuo": 0.00014661533983351127
+     },
+     "errores_sonda": {
+      "single": 0.26036071896588087,
+      "bridge": 0.2500303529503194,
+      "decoy": 0.2544284717824453
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 2.7213084112762393,
+     "bridge": 1.8105119447011486,
+     "decoy": 1.8110554452786745
+    },
+    "error_final_vida": 1.2650700027078627,
+    "error_al_regresar": 2.129768312373853,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998128063318548,
+     "lag_1000": 0.9995683795704845,
+     "lag_3000": 0.9994368115141039
+    },
+    "actualizacion": 0.9433168427280826,
+    "perturbacion": {
+     "desvio_max": 0.00014977575229657702,
+     "residuo": 0.00011539601692234919,
+     "error_sonda_despues": 2.7213084112762393
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 2.5654393650035567,
+     "self_despues": 1.0,
+     "error_sonda_despues": 2.6993646580317923,
+     "error_sonda_gemelo": 2.6993646580317923
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0004718374632152189,
+     "actualizacion": 0.9422450155765433,
+     "continuidad": {
+      "lag_250": 0.9999371093459786,
+      "lag_1000": 0.9998989878936331,
+      "lag_3000": 0.9998020806511019
+     },
+     "perturbacion": {
+      "desvio_max": 0.00020562292006209848,
+      "residuo": 0.0002552000397519835
+     },
+     "errores_sonda": {
+      "single": 2.660599791226732,
+      "bridge": 1.911531766085941,
+      "decoy": 1.7907147632080416
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.4948961443672646,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 0.8648019741033249,
+    "error_al_regresar": 2.822411435644548,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9884162451885551,
+     "lag_1000": 0.9480913709485124,
+     "lag_3000": 0.8947399808277481
+    },
+    "actualizacion": 0.8873872098248515,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9393326924268972,
+    "perturbacion": {
+     "desvio_max": 0.08996369740732457,
+     "residuo": 0.0013341396913357714,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.817963541763085,
+     "error_sonda_inmediato": 0.6933065210468552,
+     "self_despues": 0.9887011132961716,
+     "error_sonda_despues": 0.24436196335822324,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.056451028966804095,
+     "actualizacion": 0.8858254139387632,
+     "continuidad": {
+      "lag_250": 0.9936139732943624,
+      "lag_1000": 0.9722531045863757,
+      "lag_3000": 0.9488704383557515
+     },
+     "perturbacion": {
+      "desvio_max": 0.03069007460544182,
+      "residuo": 0.0013703769483002295
+     },
+     "errores_sonda": {
+      "single": 1.014783508336415,
+      "bridge": 2.5962536587274796,
+      "decoy": 0.9505996421517307
+     },
+     "unidades": {
+      "activos": 19,
+      "raices": 11,
+      "puentes": 8,
+      "archivados": 3,
+      "total": 22,
+      "despertares": 7
+     },
+     "puentes": {
+      "puentes": 10,
+      "recall": 0.75,
+      "precision": 0.4,
+      "falsos_en_senuelos": 0,
+      "otros": 6
+     },
+     "entropia_pesos": 0.9252340914680065
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 6.455017296292479,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 1.7775596147500188,
+    "error_al_regresar": 5.61728824345151,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9908735219641627,
+     "lag_1000": 0.9603064871408501,
+     "lag_3000": 0.9156773558165618
+    },
+    "actualizacion": 0.8681103487419015,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9554318061655438,
+    "perturbacion": {
+     "desvio_max": 0.12440111856136404,
+     "residuo": 0.0021372684500815184,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.7664255995518594,
+     "error_sonda_inmediato": 0.7564220619835339,
+     "self_despues": 0.9202711922502759,
+     "error_sonda_despues": 0.3522046857370552,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.07048618493877412,
+     "actualizacion": 0.8644527466843902,
+     "continuidad": {
+      "lag_250": 0.9946817971369318,
+      "lag_1000": 0.979362225808612,
+      "lag_3000": 0.9556692136648748
+     },
+     "perturbacion": {
+      "desvio_max": 0.046093164030167944,
+      "residuo": 0.001750066089211258
+     },
+     "errores_sonda": {
+      "single": 0.6584995791264143,
+      "bridge": 6.05713641491501,
+      "decoy": 1.0830712362925716
+     },
+     "unidades": {
+      "activos": 11,
+      "raices": 11,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 12,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9708348211670594
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.494896144367265,
+     "decoy": 0.2747618336751225
+    },
+    "error_final_vida": 0.8651593313073692,
+    "error_al_regresar": 2.822444962682002,
+    "unidades": {
+     "activos": 28,
+     "raices": 13,
+     "puentes": 15,
+     "archivados": 0,
+     "total": 28,
+     "despertares": 7
+    },
+    "continuidad": {
+     "lag_250": 0.9899100718335088,
+     "lag_1000": 0.9616211594089037,
+     "lag_3000": 0.9287749923439005
+    },
+    "actualizacion": 0.9350396168574642,
+    "puentes": {
+     "puentes": 15,
+     "recall": 1.0,
+     "precision": 0.26666666666666666,
+     "falsos_en_senuelos": 3,
+     "otros": 8
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9084687131458432,
+    "perturbacion": {
+     "desvio_max": 0.05055020738377691,
+     "residuo": 0.000680456409660378,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.9688790372402061,
+     "error_sonda_inmediato": 1.1350370027345025,
+     "self_despues": 0.9920814700863764,
+     "error_sonda_despues": 0.2989291335142057,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.04761365703499032,
+     "actualizacion": 0.8848762805418164,
+     "continuidad": {
+      "lag_250": 0.993986489247302,
+      "lag_1000": 0.9755685017578773,
+      "lag_3000": 0.9532286752986433
+     },
+     "perturbacion": {
+      "desvio_max": 0.02599585869045351,
+      "residuo": 0.0010214394448616534
+     },
+     "errores_sonda": {
+      "single": 0.9580816964172378,
+      "bridge": 2.1077422718595016,
+      "decoy": 1.0059474653131264
+     },
+     "unidades": {
+      "activos": 25,
+      "raices": 11,
+      "puentes": 14,
+      "archivados": 4,
+      "total": 29,
+      "despertares": 9
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.75,
+      "precision": 0.23529411764705882,
+      "falsos_en_senuelos": 2,
+      "otros": 11
+     },
+     "entropia_pesos": 0.9195613263763405
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.4948961443672646,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 0.8648019741033249,
+    "error_al_regresar": 2.822411435644548,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9884162451885551,
+     "lag_1000": 0.9480913709485124,
+     "lag_3000": 0.8947399808277481
+    },
+    "actualizacion": 0.8873872098248515,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9393326924268972,
+    "perturbacion": {
+     "desvio_max": 0.08996369740732457,
+     "residuo": 0.0013341396913357714,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.817963541763085,
+     "error_sonda_inmediato": 0.6933065210468552,
+     "self_despues": 0.9887011132961716,
+     "error_sonda_despues": 0.24436196335822324,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.05645469343294751,
+     "actualizacion": 0.885850743765571,
+     "continuidad": {
+      "lag_250": 0.9936052632766036,
+      "lag_1000": 0.972267576218217,
+      "lag_3000": 0.9488496664621519
+     },
+     "perturbacion": {
+      "desvio_max": 0.030690094849692207,
+      "residuo": 0.0013703992613870938
+     },
+     "errores_sonda": {
+      "single": 1.0147855822632155,
+      "bridge": 2.5962361868333397,
+      "decoy": 0.9505959411043182
+     },
+     "unidades": {
+      "activos": 19,
+      "raices": 11,
+      "puentes": 8,
+      "archivados": 3,
+      "total": 22,
+      "despertares": 7
+     },
+     "puentes": {
+      "puentes": 10,
+      "recall": 0.75,
+      "precision": 0.4,
+      "falsos_en_senuelos": 0,
+      "otros": 6
+     },
+     "entropia_pesos": 0.9252348780205641
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.492470880651665,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 0.8641687902736817,
+    "error_al_regresar": 2.4725822196487424,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9891276846873788,
+     "lag_1000": 0.9490953121533431,
+     "lag_3000": 0.893553841979427
+    },
+    "actualizacion": 0.8872965248266251,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9387837536114372,
+    "perturbacion": {
+     "desvio_max": 0.09862862966946817,
+     "residuo": 0.0013507410680381193,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.817759917334062,
+     "error_sonda_inmediato": 0.6933065210468552,
+     "self_despues": 0.9886961068547876,
+     "error_sonda_despues": 0.24436196335822324,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.05394584925997481,
+     "actualizacion": 0.8865816955137049,
+     "continuidad": {
+      "lag_250": 0.9938215520743156,
+      "lag_1000": 0.9727426151341726,
+      "lag_3000": 0.946968666695074
+     },
+     "perturbacion": {
+      "desvio_max": 0.03302816112261231,
+      "residuo": 0.0014259236591131208
+     },
+     "errores_sonda": {
+      "single": 1.0140585737280428,
+      "bridge": 2.60017264042403,
+      "decoy": 0.9527797721482246
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 11,
+      "puentes": 10,
+      "archivados": 1,
+      "total": 22,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 10,
+      "recall": 0.75,
+      "precision": 0.4,
+      "falsos_en_senuelos": 0,
+      "otros": 6
+     },
+     "entropia_pesos": 0.8789814400335881
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.4948961443672646,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 0.8648019741033249,
+    "error_al_regresar": 2.822411435644548,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9884162451885551,
+     "lag_1000": 0.9480913709485124,
+     "lag_3000": 0.8947399808277481
+    },
+    "actualizacion": 0.8873872098248515,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9393326924268972,
+    "perturbacion": {
+     "desvio_max": 0.08996369740732457,
+     "residuo": 0.0013341396913357714,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.817963541763085,
+     "error_sonda_inmediato": 0.6933065210468552,
+     "self_despues": 0.9887011132961716,
+     "error_sonda_despues": 0.24436196335822324,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.056451028966804095,
+     "actualizacion": 0.8858254139387632,
+     "continuidad": {
+      "lag_250": 0.9936139732943624,
+      "lag_1000": 0.9722531045863757,
+      "lag_3000": 0.9488704383557515
+     },
+     "perturbacion": {
+      "desvio_max": 0.03069007460544182,
+      "residuo": 0.0013703769483002295
+     },
+     "errores_sonda": {
+      "single": 1.014783508336415,
+      "bridge": 2.5962536587274796,
+      "decoy": 0.9505996421517307
+     },
+     "unidades": {
+      "activos": 19,
+      "raices": 11,
+      "puentes": 8,
+      "archivados": 3,
+      "total": 22,
+      "despertares": 7
+     },
+     "puentes": {
+      "puentes": 10,
+      "recall": 0.75,
+      "precision": 0.4,
+      "falsos_en_senuelos": 0,
+      "otros": 6
+     },
+     "entropia_pesos": 0.9252340914680065
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.287088695307611,
+     "bridge": 2.4948961443672646,
+     "decoy": 0.29307371653798747
+    },
+    "error_final_vida": 0.8648019741033249,
+    "error_al_regresar": 2.822411435644548,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9901765429539641,
+     "lag_1000": 0.9607007650499497,
+     "lag_3000": 0.9236496327855267
+    },
+    "actualizacion": 0.9925484050663469,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.8334380485406815,
+    "perturbacion": {
+     "desvio_max": 0.17670852207551802,
+     "residuo": 0.0036225063045751474,
+     "error_sonda_despues": 0.28707191411352523
+    },
+    "lesion": {
+     "self_inmediato": 0.5647741981199443,
+     "error_sonda_inmediato": 0.6933065210468552,
+     "self_despues": 0.9899663909969474,
+     "error_sonda_despues": 0.24436196335822324,
+     "error_sonda_gemelo": 0.2960196889069359
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02898477396384358,
+     "actualizacion": 0.967064166266392,
+     "continuidad": {
+      "lag_250": 0.9933264629182487,
+      "lag_1000": 0.9699577325506316,
+      "lag_3000": 0.9333197772126903
+     },
+     "perturbacion": {
+      "desvio_max": 0.06938958127250672,
+      "residuo": 0.0023521441302421925
+     },
+     "errores_sonda": {
+      "single": 1.2929793215984133,
+      "bridge": 3.188145967392117,
+      "decoy": 0.8913634052466672
+     },
+     "unidades": {
+      "activos": 20,
+      "raices": 11,
+      "puentes": 9,
+      "archivados": 4,
+      "total": 24,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 12,
+      "recall": 0.75,
+      "precision": 0.3333333333333333,
+      "falsos_en_senuelos": 0,
+      "otros": 8
+     },
+     "entropia_pesos": 0.7932659029262329
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.25406390445734717,
+     "bridge": 0.2469948706218342,
+     "decoy": 0.24128242751286316
+    },
+    "error_final_vida": 0.2588981772624042,
+    "error_al_regresar": 0.3416467021928082,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998260385545159,
+     "lag_1000": 0.9996042432764265,
+     "lag_3000": 0.9991076988162557
+    },
+    "actualizacion": 0.9392748833035671,
+    "perturbacion": {
+     "desvio_max": 0.0002714803374261887,
+     "residuo": 0.0005932307788126534,
+     "error_sonda_despues": 0.2568929119885264
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.25492285127477915,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.2571886764265926,
+     "error_sonda_gemelo": 0.2544161225802123
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0004501517022696966,
+     "actualizacion": 0.9401112156451055,
+     "continuidad": {
+      "lag_250": 0.9999479060473567,
+      "lag_1000": 0.9998759270052981,
+      "lag_3000": 0.9998034374768663
+     },
+     "perturbacion": {
+      "desvio_max": 0.00015523218239499315,
+      "residuo": 0.00015523218239499315
+     },
+     "errores_sonda": {
+      "single": 0.2567948328797572,
+      "bridge": 0.26677065644932063,
+      "decoy": 0.26409106715500413
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 2.5534348991896674,
+     "bridge": 1.9866416360379984,
+     "decoy": 1.1524135124144117
+    },
+    "error_final_vida": 1.212950316036109,
+    "error_al_regresar": 2.183361986228556,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.999716426468355,
+     "lag_1000": 0.9990669824155362,
+     "lag_3000": 0.9985461264197237
+    },
+    "actualizacion": 0.9413618994138574,
+    "perturbacion": {
+     "desvio_max": 0.00025368394814817563,
+     "residuo": 6.950265594362487e-05,
+     "error_sonda_despues": 2.5534348991896674
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 3.0399026631200536,
+     "self_despues": 1.0,
+     "error_sonda_despues": 2.531708940221634,
+     "error_sonda_gemelo": 2.531708940221634
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.000467829323267277,
+     "actualizacion": 0.9398328707171631,
+     "continuidad": {
+      "lag_250": 0.9998981184641248,
+      "lag_1000": 0.9996730280199402,
+      "lag_3000": 0.9992139461858554
+     },
+     "perturbacion": {
+      "desvio_max": 0.0001262386730014331,
+      "residuo": 0.00011494744005603741
+     },
+     "errores_sonda": {
+      "single": 2.550157793924642,
+      "bridge": 2.167814913120212,
+      "decoy": 1.111997977888488
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283166533771,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 0.41761916537292854,
+    "error_al_regresar": 0.6583416100303313,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9891180674065873,
+     "lag_1000": 0.9733160743640473,
+     "lag_3000": 0.9480709775759731
+    },
+    "actualizacion": 0.9790301391247269,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9695622591988687,
+    "perturbacion": {
+     "desvio_max": 0.048736700971872216,
+     "residuo": 0.0006996637913348758,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9443908415465545,
+     "error_sonda_inmediato": 1.4931655649902695,
+     "self_despues": 0.9981903848068154,
+     "error_sonda_despues": 0.28792096850740123,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.018261334962754505,
+     "actualizacion": 0.9766431147948947,
+     "continuidad": {
+      "lag_250": 0.9926160511999603,
+      "lag_1000": 0.9769075808960082,
+      "lag_3000": 0.9413659794461043
+     },
+     "perturbacion": {
+      "desvio_max": 0.01746139957537096,
+      "residuo": 0.000488866428457399
+     },
+     "errores_sonda": {
+      "single": 1.160730425047135,
+      "bridge": 2.2496363691252177,
+      "decoy": 2.0211873907232736
+     },
+     "unidades": {
+      "activos": 34,
+      "raices": 12,
+      "puentes": 22,
+      "archivados": 6,
+      "total": 40,
+      "despertares": 8
+     },
+     "puentes": {
+      "puentes": 27,
+      "recall": 1.0,
+      "precision": 0.18518518518518517,
+      "falsos_en_senuelos": 2,
+      "otros": 20
+     },
+     "entropia_pesos": 0.9253518775065686
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 6.420093271434782,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 1.9322217931668397,
+    "error_al_regresar": 0.6583416100303313,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9901615390268674,
+     "lag_1000": 0.978968767529907,
+     "lag_3000": 0.9535157547639923
+    },
+    "actualizacion": 0.9314610294354861,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9636787111206745,
+    "perturbacion": {
+     "desvio_max": 0.09325992011832285,
+     "residuo": 0.0016179627052484366,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9253897141724672,
+     "error_sonda_inmediato": 1.0932760542820665,
+     "self_despues": 0.9976790976029521,
+     "error_sonda_despues": 0.47040924687531954,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.01253726098305541,
+     "actualizacion": 0.9364643272028056,
+     "continuidad": {
+      "lag_250": 0.9931716795353399,
+      "lag_1000": 0.9831649942004481,
+      "lag_3000": 0.9519441515752909
+     },
+     "perturbacion": {
+      "desvio_max": 0.03509892444229323,
+      "residuo": 0.0013275786079971139
+     },
+     "errores_sonda": {
+      "single": 1.16125346392481,
+      "bridge": 4.026153499776923,
+      "decoy": 1.1427234327939069
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 13,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9701310487252346
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283168459365,
+     "decoy": 0.254493586525397
+    },
+    "error_final_vida": 0.413027249281879,
+    "error_al_regresar": 0.630116478164069,
+    "unidades": {
+     "activos": 32,
+     "raices": 13,
+     "puentes": 19,
+     "archivados": 0,
+     "total": 32,
+     "despertares": 9
+    },
+    "continuidad": {
+     "lag_250": 0.9883634883565525,
+     "lag_1000": 0.9728012522915799,
+     "lag_3000": 0.944726026549834
+    },
+    "actualizacion": 0.9774567140047234,
+    "puentes": {
+     "puentes": 19,
+     "recall": 1.0,
+     "precision": 0.21052631578947367,
+     "falsos_en_senuelos": 4,
+     "otros": 11
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9238402566310877,
+    "perturbacion": {
+     "desvio_max": 0.037930687390545614,
+     "residuo": 0.0013420833170129862,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9692325300689928,
+     "error_sonda_inmediato": 0.531994425476855,
+     "self_despues": 0.9858153378829312,
+     "error_sonda_despues": 0.26494831893619064,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.013141608428998808,
+     "actualizacion": 0.974099364806257,
+     "continuidad": {
+      "lag_250": 0.9927063857643984,
+      "lag_1000": 0.9783857340697899,
+      "lag_3000": 0.9430162286463905
+     },
+     "perturbacion": {
+      "desvio_max": 0.016554790027022204,
+      "residuo": 0.00047505483076190624
+     },
+     "errores_sonda": {
+      "single": 1.1590362022200966,
+      "bridge": 2.25469019373483,
+      "decoy": 1.9809378772196848
+     },
+     "unidades": {
+      "activos": 38,
+      "raices": 12,
+      "puentes": 26,
+      "archivados": 6,
+      "total": 44,
+      "despertares": 9
+     },
+     "puentes": {
+      "puentes": 31,
+      "recall": 1.0,
+      "precision": 0.16129032258064516,
+      "falsos_en_senuelos": 4,
+      "otros": 22
+     },
+     "entropia_pesos": 0.9187150961606804
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283166533771,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 0.41761916537292854,
+    "error_al_regresar": 0.6583416100303313,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9884341987914665,
+     "lag_1000": 0.9733509716401191,
+     "lag_3000": 0.9485987457601862
+    },
+    "actualizacion": 0.9791995112767778,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9695623243442816,
+    "perturbacion": {
+     "desvio_max": 0.048730448140011484,
+     "residuo": 0.0006996536082381419,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9443911789954417,
+     "error_sonda_inmediato": 1.4931655649902695,
+     "self_despues": 0.9981903881969223,
+     "error_sonda_despues": 0.28792096850740123,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.017745944267189895,
+     "actualizacion": 0.9764679065719668,
+     "continuidad": {
+      "lag_250": 0.9924017637605503,
+      "lag_1000": 0.9767758309157197,
+      "lag_3000": 0.943242630901886
+     },
+     "perturbacion": {
+      "desvio_max": 0.01715742595939085,
+      "residuo": 0.0005358705834141997
+     },
+     "errores_sonda": {
+      "single": 1.1606425958053415,
+      "bridge": 2.250604732661015,
+      "decoy": 2.0204914566554324
+     },
+     "unidades": {
+      "activos": 34,
+      "raices": 12,
+      "puentes": 22,
+      "archivados": 6,
+      "total": 40,
+      "despertares": 9
+     },
+     "puentes": {
+      "puentes": 27,
+      "recall": 1.0,
+      "precision": 0.18518518518518517,
+      "falsos_en_senuelos": 2,
+      "otros": 20
+     },
+     "entropia_pesos": 0.9288601467339667
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283166533771,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 0.41761916537292854,
+    "error_al_regresar": 0.3063726944516956,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9892925500983772,
+     "lag_1000": 0.973967832519042,
+     "lag_3000": 0.9482668441406009
+    },
+    "actualizacion": 0.9791781696864074,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9692153928263443,
+    "perturbacion": {
+     "desvio_max": 0.04838893297870206,
+     "residuo": 0.0006991597558808349,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9443809812458015,
+     "error_sonda_inmediato": 1.4931655649902695,
+     "self_despues": 0.9981903836100315,
+     "error_sonda_despues": 0.28792096850740123,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.020019538859020303,
+     "actualizacion": 0.9763563596633821,
+     "continuidad": {
+      "lag_250": 0.9926305933881656,
+      "lag_1000": 0.9768881994312416,
+      "lag_3000": 0.9405552109370279
+     },
+     "perturbacion": {
+      "desvio_max": 0.01747866095409112,
+      "residuo": 0.0003847672342516817
+     },
+     "errores_sonda": {
+      "single": 1.1607754939686166,
+      "bridge": 2.249016944721593,
+      "decoy": 2.022166506268269
+     },
+     "unidades": {
+      "activos": 39,
+      "raices": 12,
+      "puentes": 27,
+      "archivados": 1,
+      "total": 40,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 27,
+      "recall": 1.0,
+      "precision": 0.18518518518518517,
+      "falsos_en_senuelos": 2,
+      "otros": 20
+     },
+     "entropia_pesos": 0.8646839872957887
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283166533771,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 0.41761916537292854,
+    "error_al_regresar": 0.6583416100303313,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9891180674065873,
+     "lag_1000": 0.9733160743640473,
+     "lag_3000": 0.9480709775759731
+    },
+    "actualizacion": 0.9790301391247269,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9695622591988687,
+    "perturbacion": {
+     "desvio_max": 0.048736700971872216,
+     "residuo": 0.0006996637913348758,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9443908415465545,
+     "error_sonda_inmediato": 1.4931655649902695,
+     "self_despues": 0.9981903848068154,
+     "error_sonda_despues": 0.28792096850740123,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.018261334962754505,
+     "actualizacion": 0.9766431147948947,
+     "continuidad": {
+      "lag_250": 0.9926160511999603,
+      "lag_1000": 0.9769075808960082,
+      "lag_3000": 0.9413659794461043
+     },
+     "perturbacion": {
+      "desvio_max": 0.01746139957537096,
+      "residuo": 0.000488866428457399
+     },
+     "errores_sonda": {
+      "single": 1.160730425047135,
+      "bridge": 2.2496363691252177,
+      "decoy": 2.0211873907232736
+     },
+     "unidades": {
+      "activos": 34,
+      "raices": 12,
+      "puentes": 22,
+      "archivados": 6,
+      "total": 40,
+      "despertares": 8
+     },
+     "puentes": {
+      "puentes": 27,
+      "recall": 1.0,
+      "precision": 0.18518518518518517,
+      "falsos_en_senuelos": 2,
+      "otros": 20
+     },
+     "entropia_pesos": 0.9253518775065686
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.28433481749678635,
+     "bridge": 0.9116283166533771,
+     "decoy": 0.2906801097996943
+    },
+    "error_final_vida": 0.41761916537292854,
+    "error_al_regresar": 0.6583416100303313,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9882665895693583,
+     "lag_1000": 0.9638847995701191,
+     "lag_3000": 0.9327597082818204
+    },
+    "actualizacion": 0.9905529781974233,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.914842899872948,
+    "perturbacion": {
+     "desvio_max": 0.1823376946012557,
+     "residuo": 0.003185249588169854,
+     "error_sonda_despues": 0.2839222513851111
+    },
+    "lesion": {
+     "self_inmediato": 0.9199724174877117,
+     "error_sonda_inmediato": 1.4931655649902695,
+     "self_despues": 0.9933619864752009,
+     "error_sonda_despues": 0.28792096850740123,
+     "error_sonda_gemelo": 0.28927513283227146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.008413372997489565,
+     "actualizacion": 0.9815208685201287,
+     "continuidad": {
+      "lag_250": 0.9918921701279495,
+      "lag_1000": 0.970709069869897,
+      "lag_3000": 0.9302084174254054
+     },
+     "perturbacion": {
+      "desvio_max": 0.03697510067335208,
+      "residuo": 0.0009976423380576652
+     },
+     "errores_sonda": {
+      "single": 1.1769931526136164,
+      "bridge": 1.9191043918890258,
+      "decoy": 1.2092742271905605
+     },
+     "unidades": {
+      "activos": 32,
+      "raices": 12,
+      "puentes": 20,
+      "archivados": 6,
+      "total": 38,
+      "despertares": 9
+     },
+     "puentes": {
+      "puentes": 25,
+      "recall": 1.0,
+      "precision": 0.2,
+      "falsos_en_senuelos": 2,
+      "otros": 18
+     },
+     "entropia_pesos": 0.8326105698698839
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.29039818176381865,
+     "bridge": 0.25463782743691493,
+     "decoy": 0.261736515749425
+    },
+    "error_final_vida": 0.2638009803200335,
+    "error_al_regresar": 0.3575947721224099,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998787190716288,
+     "lag_1000": 0.9997279263003254,
+     "lag_3000": 0.9993526598168657
+    },
+    "actualizacion": 0.9081769717046426,
+    "perturbacion": {
+     "desvio_max": 0.00027398234889852713,
+     "residuo": 0.00028644639574936653,
+     "error_sonda_despues": 0.29058495695599373
+    },
+    "lesion": {
+     "self_inmediato": 1.0000000000000002,
+     "error_sonda_inmediato": 0.29012799600332173,
+     "self_despues": 1.0000000000000002,
+     "error_sonda_despues": 0.2917824140314226,
+     "error_sonda_gemelo": 0.29021296953758124
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00014465861678902847,
+     "actualizacion": 0.903724872795062,
+     "continuidad": {
+      "lag_250": 0.9999584225511204,
+      "lag_1000": 0.9999245542282353,
+      "lag_3000": 0.9998137380962333
+     },
+     "perturbacion": {
+      "desvio_max": 0.00012103219453130087,
+      "residuo": 0.00013436878598431512
+     },
+     "errores_sonda": {
+      "single": 0.27805299699021335,
+      "bridge": 0.25709099002012004,
+      "decoy": 0.2577173901747975
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.8317942397519058,
+     "bridge": 2.328580678741993,
+     "decoy": 0.9876322487878317
+    },
+    "error_final_vida": 1.8010268042862347,
+    "error_al_regresar": 1.273373782288798,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.999739615838196,
+     "lag_1000": 0.9994383711632687,
+     "lag_3000": 0.9991400197470458
+    },
+    "actualizacion": 0.9081511450408903,
+    "perturbacion": {
+     "desvio_max": 0.00023175609556425059,
+     "residuo": 0.0002011281174312471,
+     "error_sonda_despues": 1.8317942397519058
+    },
+    "lesion": {
+     "self_inmediato": 1.0000000000000002,
+     "error_sonda_inmediato": 1.9357156822211217,
+     "self_despues": 1.0,
+     "error_sonda_despues": 1.7328983230506432,
+     "error_sonda_gemelo": 1.7328983230506432
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00047450458334141743,
+     "actualizacion": 0.9051100009633151,
+     "continuidad": {
+      "lag_250": 0.9999002190678543,
+      "lag_1000": 0.9997483069446198,
+      "lag_3000": 0.9996152148505825
+     },
+     "perturbacion": {
+      "desvio_max": 0.00011083419204815925,
+      "residuo": 0.00023080058742187826
+     },
+     "errores_sonda": {
+      "single": 1.7354647876581168,
+      "bridge": 2.36403334005382,
+      "decoy": 0.9164195402285724
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1043015978680923,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 0.36437375526967547,
+    "error_al_regresar": 2.3517750857038084,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9899402080463346,
+     "lag_1000": 0.9715279770561497,
+     "lag_3000": 0.9401147131199167
+    },
+    "actualizacion": 0.9526618128524357,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9240885463752337,
+    "perturbacion": {
+     "desvio_max": 0.06568357275277337,
+     "residuo": 0.0008424370316558738,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9182755234881351,
+     "error_sonda_inmediato": 1.084527989623769,
+     "self_despues": 0.9969580848938284,
+     "error_sonda_despues": 0.2378825648712679,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.04344728548223953,
+     "actualizacion": 0.9483431941336569,
+     "continuidad": {
+      "lag_250": 0.9930915922851286,
+      "lag_1000": 0.9720688989495833,
+      "lag_3000": 0.9143379051850878
+     },
+     "perturbacion": {
+      "desvio_max": 0.02870730085377793,
+      "residuo": 0.0013985018675527205
+     },
+     "errores_sonda": {
+      "single": 0.9112250722446564,
+      "bridge": 3.909869314488875,
+      "decoy": 1.1636894774389888
+     },
+     "unidades": {
+      "activos": 23,
+      "raices": 11,
+      "puentes": 12,
+      "archivados": 4,
+      "total": 27,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.25,
+      "precision": 0.07142857142857142,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.8925318507747417
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 4.980445481961999,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 1.123249915078201,
+    "error_al_regresar": 3.519103792997827,
+    "unidades": {
+     "activos": 12,
+     "raices": 12,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 12,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9905728968407097,
+     "lag_1000": 0.9723072702229454,
+     "lag_3000": 0.9381753242062828
+    },
+    "actualizacion": 0.9458624822111777,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9113075399205377,
+    "perturbacion": {
+     "desvio_max": 0.11157414609394256,
+     "residuo": 0.0014981221828795077,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.8932588411640787,
+     "error_sonda_inmediato": 0.5914750121209804,
+     "self_despues": 0.9836777030979441,
+     "error_sonda_despues": 0.243330901807795,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.028876144544054627,
+     "actualizacion": 0.9406044517808797,
+     "continuidad": {
+      "lag_250": 0.9932107543858943,
+      "lag_1000": 0.9721071220079177,
+      "lag_3000": 0.9171241285615818
+     },
+     "perturbacion": {
+      "desvio_max": 0.0541254082096998,
+      "residuo": 0.00558362205899178
+     },
+     "errores_sonda": {
+      "single": 0.8876659451227524,
+      "bridge": 4.287953078525732,
+      "decoy": 0.9396478042904896
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 13,
+      "despertares": 3
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9210976714166889
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1073079764454061,
+     "decoy": 0.26108640786160364
+    },
+    "error_final_vida": 0.36130435772525027,
+    "error_al_regresar": 2.4261470727378973,
+    "unidades": {
+     "activos": 24,
+     "raices": 12,
+     "puentes": 12,
+     "archivados": 2,
+     "total": 26,
+     "despertares": 6
+    },
+    "continuidad": {
+     "lag_250": 0.9890631540834146,
+     "lag_1000": 0.9690159263059144,
+     "lag_3000": 0.9374678736542779
+    },
+    "actualizacion": 0.9517941607153639,
+    "puentes": {
+     "puentes": 14,
+     "recall": 1.0,
+     "precision": 0.2857142857142857,
+     "falsos_en_senuelos": 4,
+     "otros": 6
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9103206171233748,
+    "perturbacion": {
+     "desvio_max": 0.04053473122973805,
+     "residuo": 0.0008563072489829113,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9461520615808605,
+     "error_sonda_inmediato": 1.0479399273797967,
+     "self_despues": 0.9961585935024472,
+     "error_sonda_despues": 0.2334434173031572,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.04070160358372987,
+     "actualizacion": 0.9453957559031892,
+     "continuidad": {
+      "lag_250": 0.9931049136435061,
+      "lag_1000": 0.9721094814792329,
+      "lag_3000": 0.9136358547960374
+     },
+     "perturbacion": {
+      "desvio_max": 0.019049044210527444,
+      "residuo": 0.0024761222759976664
+     },
+     "errores_sonda": {
+      "single": 0.9720316589241422,
+      "bridge": 3.8181382807523905,
+      "decoy": 1.327493419004653
+     },
+     "unidades": {
+      "activos": 32,
+      "raices": 11,
+      "puentes": 21,
+      "archivados": 6,
+      "total": 38,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 25,
+      "recall": 0.25,
+      "precision": 0.04,
+      "falsos_en_senuelos": 2,
+      "otros": 22
+     },
+     "entropia_pesos": 0.8915311170785977
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1037334682375135,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 0.3642463738390645,
+    "error_al_regresar": 2.3377263161500457,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9899057352945471,
+     "lag_1000": 0.9715011618502237,
+     "lag_3000": 0.9400460094554106
+    },
+    "actualizacion": 0.9526687587798573,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9240885463752337,
+    "perturbacion": {
+     "desvio_max": 0.06568357275277337,
+     "residuo": 0.0008424370316558738,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9182755234881351,
+     "error_sonda_inmediato": 1.084527989623769,
+     "self_despues": 0.9969580848938284,
+     "error_sonda_despues": 0.2378825648712679,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.043720116626246974,
+     "actualizacion": 0.9469119294242151,
+     "continuidad": {
+      "lag_250": 0.9930110282115295,
+      "lag_1000": 0.9724572141862292,
+      "lag_3000": 0.9169828022798854
+     },
+     "perturbacion": {
+      "desvio_max": 0.0287326966235959,
+      "residuo": 0.001301320095982439
+     },
+     "errores_sonda": {
+      "single": 0.9113465552508007,
+      "bridge": 3.909897852591121,
+      "decoy": 1.1638706806632229
+     },
+     "unidades": {
+      "activos": 24,
+      "raices": 11,
+      "puentes": 13,
+      "archivados": 6,
+      "total": 30,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.25,
+      "precision": 0.058823529411764705,
+      "falsos_en_senuelos": 0,
+      "otros": 16
+     },
+     "entropia_pesos": 0.8900992256282492
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1005288760406156,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 0.3635290492670914,
+    "error_al_regresar": 1.386529053542484,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9905643030403047,
+     "lag_1000": 0.9730481977187249,
+     "lag_3000": 0.9413664887417765
+    },
+    "actualizacion": 0.9533694012417395,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9215432621614453,
+    "perturbacion": {
+     "desvio_max": 0.06646775878875821,
+     "residuo": 0.0008042818283152398,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9182009616125051,
+     "error_sonda_inmediato": 1.084527989623769,
+     "self_despues": 0.9969716235239471,
+     "error_sonda_despues": 0.2378825648712679,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.043854091988029476,
+     "actualizacion": 0.9490726745580371,
+     "continuidad": {
+      "lag_250": 0.9932173802762885,
+      "lag_1000": 0.9723444337568931,
+      "lag_3000": 0.9139421954260738
+     },
+     "perturbacion": {
+      "desvio_max": 0.029323303043303328,
+      "residuo": 0.0013151120350396242
+     },
+     "errores_sonda": {
+      "single": 0.9177713185820767,
+      "bridge": 3.9154938901927716,
+      "decoy": 1.1672719006304688
+     },
+     "unidades": {
+      "activos": 25,
+      "raices": 11,
+      "puentes": 14,
+      "archivados": 2,
+      "total": 27,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.25,
+      "precision": 0.07142857142857142,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.8585678642107452
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1043015978680923,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 0.36437375526967547,
+    "error_al_regresar": 2.3517750857038084,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9899402080463346,
+     "lag_1000": 0.9715279770561497,
+     "lag_3000": 0.9401147131199167
+    },
+    "actualizacion": 0.9526618128524357,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9240885463752337,
+    "perturbacion": {
+     "desvio_max": 0.06568357275277337,
+     "residuo": 0.0008424370316558738,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9182755234881351,
+     "error_sonda_inmediato": 1.084527989623769,
+     "self_despues": 0.9969580848938284,
+     "error_sonda_despues": 0.2378825648712679,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.04344728548223953,
+     "actualizacion": 0.9483431941336569,
+     "continuidad": {
+      "lag_250": 0.9930915922851286,
+      "lag_1000": 0.9720688989495833,
+      "lag_3000": 0.9143379051850878
+     },
+     "perturbacion": {
+      "desvio_max": 0.02870730085377793,
+      "residuo": 0.0013985018675527205
+     },
+     "errores_sonda": {
+      "single": 0.9112250722446564,
+      "bridge": 3.909869314488875,
+      "decoy": 1.1636894774389888
+     },
+     "unidades": {
+      "activos": 23,
+      "raices": 11,
+      "puentes": 12,
+      "archivados": 4,
+      "total": 27,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.25,
+      "precision": 0.07142857142857142,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.8925318507747417
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.2338575295869329,
+     "bridge": 1.1043015978680923,
+     "decoy": 0.2805060102631315
+    },
+    "error_final_vida": 0.36437375526967547,
+    "error_al_regresar": 2.3517750857038084,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9896620122463743,
+     "lag_1000": 0.9677615771083796,
+     "lag_3000": 0.933408006812104
+    },
+    "actualizacion": 0.9911754153892638,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.8680336456964498,
+    "perturbacion": {
+     "desvio_max": 0.20146170860418744,
+     "residuo": 0.004130926953167829,
+     "error_sonda_despues": 0.23395418427876366
+    },
+    "lesion": {
+     "self_inmediato": 0.9375794033733924,
+     "error_sonda_inmediato": 1.084527989623769,
+     "self_despues": 0.9939776511972085,
+     "error_sonda_despues": 0.2378825648712679,
+     "error_sonda_gemelo": 0.23389639034755905
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.013077278693480854,
+     "actualizacion": 0.968061683356805,
+     "continuidad": {
+      "lag_250": 0.9927828646683692,
+      "lag_1000": 0.9669511969940291,
+      "lag_3000": 0.9026437346335079
+     },
+     "perturbacion": {
+      "desvio_max": 0.07774518266570296,
+      "residuo": 0.007961902463712686
+     },
+     "errores_sonda": {
+      "single": 0.8790230800983906,
+      "bridge": 3.687892675749211,
+      "decoy": 0.9997441463730429
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 12,
+      "puentes": 9,
+      "archivados": 2,
+      "total": 23,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 10,
+      "recall": 0.5,
+      "precision": 0.2,
+      "falsos_en_senuelos": 0,
+      "otros": 8
+     },
+     "entropia_pesos": 0.8167060134337685
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.24750533590361426,
+     "bridge": 0.26650182716778337,
+     "decoy": 0.25639327222184105
+    },
+    "error_final_vida": 0.26721825511240016,
+    "error_al_regresar": 0.3991347952724621,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998734858074659,
+     "lag_1000": 0.999740460009304,
+     "lag_3000": 0.9995403517221664
+    },
+    "actualizacion": 0.9313509585786593,
+    "perturbacion": {
+     "desvio_max": 0.00021779025408819042,
+     "residuo": 0.0001380352442716809,
+     "error_sonda_despues": 0.24790840959533372
+    },
+    "lesion": {
+     "self_inmediato": 1.0000000000000002,
+     "error_sonda_inmediato": 0.24736499076253354,
+     "self_despues": 1.0000000000000002,
+     "error_sonda_despues": 0.24762102337853048,
+     "error_sonda_gemelo": 0.24765942574157124
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0003338464273596742,
+     "actualizacion": 0.9306506339748716,
+     "continuidad": {
+      "lag_250": 0.9999378230496415,
+      "lag_1000": 0.9999388227478277,
+      "lag_3000": 0.9998734157116559
+     },
+     "perturbacion": {
+      "desvio_max": 0.00011142016166010293,
+      "residuo": 0.00011142016166010293
+     },
+     "errores_sonda": {
+      "single": 0.24383220348772783,
+      "bridge": 0.2634130987701393,
+      "decoy": 0.2545768189307758
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.6539697758673342,
+     "bridge": 2.179172101989758,
+     "decoy": 0.9245147671702142
+    },
+    "error_final_vida": 1.110513254020252,
+    "error_al_regresar": 2.8478243444497116,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998474932444849,
+     "lag_1000": 0.9996263363967245,
+     "lag_3000": 0.9992282319959711
+    },
+    "actualizacion": 0.9335974689771567,
+    "perturbacion": {
+     "desvio_max": 0.00042800866013936734,
+     "residuo": 0.0005458016214499803,
+     "error_sonda_despues": 1.6539697758673342
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 1.928895307666203,
+     "self_despues": 1.0,
+     "error_sonda_despues": 1.7190205880887302,
+     "error_sonda_gemelo": 1.7190205880887302
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0005097951625082642,
+     "actualizacion": 0.9271456741534514,
+     "continuidad": {
+      "lag_250": 0.9999501786546218,
+      "lag_1000": 0.9999463199335655,
+      "lag_3000": 0.999873921774034
+     },
+     "perturbacion": {
+      "desvio_max": 0.00013865005155344612,
+      "residuo": 0.00013865005155344612
+     },
+     "errores_sonda": {
+      "single": 1.567254075644502,
+      "bridge": 2.085298813291595,
+      "decoy": 1.0523758096163498
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.690933913300835,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 0.3639368760329034,
+    "error_al_regresar": 2.1111928592853877,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9847483203429167,
+     "lag_1000": 0.9364054761422823,
+     "lag_3000": 0.843108346518499
+    },
+    "actualizacion": 0.926548945183544,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9623491676658004,
+    "perturbacion": {
+     "desvio_max": 0.09098322533320369,
+     "residuo": 0.0012603910243630043,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.8454703225985875,
+     "error_sonda_inmediato": 0.6737420675224516,
+     "self_despues": 0.9935905525639981,
+     "error_sonda_despues": 0.29239232973659507,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02448611343295859,
+     "actualizacion": 0.897730206531682,
+     "continuidad": {
+      "lag_250": 0.9924566442063067,
+      "lag_1000": 0.9663421983690924,
+      "lag_3000": 0.9300427527561494
+     },
+     "perturbacion": {
+      "desvio_max": 0.02080872148822588,
+      "residuo": 0.0009643349637565093
+     },
+     "errores_sonda": {
+      "single": 1.27501234431088,
+      "bridge": 2.8033020754851092,
+      "decoy": 0.9693989512643274
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 12,
+      "puentes": 18,
+      "archivados": 1,
+      "total": 31,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 18,
+      "recall": 1.0,
+      "precision": 0.2777777777777778,
+      "falsos_en_senuelos": 3,
+      "otros": 10
+     },
+     "entropia_pesos": 0.9120738485319501
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 5.897751620513738,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 1.2428561847428612,
+    "error_al_regresar": 2.1111928592853877,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9866828798303836,
+     "lag_1000": 0.9479202990082249,
+     "lag_3000": 0.8871655239388989
+    },
+    "actualizacion": 0.9201612234389576,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.974079867495565,
+    "perturbacion": {
+     "desvio_max": 0.1373400564138595,
+     "residuo": 0.00182633310286235,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.9206473332035139,
+     "error_sonda_inmediato": 0.6249640030115515,
+     "self_despues": 0.9927646360977839,
+     "error_sonda_despues": 0.23054708259300635,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.015602240688275981,
+     "actualizacion": 0.9016867050103952,
+     "continuidad": {
+      "lag_250": 0.9930968010569114,
+      "lag_1000": 0.9718323108747877,
+      "lag_3000": 0.9483233529513175
+     },
+     "perturbacion": {
+      "desvio_max": 0.03850069442942494,
+      "residuo": 0.00174340452658317
+     },
+     "errores_sonda": {
+      "single": 1.2705249605751032,
+      "bridge": 4.135978938530604,
+      "decoy": 1.294990974377713
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 13,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9900591053305338
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.690933913309798,
+     "decoy": 0.2625463594398608
+    },
+    "error_final_vida": 0.3601252518686332,
+    "error_al_regresar": 2.113567663834314,
+    "unidades": {
+     "activos": 30,
+     "raices": 13,
+     "puentes": 17,
+     "archivados": 1,
+     "total": 31,
+     "despertares": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9830969629341186,
+     "lag_1000": 0.9221027952502399,
+     "lag_3000": 0.8454231660606348
+    },
+    "actualizacion": 0.9630862094819254,
+    "puentes": {
+     "puentes": 18,
+     "recall": 1.0,
+     "precision": 0.2222222222222222,
+     "falsos_en_senuelos": 4,
+     "otros": 10
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9173201044354053,
+    "perturbacion": {
+     "desvio_max": 0.05618556764238947,
+     "residuo": 0.0004684399135695752,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.985296615087987,
+     "error_sonda_inmediato": 0.5921680770145905,
+     "self_despues": 0.9908755499227688,
+     "error_sonda_despues": 0.28743767703235484,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02953826305956253,
+     "actualizacion": 0.9220109690621227,
+     "continuidad": {
+      "lag_250": 0.9917680434417055,
+      "lag_1000": 0.9591275497248756,
+      "lag_3000": 0.9279160115067597
+     },
+     "perturbacion": {
+      "desvio_max": 0.01680718960875427,
+      "residuo": 0.0009433682858196249
+     },
+     "errores_sonda": {
+      "single": 1.27382728893048,
+      "bridge": 2.838116712335851,
+      "decoy": 0.7066509263335791
+     },
+     "unidades": {
+      "activos": 42,
+      "raices": 12,
+      "puentes": 30,
+      "archivados": 3,
+      "total": 45,
+      "despertares": 10
+     },
+     "puentes": {
+      "puentes": 32,
+      "recall": 1.0,
+      "precision": 0.15625,
+      "falsos_en_senuelos": 4,
+      "otros": 23
+     },
+     "entropia_pesos": 0.8965589291354383
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.6909339132978665,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 0.3639368760309523,
+    "error_al_regresar": 2.1111928592853877,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9843216744551225,
+     "lag_1000": 0.9356591002543485,
+     "lag_3000": 0.8455608084871216
+    },
+    "actualizacion": 0.9261523263974938,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9623486819805922,
+    "perturbacion": {
+     "desvio_max": 0.0909923538642855,
+     "residuo": 0.0012604052509055316,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.8454717232995026,
+     "error_sonda_inmediato": 0.6737420675224516,
+     "self_despues": 0.993547957490414,
+     "error_sonda_despues": 0.29239232973659507,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.023850327553773143,
+     "actualizacion": 0.8976719782593529,
+     "continuidad": {
+      "lag_250": 0.9923638377367602,
+      "lag_1000": 0.9663168290131826,
+      "lag_3000": 0.9306285960552924
+     },
+     "perturbacion": {
+      "desvio_max": 0.020452866800498848,
+      "residuo": 0.0009512624600269345
+     },
+     "errores_sonda": {
+      "single": 1.2749539798222984,
+      "bridge": 2.803530440683325,
+      "decoy": 0.9737068485345581
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 12,
+      "puentes": 18,
+      "archivados": 2,
+      "total": 32,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 19,
+      "recall": 1.0,
+      "precision": 0.2631578947368421,
+      "falsos_en_senuelos": 3,
+      "otros": 11
+     },
+     "entropia_pesos": 0.9140629412249086
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.6909339133256627,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 0.3639368772513734,
+    "error_al_regresar": 0.48927961062759506,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9853061397651016,
+     "lag_1000": 0.9382170093169447,
+     "lag_3000": 0.8451525818838614
+    },
+    "actualizacion": 0.9262856677224247,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.962349092194134,
+    "perturbacion": {
+     "desvio_max": 0.09155246007102391,
+     "residuo": 0.0012617117995064944,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.8453880110410146,
+     "error_sonda_inmediato": 0.6737420675224516,
+     "self_despues": 0.9935899855115504,
+     "error_sonda_despues": 0.29239232973659507,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.023886847248400178,
+     "actualizacion": 0.8974639160393209,
+     "continuidad": {
+      "lag_250": 0.9925139886272497,
+      "lag_1000": 0.9661746019437876,
+      "lag_3000": 0.9280048440002847
+     },
+     "perturbacion": {
+      "desvio_max": 0.02102263932247439,
+      "residuo": 0.0009359962966772398
+     },
+     "errores_sonda": {
+      "single": 1.2749521558740757,
+      "bridge": 2.8023641433472264,
+      "decoy": 0.9689923331157557
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 12,
+      "puentes": 18,
+      "archivados": 1,
+      "total": 31,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 18,
+      "recall": 1.0,
+      "precision": 0.2777777777777778,
+      "falsos_en_senuelos": 3,
+      "otros": 10
+     },
+     "entropia_pesos": 0.89672894077052
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.690933913300835,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 0.3639368760329034,
+    "error_al_regresar": 2.1111928592853877,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9847483203429167,
+     "lag_1000": 0.9364054761422823,
+     "lag_3000": 0.843108346518499
+    },
+    "actualizacion": 0.926548945183544,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9623491676658004,
+    "perturbacion": {
+     "desvio_max": 0.09098322533320369,
+     "residuo": 0.0012603910243630043,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.8454703225985875,
+     "error_sonda_inmediato": 0.6737420675224516,
+     "self_despues": 0.9935905525639981,
+     "error_sonda_despues": 0.29239232973659507,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02448611343295859,
+     "actualizacion": 0.897730206531682,
+     "continuidad": {
+      "lag_250": 0.9924566442063067,
+      "lag_1000": 0.9663421983690924,
+      "lag_3000": 0.9300427527561494
+     },
+     "perturbacion": {
+      "desvio_max": 0.02080872148822588,
+      "residuo": 0.0009643349637565093
+     },
+     "errores_sonda": {
+      "single": 1.27501234431088,
+      "bridge": 2.8033020754851092,
+      "decoy": 0.9693989512643274
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 12,
+      "puentes": 18,
+      "archivados": 1,
+      "total": 31,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 18,
+      "recall": 1.0,
+      "precision": 0.2777777777777778,
+      "falsos_en_senuelos": 3,
+      "otros": 10
+     },
+     "entropia_pesos": 0.9120738485319501
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.2792200819562928,
+     "bridge": 0.690933913300835,
+     "decoy": 0.2707566497992625
+    },
+    "error_final_vida": 0.3639368760329034,
+    "error_al_regresar": 2.1111928592853877,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9824714610715097,
+     "lag_1000": 0.8973884662741054,
+     "lag_3000": 0.7813631945937012
+    },
+    "actualizacion": 0.9730198252275781,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.8863030314936292,
+    "perturbacion": {
+     "desvio_max": 0.3021535420452972,
+     "residuo": 0.004729845059449372,
+     "error_sonda_despues": 0.279572744119829
+    },
+    "lesion": {
+     "self_inmediato": 0.8859625234059255,
+     "error_sonda_inmediato": 0.6737420675224516,
+     "self_despues": 0.9883237690044251,
+     "error_sonda_despues": 0.29239232973659507,
+     "error_sonda_gemelo": 0.2874322145558146
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.008635496785694752,
+     "actualizacion": 0.950806383623284,
+     "continuidad": {
+      "lag_250": 0.9878339149752622,
+      "lag_1000": 0.9146427135521004,
+      "lag_3000": 0.8079473450944373
+     },
+     "perturbacion": {
+      "desvio_max": 0.1043541908266008,
+      "residuo": 0.005137662366430283
+     },
+     "errores_sonda": {
+      "single": 1.0121815348271253,
+      "bridge": 3.328631455329988,
+      "decoy": 0.7329292190207699
+     },
+     "unidades": {
+      "activos": 26,
+      "raices": 12,
+      "puentes": 14,
+      "archivados": 6,
+      "total": 32,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 18,
+      "recall": 0.75,
+      "precision": 0.2222222222222222,
+      "falsos_en_senuelos": 0,
+      "otros": 14
+     },
+     "entropia_pesos": 0.7871498864051726
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.23824037842704335,
+     "bridge": 0.26283413634976344,
+     "decoy": 0.2582897186281741
+    },
+    "error_final_vida": 0.25907138815407954,
+    "error_al_regresar": 0.2845239620108894,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998880412205933,
+     "lag_1000": 0.9997666616537715,
+     "lag_3000": 0.9993506148533406
+    },
+    "actualizacion": 0.802667634893036,
+    "perturbacion": {
+     "desvio_max": 0.00015040280524936112,
+     "residuo": 0.0003761246137903296,
+     "error_sonda_despues": 0.23820100292490412
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.23918164936092134,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.2396515382429479,
+     "error_sonda_gemelo": 0.24172004288594512
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00045123847162586994,
+     "actualizacion": 0.8006810881053533,
+     "continuidad": {
+      "lag_250": 0.9999648969638583,
+      "lag_1000": 0.9998947353987873,
+      "lag_3000": 0.9997657586917242
+     },
+     "perturbacion": {
+      "desvio_max": 0.00011052886979501242,
+      "residuo": 0.00011052886979501242
+     },
+     "errores_sonda": {
+      "single": 0.26430556604940847,
+      "bridge": 0.25562343263343223,
+      "decoy": 0.267968269026809
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.5309088596286056,
+     "bridge": 3.2977024793141574,
+     "decoy": 1.1121943107673133
+    },
+    "error_final_vida": 1.3960875660423158,
+    "error_al_regresar": 0.8024268405272704,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9997130194985988,
+     "lag_1000": 0.9993531865022142,
+     "lag_3000": 0.9990730512464655
+    },
+    "actualizacion": 0.804181343971291,
+    "perturbacion": {
+     "desvio_max": 0.0005504398181543912,
+     "residuo": 0.00048107946117255385,
+     "error_sonda_despues": 1.5309088596286056
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 1.5541198030542913,
+     "self_despues": 1.0,
+     "error_sonda_despues": 1.6794750652103985,
+     "error_sonda_gemelo": 1.6794750652103985
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0003903440188890439,
+     "actualizacion": 0.8002903421745412,
+     "continuidad": {
+      "lag_250": 0.9999021651786792,
+      "lag_1000": 0.9998082872497233,
+      "lag_3000": 0.9996224325123961
+     },
+     "perturbacion": {
+      "desvio_max": 0.00039409734263429197,
+      "residuo": 0.00034237446015213113
+     },
+     "errores_sonda": {
+      "single": 1.5393416094132701,
+      "bridge": 3.3334307457052157,
+      "decoy": 1.0352342751007089
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.8384933440910274,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.0597213849253801,
+    "error_al_regresar": 0.3609446233942259,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9847647864385042,
+     "lag_1000": 0.9279346909820446,
+     "lag_3000": 0.8416735903395886
+    },
+    "actualizacion": 0.9546863884069101,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9733280466881947,
+    "perturbacion": {
+     "desvio_max": 0.11263557538909952,
+     "residuo": 0.001741219150564778,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.8888357108340428,
+     "error_sonda_inmediato": 0.873944767566282,
+     "self_despues": 0.9623693952341827,
+     "error_sonda_despues": 0.9601615150612176,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02345599561312761,
+     "actualizacion": 0.9318603723265942,
+     "continuidad": {
+      "lag_250": 0.9917505443509168,
+      "lag_1000": 0.9554402089681192,
+      "lag_3000": 0.8652587710136679
+     },
+     "perturbacion": {
+      "desvio_max": 0.039675096771666696,
+      "residuo": 0.002556502067113088
+     },
+     "errores_sonda": {
+      "single": 0.2967097831154434,
+      "bridge": 3.1872727435830996,
+      "decoy": 0.4079159750960072
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 12,
+      "puentes": 9,
+      "archivados": 0,
+      "total": 21,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 9,
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "falsos_en_senuelos": 0,
+      "otros": 5
+     },
+     "entropia_pesos": 0.9128704034433175
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 6.189428494645005,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.9499636147891728,
+    "error_al_regresar": 1.3915761395593214,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9860709013431768,
+     "lag_1000": 0.9378213082701713,
+     "lag_3000": 0.8732173072802215
+    },
+    "actualizacion": 0.9097824581379376,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.977513543399645,
+    "perturbacion": {
+     "desvio_max": 0.16031170257842975,
+     "residuo": 0.0026430169093684397,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.8947448944608349,
+     "error_sonda_inmediato": 0.9601196603464641,
+     "self_despues": 0.9711717591264512,
+     "error_sonda_despues": 0.6712620443952747,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03137695053627154,
+     "actualizacion": 0.8869920805669326,
+     "continuidad": {
+      "lag_250": 0.992620905284142,
+      "lag_1000": 0.9634934782229846,
+      "lag_3000": 0.893603928303557
+     },
+     "perturbacion": {
+      "desvio_max": 0.06816634940177546,
+      "residuo": 0.003840295368937603
+     },
+     "errores_sonda": {
+      "single": 0.2915156400122004,
+      "bridge": 7.309672323843236,
+      "decoy": 0.3928670045196041
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 0,
+      "total": 12,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.978829323416005
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.8384933440910274,
+     "decoy": 0.4421171829431231
+    },
+    "error_final_vida": 1.0791190153853776,
+    "error_al_regresar": 0.4045652658201418,
+    "unidades": {
+     "activos": 31,
+     "raices": 13,
+     "puentes": 18,
+     "archivados": 3,
+     "total": 34,
+     "despertares": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9821089681617224,
+     "lag_1000": 0.9177430366360512,
+     "lag_3000": 0.8222072851646706
+    },
+    "actualizacion": 0.946082215783571,
+    "puentes": {
+     "puentes": 21,
+     "recall": 0.75,
+     "precision": 0.14285714285714285,
+     "falsos_en_senuelos": 4,
+     "otros": 14
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9083053481450796,
+    "perturbacion": {
+     "desvio_max": 0.07971053018132934,
+     "residuo": 0.0025473324124730135,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.95223500744454,
+     "error_sonda_inmediato": 1.0220185775612616,
+     "self_despues": 0.983775418981576,
+     "error_sonda_despues": 0.5919746852204255,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.024814052215987537,
+     "actualizacion": 0.9186996209704952,
+     "continuidad": {
+      "lag_250": 0.9915713460870507,
+      "lag_1000": 0.9564289359999871,
+      "lag_3000": 0.8732359297418313
+     },
+     "perturbacion": {
+      "desvio_max": 0.030950980222358537,
+      "residuo": 0.002385257169918484
+     },
+     "errores_sonda": {
+      "single": 0.2927823549598053,
+      "bridge": 3.16343236042414,
+      "decoy": 0.3589591214609495
+     },
+     "unidades": {
+      "activos": 36,
+      "raices": 12,
+      "puentes": 24,
+      "archivados": 2,
+      "total": 38,
+      "despertares": 13
+     },
+     "puentes": {
+      "puentes": 26,
+      "recall": 1.0,
+      "precision": 0.15384615384615385,
+      "falsos_en_senuelos": 4,
+      "otros": 18
+     },
+     "entropia_pesos": 0.8964188032401724
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.838493344091025,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.0597213849253633,
+    "error_al_regresar": 0.3609446233942259,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9846900809753143,
+     "lag_1000": 0.9282445644787565,
+     "lag_3000": 0.8426431467983703
+    },
+    "actualizacion": 0.9547271064838369,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9733280136815972,
+    "perturbacion": {
+     "desvio_max": 0.11263642029206666,
+     "residuo": 0.0017412199836361886,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.8888356545948091,
+     "error_sonda_inmediato": 0.873944767566282,
+     "self_despues": 0.9623693895217715,
+     "error_sonda_despues": 0.9601615150612176,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02346080646885107,
+     "actualizacion": 0.93198703479351,
+     "continuidad": {
+      "lag_250": 0.9917618338644675,
+      "lag_1000": 0.9554886280900116,
+      "lag_3000": 0.8655382760260316
+     },
+     "perturbacion": {
+      "desvio_max": 0.03967575136489976,
+      "residuo": 0.002556792688832188
+     },
+     "errores_sonda": {
+      "single": 0.29670979997048685,
+      "bridge": 3.1871979111188575,
+      "decoy": 0.4079277961196377
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 12,
+      "puentes": 9,
+      "archivados": 0,
+      "total": 21,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 9,
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "falsos_en_senuelos": 0,
+      "otros": 5
+     },
+     "entropia_pesos": 0.9128700696004969
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.8384933440910274,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.0597213849253801,
+    "error_al_regresar": 0.3609446233942259,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9853354666569428,
+     "lag_1000": 0.9291528181881965,
+     "lag_3000": 0.838910908653214
+    },
+    "actualizacion": 0.9544782125141115,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9732772083253995,
+    "perturbacion": {
+     "desvio_max": 0.11764185892175694,
+     "residuo": 0.0017516757842770611,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.8885633988088768,
+     "error_sonda_inmediato": 0.873944767566282,
+     "self_despues": 0.9623456984021912,
+     "error_sonda_despues": 0.9601615150612176,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.024453210859487706,
+     "actualizacion": 0.930925848492808,
+     "continuidad": {
+      "lag_250": 0.9919887703571627,
+      "lag_1000": 0.9563205387533524,
+      "lag_3000": 0.8633659259476403
+     },
+     "perturbacion": {
+      "desvio_max": 0.04329326822040802,
+      "residuo": 0.0026195821511568185
+     },
+     "errores_sonda": {
+      "single": 0.296356965238153,
+      "bridge": 3.1742753686514,
+      "decoy": 0.4102336632937044
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 12,
+      "puentes": 9,
+      "archivados": 0,
+      "total": 21,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 9,
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "falsos_en_senuelos": 0,
+      "otros": 5
+     },
+     "entropia_pesos": 0.9053806012352751
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.8384933440910274,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.0597213849253801,
+    "error_al_regresar": 0.3609446233942259,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9847647864385042,
+     "lag_1000": 0.9279346909820446,
+     "lag_3000": 0.8416735903395886
+    },
+    "actualizacion": 0.9546863884069101,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9733280466881947,
+    "perturbacion": {
+     "desvio_max": 0.11263557538909952,
+     "residuo": 0.001741219150564778,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.8888357108340428,
+     "error_sonda_inmediato": 0.873944767566282,
+     "self_despues": 0.9623693952341827,
+     "error_sonda_despues": 0.9601615150612176,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02345599561312761,
+     "actualizacion": 0.9318603723265942,
+     "continuidad": {
+      "lag_250": 0.9917505443509168,
+      "lag_1000": 0.9554402089681192,
+      "lag_3000": 0.8652587710136679
+     },
+     "perturbacion": {
+      "desvio_max": 0.039675096771666696,
+      "residuo": 0.002556502067113088
+     },
+     "errores_sonda": {
+      "single": 0.2967097831154434,
+      "bridge": 3.1872727435830996,
+      "decoy": 0.4079159750960072
+     },
+     "unidades": {
+      "activos": 21,
+      "raices": 12,
+      "puentes": 9,
+      "archivados": 0,
+      "total": 21,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 9,
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "falsos_en_senuelos": 0,
+      "otros": 5
+     },
+     "entropia_pesos": 0.9128704034433175
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.6009241618407954,
+     "bridge": 2.8384933440910274,
+     "decoy": 0.3464511215490296
+    },
+    "error_final_vida": 1.0597213849253801,
+    "error_al_regresar": 0.3609446233942259,
+    "unidades": {
+     "activos": 16,
+     "raices": 13,
+     "puentes": 3,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9837223275434305,
+     "lag_1000": 0.9042086399946841,
+     "lag_3000": 0.7557650110576072
+    },
+    "actualizacion": 0.9765424023791033,
+    "puentes": {
+     "puentes": 3,
+     "recall": 0.75,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9364771436587284,
+    "perturbacion": {
+     "desvio_max": 0.3713351652001944,
+     "residuo": 0.008247147860554811,
+     "error_sonda_despues": 0.6017303749491439
+    },
+    "lesion": {
+     "self_inmediato": 0.9432702312376002,
+     "error_sonda_inmediato": 0.873944767566282,
+     "self_despues": 0.9788277523381678,
+     "error_sonda_despues": 0.9601615150612176,
+     "error_sonda_gemelo": 0.5923119502148442
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0734400520972367,
+     "actualizacion": 0.9468193214358374,
+     "continuidad": {
+      "lag_250": 0.9906415141763903,
+      "lag_1000": 0.9402735592681846,
+      "lag_3000": 0.8094572432009575
+     },
+     "perturbacion": {
+      "desvio_max": 0.1229758669493306,
+      "residuo": 0.0128018038209394
+     },
+     "errores_sonda": {
+      "single": 1.0479903943530897,
+      "bridge": 3.8461324835434993,
+      "decoy": 0.4342164497758601
+     },
+     "unidades": {
+      "activos": 23,
+      "raices": 12,
+      "puentes": 11,
+      "archivados": 1,
+      "total": 24,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 12,
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "falsos_en_senuelos": 0,
+      "otros": 8
+     },
+     "entropia_pesos": 0.8605982694108739
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.2717515503499869,
+     "bridge": 0.2466307379132548,
+     "decoy": 0.2562404208052446
+    },
+    "error_final_vida": 0.26406226225174473,
+    "error_al_regresar": 0.2851948034917335,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.999758734579287,
+     "lag_1000": 0.9993912806534866,
+     "lag_3000": 0.999106683962095
+    },
+    "actualizacion": 0.8278019886822549,
+    "perturbacion": {
+     "desvio_max": 0.0004366513701192787,
+     "residuo": 0.00040660142113051884,
+     "error_sonda_despues": 0.26994013432297226
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.2685581584444129,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.26898212163634916,
+     "error_sonda_gemelo": 0.270451561842078
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00012991059005185157,
+     "actualizacion": 0.8196884448038174,
+     "continuidad": {
+      "lag_250": 0.9999421899148183,
+      "lag_1000": 0.9998931196073851,
+      "lag_3000": 0.9997484350077016
+     },
+     "perturbacion": {
+      "desvio_max": 0.00012634853467474727,
+      "residuo": 0.00010211396502354808
+     },
+     "errores_sonda": {
+      "single": 0.2608245500902243,
+      "bridge": 0.24303701399623492,
+      "decoy": 0.2715905619418087
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 2.1268653470415297,
+     "bridge": 2.7688142687773185,
+     "decoy": 1.487308910008021
+    },
+    "error_final_vida": 1.9171910049346483,
+    "error_al_regresar": 1.6205951755569603,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9997346748594917,
+     "lag_1000": 0.9991792139997894,
+     "lag_3000": 0.998633510457125
+    },
+    "actualizacion": 0.8260737600748347,
+    "perturbacion": {
+     "desvio_max": 0.00043206670968543026,
+     "residuo": 2.1485657600281427e-05,
+     "error_sonda_despues": 2.1268653470415297
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 2.534039101490416,
+     "self_despues": 1.0,
+     "error_sonda_despues": 2.6846733290876768,
+     "error_sonda_gemelo": 2.6846733290876768
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0007054087670952391,
+     "actualizacion": 0.8208286190705999,
+     "continuidad": {
+      "lag_250": 0.9999164048907131,
+      "lag_1000": 0.9997908816538121,
+      "lag_3000": 0.9996046685996969
+     },
+     "perturbacion": {
+      "desvio_max": 0.00014860743708777768,
+      "residuo": 0.00015086766085602166
+     },
+     "errores_sonda": {
+      "single": 2.0240364943640503,
+      "bridge": 2.8773467679920577,
+      "decoy": 1.7695827416122782
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.472481636973299,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 0.27907907976891266,
+    "error_al_regresar": 0.2711136426957362,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9862353326627663,
+     "lag_1000": 0.9329656561506837,
+     "lag_3000": 0.8555852404432285
+    },
+    "actualizacion": 0.9556191957278569,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9671478524200158,
+    "perturbacion": {
+     "desvio_max": 0.05595875147782792,
+     "residuo": 0.0007241644580744874,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9703910332200603,
+     "error_sonda_inmediato": 0.5344363693119656,
+     "self_despues": 0.9993998446360758,
+     "error_sonda_despues": 0.26588064271607176,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03402677252431485,
+     "actualizacion": 0.9464711117164829,
+     "continuidad": {
+      "lag_250": 0.9939451965677893,
+      "lag_1000": 0.9756692731764498,
+      "lag_3000": 0.934873990637365
+     },
+     "perturbacion": {
+      "desvio_max": 0.019676744386555978,
+      "residuo": 0.0008746064792961583
+     },
+     "errores_sonda": {
+      "single": 0.8194804549901669,
+      "bridge": 2.3645823430221267,
+      "decoy": 0.6672019833418457
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 2,
+      "total": 30,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.5,
+      "precision": 0.11764705882352941,
+      "falsos_en_senuelos": 0,
+      "otros": 15
+     },
+     "entropia_pesos": 0.8804238674881486
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 4.487369565356202,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 1.0905231742833403,
+    "error_al_regresar": 1.6585270968483035,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9888997975125354,
+     "lag_1000": 0.9539140743485827,
+     "lag_3000": 0.9141295319764563
+    },
+    "actualizacion": 0.9551851895025021,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9684529425110313,
+    "perturbacion": {
+     "desvio_max": 0.09559063050121164,
+     "residuo": 0.0014369555094827721,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9248503656795097,
+     "error_sonda_inmediato": 0.5330039018765398,
+     "self_despues": 0.9813374239796815,
+     "error_sonda_despues": 0.2497693691305452,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.01363364441233117,
+     "actualizacion": 0.9445029601159424,
+     "continuidad": {
+      "lag_250": 0.9946189318354763,
+      "lag_1000": 0.9804051983751856,
+      "lag_3000": 0.9518214135715549
+     },
+     "perturbacion": {
+      "desvio_max": 0.03351799416968981,
+      "residuo": 0.001360813830701267
+     },
+     "errores_sonda": {
+      "single": 1.2227634401001235,
+      "bridge": 2.879974795888123,
+      "decoy": 0.8452353635612766
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 13,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9781367071825261
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.4724816363653458,
+     "decoy": 0.2468414307357351
+    },
+    "error_final_vida": 0.2772694626854159,
+    "error_al_regresar": 0.26333857625167945,
+    "unidades": {
+     "activos": 30,
+     "raices": 13,
+     "puentes": 17,
+     "archivados": 2,
+     "total": 32,
+     "despertares": 9
+    },
+    "continuidad": {
+     "lag_250": 0.9858992530316045,
+     "lag_1000": 0.9359047604533483,
+     "lag_3000": 0.8680239628546209
+    },
+    "actualizacion": 0.9733024886939275,
+    "puentes": {
+     "puentes": 19,
+     "recall": 1.0,
+     "precision": 0.21052631578947367,
+     "falsos_en_senuelos": 3,
+     "otros": 12
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9123204461124167,
+    "perturbacion": {
+     "desvio_max": 0.03410006568003532,
+     "residuo": 0.000697038495028425,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9623643364227334,
+     "error_sonda_inmediato": 0.8617856496796742,
+     "self_despues": 0.9962021647320831,
+     "error_sonda_despues": 0.2869386381560243,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.019668256180067845,
+     "actualizacion": 0.9551029097557251,
+     "continuidad": {
+      "lag_250": 0.9941372183477378,
+      "lag_1000": 0.9784044992889973,
+      "lag_3000": 0.9461775039946915
+     },
+     "perturbacion": {
+      "desvio_max": 0.014372792085706187,
+      "residuo": 0.001070139126312826
+     },
+     "errores_sonda": {
+      "single": 0.8235154306613721,
+      "bridge": 2.364188527973756,
+      "decoy": 0.6040397165007372
+     },
+     "unidades": {
+      "activos": 36,
+      "raices": 12,
+      "puentes": 24,
+      "archivados": 4,
+      "total": 40,
+      "despertares": 11
+     },
+     "puentes": {
+      "puentes": 27,
+      "recall": 0.5,
+      "precision": 0.07407407407407407,
+      "falsos_en_senuelos": 4,
+      "otros": 21
+     },
+     "entropia_pesos": 0.895420825443961
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.47248163701697343,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 0.2790790797326273,
+    "error_al_regresar": 0.2710914384188242,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9862138269811525,
+     "lag_1000": 0.9329897285661631,
+     "lag_3000": 0.8551273665879815
+    },
+    "actualizacion": 0.9556084934000673,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9671478524200158,
+    "perturbacion": {
+     "desvio_max": 0.05595875147782792,
+     "residuo": 0.0007241644580744874,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9703910332200603,
+     "error_sonda_inmediato": 0.5344363693119656,
+     "self_despues": 0.9993998446360758,
+     "error_sonda_despues": 0.26588064271607176,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0332537006420911,
+     "actualizacion": 0.9465794048225619,
+     "continuidad": {
+      "lag_250": 0.9939079006462664,
+      "lag_1000": 0.9754942920645804,
+      "lag_3000": 0.9346815639275159
+     },
+     "perturbacion": {
+      "desvio_max": 0.019688083917347776,
+      "residuo": 0.0008451006467792774
+     },
+     "errores_sonda": {
+      "single": 0.8195178234773778,
+      "bridge": 2.3650689999989707,
+      "decoy": 0.6672844363622084
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 2,
+      "total": 30,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.5,
+      "precision": 0.11764705882352941,
+      "falsos_en_senuelos": 0,
+      "otros": 15
+     },
+     "entropia_pesos": 0.8769610147687122
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.472481636973299,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 0.27907907976891266,
+    "error_al_regresar": 0.2686940137341417,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9870394981147906,
+     "lag_1000": 0.9344995914379854,
+     "lag_3000": 0.8534354448766515
+    },
+    "actualizacion": 0.9538943720050453,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9669424613580524,
+    "perturbacion": {
+     "desvio_max": 0.05884357833446041,
+     "residuo": 0.0007289014903396202,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9704273815390149,
+     "error_sonda_inmediato": 0.5344363693119656,
+     "self_despues": 0.999396273633556,
+     "error_sonda_despues": 0.26588064271607176,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03428444561320765,
+     "actualizacion": 0.945548153471613,
+     "continuidad": {
+      "lag_250": 0.9939933452809248,
+      "lag_1000": 0.9756030924416776,
+      "lag_3000": 0.9340386532424997
+     },
+     "perturbacion": {
+      "desvio_max": 0.02029206282092555,
+      "residuo": 0.0009205507179213604
+     },
+     "errores_sonda": {
+      "single": 0.8196861970988512,
+      "bridge": 2.3634905434080062,
+      "decoy": 0.6664526886791401
+     },
+     "unidades": {
+      "activos": 29,
+      "raices": 12,
+      "puentes": 17,
+      "archivados": 1,
+      "total": 30,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.5,
+      "precision": 0.11764705882352941,
+      "falsos_en_senuelos": 0,
+      "otros": 15
+     },
+     "entropia_pesos": 0.868543422170005
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.472481636973299,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 0.27907907976891266,
+    "error_al_regresar": 0.2711136426957362,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.9862353326627663,
+     "lag_1000": 0.9329656561506837,
+     "lag_3000": 0.8555852404432285
+    },
+    "actualizacion": 0.9556191957278569,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9671478524200158,
+    "perturbacion": {
+     "desvio_max": 0.05595875147782792,
+     "residuo": 0.0007241644580744874,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9703910332200603,
+     "error_sonda_inmediato": 0.5344363693119656,
+     "self_despues": 0.9993998446360758,
+     "error_sonda_despues": 0.26588064271607176,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03402677252431485,
+     "actualizacion": 0.9464711117164829,
+     "continuidad": {
+      "lag_250": 0.9939451965677893,
+      "lag_1000": 0.9756692731764498,
+      "lag_3000": 0.934873990637365
+     },
+     "perturbacion": {
+      "desvio_max": 0.019676744386555978,
+      "residuo": 0.0008746064792961583
+     },
+     "errores_sonda": {
+      "single": 0.8194804549901669,
+      "bridge": 2.3645823430221267,
+      "decoy": 0.6672019833418457
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 2,
+      "total": 30,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.5,
+      "precision": 0.11764705882352941,
+      "falsos_en_senuelos": 0,
+      "otros": 15
+     },
+     "entropia_pesos": 0.8804238674881486
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.2597846142829848,
+     "bridge": 0.472481636973299,
+     "decoy": 0.26216062077955976
+    },
+    "error_final_vida": 0.27907907976891266,
+    "error_al_regresar": 0.2711136426957362,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 3
+    },
+    "continuidad": {
+     "lag_250": 0.985940945350076,
+     "lag_1000": 0.918595242186463,
+     "lag_3000": 0.8152191379333547
+    },
+    "actualizacion": 0.9729670282529641,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9174182798225763,
+    "perturbacion": {
+     "desvio_max": 0.2348518868369397,
+     "residuo": 0.0038128792935526803,
+     "error_sonda_despues": 0.25967459388012093
+    },
+    "lesion": {
+     "self_inmediato": 0.9867337868678576,
+     "error_sonda_inmediato": 0.5344363693119656,
+     "self_despues": 0.999694365463637,
+     "error_sonda_despues": 0.26588064271607176,
+     "error_sonda_gemelo": 0.25683063183242594
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.022630365819866105,
+     "actualizacion": 0.9584425543786346,
+     "continuidad": {
+      "lag_250": 0.9936995528898003,
+      "lag_1000": 0.9682221348340662,
+      "lag_3000": 0.9243976211530673
+     },
+     "perturbacion": {
+      "desvio_max": 0.043167614746993044,
+      "residuo": 0.002313201637788094
+     },
+     "errores_sonda": {
+      "single": 1.1159555684043205,
+      "bridge": 2.9000948373544064,
+      "decoy": 0.8270766006787685
+     },
+     "unidades": {
+      "activos": 32,
+      "raices": 12,
+      "puentes": 20,
+      "archivados": 0,
+      "total": 32,
+      "despertares": 4
+     },
+     "puentes": {
+      "puentes": 20,
+      "recall": 0.25,
+      "precision": 0.05,
+      "falsos_en_senuelos": 0,
+      "otros": 19
+     },
+     "entropia_pesos": 0.7796388621088307
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.26224135835515205,
+     "bridge": 0.2455222484573313,
+     "decoy": 0.2579574846911523
+    },
+    "error_final_vida": 0.2607236874414162,
+    "error_al_regresar": 0.28222004095516046,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998218476453341,
+     "lag_1000": 0.9995306605091696,
+     "lag_3000": 0.9992068416351252
+    },
+    "actualizacion": 0.8882481448379972,
+    "perturbacion": {
+     "desvio_max": 0.000244759688683871,
+     "residuo": 0.00020745385402985705,
+     "error_sonda_despues": 0.2577978182674481
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.2632166693183882,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.26006045785735515,
+     "error_sonda_gemelo": 0.2628325668694698
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00046505096882287766,
+     "actualizacion": 0.8917257187489628,
+     "continuidad": {
+      "lag_250": 0.9999538923243837,
+      "lag_1000": 0.9998884313437881,
+      "lag_3000": 0.9997684619545968
+     },
+     "perturbacion": {
+      "desvio_max": 0.00011540623037820108,
+      "residuo": 8.238341781285907e-05
+     },
+     "errores_sonda": {
+      "single": 0.27102762885543663,
+      "bridge": 0.24962052623161024,
+      "decoy": 0.25451639341527965
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.7910177316568348,
+     "bridge": 1.906843988599526,
+     "decoy": 0.8483915262776002
+    },
+    "error_final_vida": 1.2317178471052879,
+    "error_al_regresar": 1.2717785913080593,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9997592574465755,
+     "lag_1000": 0.9993275815829304,
+     "lag_3000": 0.998783259538695
+    },
+    "actualizacion": 0.893566529980709,
+    "perturbacion": {
+     "desvio_max": 0.00026571440640965616,
+     "residuo": 0.0002669585691111795,
+     "error_sonda_despues": 1.7910177316568348
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 1.8584743908780603,
+     "self_despues": 1.0,
+     "error_sonda_despues": 1.697280427094995,
+     "error_sonda_gemelo": 1.697280427094995
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0002016890314781028,
+     "actualizacion": 0.8881808811953698,
+     "continuidad": {
+      "lag_250": 0.9999160923361541,
+      "lag_1000": 0.9998448733271869,
+      "lag_3000": 0.9997542685907176
+     },
+     "perturbacion": {
+      "desvio_max": 0.00015912587636812692,
+      "residuo": 0.0002170250969173726
+     },
+     "errores_sonda": {
+      "single": 1.7532519868974454,
+      "bridge": 1.9270970969382717,
+      "decoy": 0.8278036792210269
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.8330410403076864,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 0.39598693693278253,
+    "error_al_regresar": 1.4701557071304119,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9910060114411795,
+     "lag_1000": 0.9618499869198657,
+     "lag_3000": 0.9160680614443448
+    },
+    "actualizacion": 0.8836992948021463,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9510704203596531,
+    "perturbacion": {
+     "desvio_max": 0.055399000625639516,
+     "residuo": 0.0008661514995157785,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9373756895157752,
+     "error_sonda_inmediato": 0.4508976097608821,
+     "self_despues": 0.9993714885068061,
+     "error_sonda_despues": 0.25513034575701177,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02975301761708682,
+     "actualizacion": 0.8622371662105488,
+     "continuidad": {
+      "lag_250": 0.9956048929062027,
+      "lag_1000": 0.9845907763497587,
+      "lag_3000": 0.9592285592872857
+     },
+     "perturbacion": {
+      "desvio_max": 0.021764763384812036,
+      "residuo": 0.0008120734847101643
+     },
+     "errores_sonda": {
+      "single": 1.2043751888623773,
+      "bridge": 1.9599500481823315,
+      "decoy": 0.5434326092432078
+     },
+     "unidades": {
+      "activos": 23,
+      "raices": 11,
+      "puentes": 12,
+      "archivados": 3,
+      "total": 26,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.75,
+      "precision": 0.21428571428571427,
+      "falsos_en_senuelos": 0,
+      "otros": 11
+     },
+     "entropia_pesos": 0.9194185698744483
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 5.649113701822327,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 1.2536207381022249,
+    "error_al_regresar": 2.171264490379836,
+    "unidades": {
+     "activos": 12,
+     "raices": 12,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 12,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9924824935699573,
+     "lag_1000": 0.9695401970457452,
+     "lag_3000": 0.9284960312520129
+    },
+    "actualizacion": 0.9051738691492075,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9528905803821248,
+    "perturbacion": {
+     "desvio_max": 0.09475749226167918,
+     "residuo": 0.0014261928883087874,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9218708374373379,
+     "error_sonda_inmediato": 0.6548632893697575,
+     "self_despues": 0.9988898666872814,
+     "error_sonda_despues": 0.2586606533600315,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03164381007267314,
+     "actualizacion": 0.8465895828242777,
+     "continuidad": {
+      "lag_250": 0.9959320455409056,
+      "lag_1000": 0.9871515559630292,
+      "lag_3000": 0.9638000569400169
+     },
+     "perturbacion": {
+      "desvio_max": 0.03220119084885198,
+      "residuo": 0.0012179893714607953
+     },
+     "errores_sonda": {
+      "single": 1.1233908160049855,
+      "bridge": 4.6591016954587,
+      "decoy": 0.520851697740057
+     },
+     "unidades": {
+      "activos": 11,
+      "raices": 11,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 12,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9863866928464562
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.8330410403076864,
+     "decoy": 0.2929283498834997
+    },
+    "error_final_vida": 0.3893158074823045,
+    "error_al_regresar": 1.4707875244741377,
+    "unidades": {
+     "activos": 29,
+     "raices": 12,
+     "puentes": 17,
+     "archivados": 0,
+     "total": 29,
+     "despertares": 9
+    },
+    "continuidad": {
+     "lag_250": 0.9901287879121294,
+     "lag_1000": 0.9608104229494072,
+     "lag_3000": 0.9139785186020681
+    },
+    "actualizacion": 0.924939807167479,
+    "puentes": {
+     "puentes": 17,
+     "recall": 1.0,
+     "precision": 0.23529411764705882,
+     "falsos_en_senuelos": 4,
+     "otros": 9
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9093273991828345,
+    "perturbacion": {
+     "desvio_max": 0.03947009327564044,
+     "residuo": 0.0018876988277500284,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9967236715401767,
+     "error_sonda_inmediato": 0.2505130176855774,
+     "self_despues": 0.9995568450660294,
+     "error_sonda_despues": 0.2552939439878613,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.017895768150395064,
+     "actualizacion": 0.8856187116147057,
+     "continuidad": {
+      "lag_250": 0.995421086349695,
+      "lag_1000": 0.9826041239019275,
+      "lag_3000": 0.9548836461874192
+     },
+     "perturbacion": {
+      "desvio_max": 0.016101789472931727,
+      "residuo": 0.0014854403659842474
+     },
+     "errores_sonda": {
+      "single": 1.1015837202898084,
+      "bridge": 1.8550609705291143,
+      "decoy": 0.56977219585216
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 11,
+      "puentes": 19,
+      "archivados": 6,
+      "total": 36,
+      "despertares": 8
+     },
+     "puentes": {
+      "puentes": 24,
+      "recall": 0.75,
+      "precision": 0.125,
+      "falsos_en_senuelos": 3,
+      "otros": 18
+     },
+     "entropia_pesos": 0.915033377050716
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.8330398774164273,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 0.3959850051893477,
+    "error_al_regresar": 1.4596544225059098,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9909131032985455,
+     "lag_1000": 0.9617131898158677,
+     "lag_3000": 0.9154073610406988
+    },
+    "actualizacion": 0.8836161281106995,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9510704203596531,
+    "perturbacion": {
+     "desvio_max": 0.055399000625639516,
+     "residuo": 0.0008661514995157785,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9373756895157752,
+     "error_sonda_inmediato": 0.4508976097608821,
+     "self_despues": 0.9993714885068061,
+     "error_sonda_despues": 0.25513034575701177,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.028574421436879383,
+     "actualizacion": 0.8640499624723442,
+     "continuidad": {
+      "lag_250": 0.9954984147118003,
+      "lag_1000": 0.983893755760991,
+      "lag_3000": 0.9581662674550347
+     },
+     "perturbacion": {
+      "desvio_max": 0.02178599171248896,
+      "residuo": 0.000771973855732383
+     },
+     "errores_sonda": {
+      "single": 1.2354525891793358,
+      "bridge": 2.1030971386614574,
+      "decoy": 0.5266762285606228
+     },
+     "unidades": {
+      "activos": 24,
+      "raices": 11,
+      "puentes": 13,
+      "archivados": 4,
+      "total": 28,
+      "despertares": 7
+     },
+     "puentes": {
+      "puentes": 16,
+      "recall": 0.75,
+      "precision": 0.1875,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.9289410465589668
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.833039949391367,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 0.39598569053582616,
+    "error_al_regresar": 0.5393388319777954,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9919144421165705,
+     "lag_1000": 0.9657067579333704,
+     "lag_3000": 0.9179269347408923
+    },
+    "actualizacion": 0.8861178620797323,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9503748006536323,
+    "perturbacion": {
+     "desvio_max": 0.061371961522574625,
+     "residuo": 0.0008779617111983953,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9373451457819784,
+     "error_sonda_inmediato": 0.4508976097608821,
+     "self_despues": 0.9993702601229338,
+     "error_sonda_despues": 0.25513034575701177,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02663789735161637,
+     "actualizacion": 0.8612312445143381,
+     "continuidad": {
+      "lag_250": 0.9956777013804268,
+      "lag_1000": 0.9848559828687747,
+      "lag_3000": 0.9581262847854493
+     },
+     "perturbacion": {
+      "desvio_max": 0.02273246157326092,
+      "residuo": 0.00200949753612667
+     },
+     "errores_sonda": {
+      "single": 1.228605923754266,
+      "bridge": 2.446307747535768,
+      "decoy": 0.5996864919209463
+     },
+     "unidades": {
+      "activos": 25,
+      "raices": 11,
+      "puentes": 14,
+      "archivados": 1,
+      "total": 26,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.75,
+      "precision": 0.21428571428571427,
+      "falsos_en_senuelos": 0,
+      "otros": 11
+     },
+     "entropia_pesos": 0.8960023528853387
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.8330410403076864,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 0.39598693693278253,
+    "error_al_regresar": 1.4701557071304119,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9910060114411795,
+     "lag_1000": 0.9618499869198657,
+     "lag_3000": 0.9160680614443448
+    },
+    "actualizacion": 0.8836992948021463,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9510704203596531,
+    "perturbacion": {
+     "desvio_max": 0.055399000625639516,
+     "residuo": 0.0008661514995157785,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9373756895157752,
+     "error_sonda_inmediato": 0.4508976097608821,
+     "self_despues": 0.9993714885068061,
+     "error_sonda_despues": 0.25513034575701177,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02975301761708682,
+     "actualizacion": 0.8622371662105488,
+     "continuidad": {
+      "lag_250": 0.9956048929062027,
+      "lag_1000": 0.9845907763497587,
+      "lag_3000": 0.9592285592872857
+     },
+     "perturbacion": {
+      "desvio_max": 0.021764763384812036,
+      "residuo": 0.0008120734847101643
+     },
+     "errores_sonda": {
+      "single": 1.2043751888623773,
+      "bridge": 1.9599500481823315,
+      "decoy": 0.5434326092432078
+     },
+     "unidades": {
+      "activos": 23,
+      "raices": 11,
+      "puentes": 12,
+      "archivados": 3,
+      "total": 26,
+      "despertares": 6
+     },
+     "puentes": {
+      "puentes": 14,
+      "recall": 0.75,
+      "precision": 0.21428571428571427,
+      "falsos_en_senuelos": 0,
+      "otros": 11
+     },
+     "entropia_pesos": 0.9194185698744483
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.2505130176855774,
+     "bridge": 0.8330410403076864,
+     "decoy": 0.3020498793049747
+    },
+    "error_final_vida": 0.39598693693278253,
+    "error_al_regresar": 1.4701557071304119,
+    "unidades": {
+     "activos": 16,
+     "raices": 12,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 16,
+     "despertares": 4
+    },
+    "continuidad": {
+     "lag_250": 0.9913363469658854,
+     "lag_1000": 0.9580904429384345,
+     "lag_3000": 0.8859673788582526
+    },
+    "actualizacion": 0.9732838117772251,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.8842267975420937,
+    "perturbacion": {
+     "desvio_max": 0.2362892144655535,
+     "residuo": 0.003738663123711912,
+     "error_sonda_despues": 0.2504182416780698
+    },
+    "lesion": {
+     "self_inmediato": 0.9632992690185045,
+     "error_sonda_inmediato": 0.4508976097608821,
+     "self_despues": 0.998892245012398,
+     "error_sonda_despues": 0.25513034575701177,
+     "error_sonda_gemelo": 0.2552939439878613
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.016566511085626123,
+     "actualizacion": 0.9473802683867392,
+     "continuidad": {
+      "lag_250": 0.9938024684034514,
+      "lag_1000": 0.9673004234648575,
+      "lag_3000": 0.913811736508052
+     },
+     "perturbacion": {
+      "desvio_max": 0.06417117344378198,
+      "residuo": 0.003132519476686954
+     },
+     "errores_sonda": {
+      "single": 0.8174819627780572,
+      "bridge": 1.789571083664164,
+      "decoy": 0.5025479952659317
+     },
+     "unidades": {
+      "activos": 24,
+      "raices": 11,
+      "puentes": 13,
+      "archivados": 4,
+      "total": 28,
+      "despertares": 7
+     },
+     "puentes": {
+      "puentes": 16,
+      "recall": 0.75,
+      "precision": 0.1875,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.8212322583614597
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.27097432836461727,
+     "bridge": 0.24638264995908096,
+     "decoy": 0.26319306307859425
+    },
+    "error_final_vida": 0.2658466431992749,
+    "error_al_regresar": 0.25448852380673215,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998757335018926,
+     "lag_1000": 0.9997335734240544,
+     "lag_3000": 0.9993377552429182
+    },
+    "actualizacion": 0.9178565459650806,
+    "perturbacion": {
+     "desvio_max": 0.00021198090614349407,
+     "residuo": 0.00022555974341115226,
+     "error_sonda_despues": 0.26927174665296433
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.2679603787040714,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.26519309660256274,
+     "error_sonda_gemelo": 0.2657982087572471
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0002816097808466811,
+     "actualizacion": 0.9166501385572712,
+     "continuidad": {
+      "lag_250": 0.9999525662662193,
+      "lag_1000": 0.9999300611683187,
+      "lag_3000": 0.9999212343015665
+     },
+     "perturbacion": {
+      "desvio_max": 0.00010191347954457974,
+      "residuo": 0.00010191347954457974
+     },
+     "errores_sonda": {
+      "single": 0.2717861007834908,
+      "bridge": 0.2473361998944014,
+      "decoy": 0.26395439387768393
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 2.073654479249196,
+     "bridge": 2.988687135595895,
+     "decoy": 0.5588397337376827
+    },
+    "error_final_vida": 1.3521229891976145,
+    "error_al_regresar": 1.968255243307942,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998266839763531,
+     "lag_1000": 0.9996118494959457,
+     "lag_3000": 0.9994887985939431
+    },
+    "actualizacion": 0.9194133239289265,
+    "perturbacion": {
+     "desvio_max": 0.0002894348015467507,
+     "residuo": 0.00036116397817245044,
+     "error_sonda_despues": 2.073654479249196
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 1.9090383439514071,
+     "self_despues": 1.0,
+     "error_sonda_despues": 2.5301647049112903,
+     "error_sonda_gemelo": 2.5301647049112903
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0001769333737258183,
+     "actualizacion": 0.9188662165859542,
+     "continuidad": {
+      "lag_250": 0.9999235499875875,
+      "lag_1000": 0.9998652276992791,
+      "lag_3000": 0.9997128498809946
+     },
+     "perturbacion": {
+      "desvio_max": 0.00010189187654952025,
+      "residuo": 0.0001723652865368991
+     },
+     "errores_sonda": {
+      "single": 2.0772872465545498,
+      "bridge": 3.2222708125524853,
+      "decoy": 0.4474462016645765
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.7029898592051027,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.245526616164737,
+    "error_al_regresar": 0.373242850914558,
+    "unidades": {
+     "activos": 18,
+     "raices": 14,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 18,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9856408394753599,
+     "lag_1000": 0.9421865230233314,
+     "lag_3000": 0.8734349949247804
+    },
+    "actualizacion": 0.9215646980608165,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9603831213878561,
+    "perturbacion": {
+     "desvio_max": 0.08095217755351258,
+     "residuo": 0.000898509530439566,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.9066821615208648,
+     "error_sonda_inmediato": 0.5819278080565677,
+     "self_despues": 0.9814508035867928,
+     "error_sonda_despues": 0.25902638780362347,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.07766903582808204,
+     "actualizacion": 0.9486764533268065,
+     "continuidad": {
+      "lag_250": 0.9920853092235414,
+      "lag_1000": 0.974655419338252,
+      "lag_3000": 0.9328555017821092
+     },
+     "perturbacion": {
+      "desvio_max": 0.025173228043492313,
+      "residuo": 0.0010188443618297793
+     },
+     "errores_sonda": {
+      "single": 1.0375637656293446,
+      "bridge": 2.7579185320659256,
+      "decoy": 0.5118981925466385
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 1,
+      "total": 29,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.75,
+      "precision": 0.17647058823529413,
+      "falsos_en_senuelos": 0,
+      "otros": 14
+     },
+     "entropia_pesos": 0.9224686450975818
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 5.5257054716687115,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.8946144136158305,
+    "error_al_regresar": 0.8489999225243644,
+    "unidades": {
+     "activos": 14,
+     "raices": 14,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 14,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9856331897528828,
+     "lag_1000": 0.9364289130924763,
+     "lag_3000": 0.8671453220891007
+    },
+    "actualizacion": 0.908388518613621,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9699455857001935,
+    "perturbacion": {
+     "desvio_max": 0.11495815732935877,
+     "residuo": 0.0012483083904023667,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.8478986374406485,
+     "error_sonda_inmediato": 0.40532050666798847,
+     "self_despues": 0.9424463167494797,
+     "error_sonda_despues": 0.2845029311363626,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.08692333750473713,
+     "actualizacion": 0.9296744400295306,
+     "continuidad": {
+      "lag_250": 0.992392032247278,
+      "lag_1000": 0.9742736767875536,
+      "lag_3000": 0.9354385989149101
+     },
+     "perturbacion": {
+      "desvio_max": 0.0446425225315944,
+      "residuo": 0.002715416470779962
+     },
+     "errores_sonda": {
+      "single": 1.2862106306958878,
+      "bridge": 4.347177697826593,
+      "decoy": 0.7130121720172904
+     },
+     "unidades": {
+      "activos": 12,
+      "raices": 12,
+      "puentes": 0,
+      "archivados": 0,
+      "total": 12,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9729379633167811
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.702991014072988,
+     "decoy": 0.2520450146351313
+    },
+    "error_final_vida": 1.2436631020494702,
+    "error_al_regresar": 0.37759731919082073,
+    "unidades": {
+     "activos": 29,
+     "raices": 14,
+     "puentes": 15,
+     "archivados": 0,
+     "total": 29,
+     "despertares": 5
+    },
+    "continuidad": {
+     "lag_250": 0.9851145796113171,
+     "lag_1000": 0.9439108744179883,
+     "lag_3000": 0.8837989768137696
+    },
+    "actualizacion": 0.9256591248814053,
+    "puentes": {
+     "puentes": 15,
+     "recall": 1.0,
+     "precision": 0.26666666666666666,
+     "falsos_en_senuelos": 3,
+     "otros": 8
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9187253203685647,
+    "perturbacion": {
+     "desvio_max": 0.05807030084088949,
+     "residuo": 0.0014894881756749925,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.9104116752297764,
+     "error_sonda_inmediato": 0.6102087283341188,
+     "self_despues": 0.978773856947832,
+     "error_sonda_despues": 0.2802882547399682,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.05554840341824474,
+     "actualizacion": 0.9413304813569101,
+     "continuidad": {
+      "lag_250": 0.9918875441606423,
+      "lag_1000": 0.9740000551887993,
+      "lag_3000": 0.9341142646365806
+     },
+     "perturbacion": {
+      "desvio_max": 0.023505939563690292,
+      "residuo": 0.0009420079254241695
+     },
+     "errores_sonda": {
+      "single": 1.0068396843956364,
+      "bridge": 2.764857738343627,
+      "decoy": 0.4795081061300177
+     },
+     "unidades": {
+      "activos": 36,
+      "raices": 12,
+      "puentes": 24,
+      "archivados": 1,
+      "total": 37,
+      "despertares": 8
+     },
+     "puentes": {
+      "puentes": 25,
+      "recall": 0.75,
+      "precision": 0.12,
+      "falsos_en_senuelos": 4,
+      "otros": 18
+     },
+     "entropia_pesos": 0.9217814027951835
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.7029898592051027,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.245526616164737,
+    "error_al_regresar": 0.373242850914558,
+    "unidades": {
+     "activos": 18,
+     "raices": 14,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 18,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9856408394753599,
+     "lag_1000": 0.9421865230233314,
+     "lag_3000": 0.8734349949247804
+    },
+    "actualizacion": 0.9215646980608165,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9603831213878561,
+    "perturbacion": {
+     "desvio_max": 0.08095217755351258,
+     "residuo": 0.000898509530439566,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.9066821615208648,
+     "error_sonda_inmediato": 0.5819278080565677,
+     "self_despues": 0.9814508035867928,
+     "error_sonda_despues": 0.25902638780362347,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.07767292010066473,
+     "actualizacion": 0.9489180096329382,
+     "continuidad": {
+      "lag_250": 0.9920455507577285,
+      "lag_1000": 0.9744993903993946,
+      "lag_3000": 0.9325524703800594
+     },
+     "perturbacion": {
+      "desvio_max": 0.025119496865052326,
+      "residuo": 0.0009363446776850734
+     },
+     "errores_sonda": {
+      "single": 1.0375678858260837,
+      "bridge": 2.7581031322446914,
+      "decoy": 0.5118802775000084
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 1,
+      "total": 29,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.75,
+      "precision": 0.17647058823529413,
+      "falsos_en_senuelos": 0,
+      "otros": 14
+     },
+     "entropia_pesos": 0.9224907101660992
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.7029898592051027,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.245526616164737,
+    "error_al_regresar": 0.34668932693280774,
+    "unidades": {
+     "activos": 18,
+     "raices": 14,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 18,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9860188772070261,
+     "lag_1000": 0.943396690760045,
+     "lag_3000": 0.8706341127496486
+    },
+    "actualizacion": 0.9212002062160312,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9602654632801535,
+    "perturbacion": {
+     "desvio_max": 0.08511735893175731,
+     "residuo": 0.0009049374624959181,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.9064541799167127,
+     "error_sonda_inmediato": 0.5819278080565677,
+     "self_despues": 0.981443323663679,
+     "error_sonda_despues": 0.25902638780362347,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.07474421707493029,
+     "actualizacion": 0.9476740669991999,
+     "continuidad": {
+      "lag_250": 0.9922727776992142,
+      "lag_1000": 0.9754869984488593,
+      "lag_3000": 0.9324623971382945
+     },
+     "perturbacion": {
+      "desvio_max": 0.02727395812463207,
+      "residuo": 0.0010211567968413868
+     },
+     "errores_sonda": {
+      "single": 1.1340103982845058,
+      "bridge": 2.760023360606996,
+      "decoy": 0.5108967862052733
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 0,
+      "total": 28,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 16,
+      "recall": 0.75,
+      "precision": 0.1875,
+      "falsos_en_senuelos": 0,
+      "otros": 13
+     },
+     "entropia_pesos": 0.9113766026851046
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.7029898592051027,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.245526616164737,
+    "error_al_regresar": 0.373242850914558,
+    "unidades": {
+     "activos": 18,
+     "raices": 14,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 18,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9856408394753599,
+     "lag_1000": 0.9421865230233314,
+     "lag_3000": 0.8734349949247804
+    },
+    "actualizacion": 0.9215646980608165,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9603831213878561,
+    "perturbacion": {
+     "desvio_max": 0.08095217755351258,
+     "residuo": 0.000898509530439566,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.9066821615208648,
+     "error_sonda_inmediato": 0.5819278080565677,
+     "self_despues": 0.9814508035867928,
+     "error_sonda_despues": 0.25902638780362347,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.07766903582808204,
+     "actualizacion": 0.9486764533268065,
+     "continuidad": {
+      "lag_250": 0.9920853092235414,
+      "lag_1000": 0.974655419338252,
+      "lag_3000": 0.9328555017821092
+     },
+     "perturbacion": {
+      "desvio_max": 0.025173228043492313,
+      "residuo": 0.0010188443618297793
+     },
+     "errores_sonda": {
+      "single": 1.0375637656293446,
+      "bridge": 2.7579185320659256,
+      "decoy": 0.5118981925466385
+     },
+     "unidades": {
+      "activos": 28,
+      "raices": 12,
+      "puentes": 16,
+      "archivados": 1,
+      "total": 29,
+      "despertares": 5
+     },
+     "puentes": {
+      "puentes": 17,
+      "recall": 0.75,
+      "precision": 0.17647058823529413,
+      "falsos_en_senuelos": 0,
+      "otros": 14
+     },
+     "entropia_pesos": 0.9224686450975818
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.2770847674156295,
+     "bridge": 2.7029898592051027,
+     "decoy": 0.256723056011815
+    },
+    "error_final_vida": 1.245526616164737,
+    "error_al_regresar": 0.373242850914558,
+    "unidades": {
+     "activos": 18,
+     "raices": 14,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 18,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9876353334631265,
+     "lag_1000": 0.9551191275976713,
+     "lag_3000": 0.8909951523884135
+    },
+    "actualizacion": 0.9862710888985595,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9092400420720094,
+    "perturbacion": {
+     "desvio_max": 0.2481267782389297,
+     "residuo": 0.0046706488550888395,
+     "error_sonda_despues": 0.27678114226697326
+    },
+    "lesion": {
+     "self_inmediato": 0.944145818742744,
+     "error_sonda_inmediato": 0.5819278080565677,
+     "self_despues": 0.9859518169330367,
+     "error_sonda_despues": 0.25902638780362347,
+     "error_sonda_gemelo": 0.28085073991953136
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.03617879163650106,
+     "actualizacion": 0.9767248566014397,
+     "continuidad": {
+      "lag_250": 0.9922038516688244,
+      "lag_1000": 0.9745332827949035,
+      "lag_3000": 0.9178050636970878
+     },
+     "perturbacion": {
+      "desvio_max": 0.04768962173941693,
+      "residuo": 0.00683932727134369
+     },
+     "errores_sonda": {
+      "single": 1.015098193883934,
+      "bridge": 2.8028874469407583,
+      "decoy": 0.42586947103999256
+     },
+     "unidades": {
+      "activos": 30,
+      "raices": 12,
+      "puentes": 18,
+      "archivados": 1,
+      "total": 31,
+      "despertares": 3
+     },
+     "puentes": {
+      "puentes": 19,
+      "recall": 0.75,
+      "precision": 0.15789473684210525,
+      "falsos_en_senuelos": 0,
+      "otros": 16
+     },
+     "entropia_pesos": 0.8124108472361309
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.2656703836605412,
+     "bridge": 0.2523940127169683,
+     "decoy": 0.25118546800042113
+    },
+    "error_final_vida": 0.26182172716875207,
+    "error_al_regresar": 0.2685005085583219,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998842071794334,
+     "lag_1000": 0.9997000255425095,
+     "lag_3000": 0.9996158031321256
+    },
+    "actualizacion": 0.9111290399281651,
+    "perturbacion": {
+     "desvio_max": 0.00058462018351646,
+     "residuo": 0.00039513392093267624,
+     "error_sonda_despues": 0.2649660530182352
+    },
+    "lesion": {
+     "self_inmediato": 1.0000000000000002,
+     "error_sonda_inmediato": 0.2600508035697847,
+     "self_despues": 1.0000000000000002,
+     "error_sonda_despues": 0.25846009577555007,
+     "error_sonda_gemelo": 0.26459811261592114
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.000455630928715145,
+     "actualizacion": 0.909963146617959,
+     "continuidad": {
+      "lag_250": 0.9999463387452517,
+      "lag_1000": 0.9999036906638122,
+      "lag_3000": 0.9997918178033693
+     },
+     "perturbacion": {
+      "desvio_max": 0.00012526380351407518,
+      "residuo": 0.00021416476258173667
+     },
+     "errores_sonda": {
+      "single": 0.2546381701568858,
+      "bridge": 0.26176083681821294,
+      "decoy": 0.25805862724197026
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.6549932027122871,
+     "bridge": 3.196855327133163,
+     "decoy": 1.2205320000097177
+    },
+    "error_final_vida": 1.4088449516253456,
+    "error_al_regresar": 1.2053028604059175,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9997247399577646,
+     "lag_1000": 0.9991907564507346,
+     "lag_3000": 0.9988926278124781
+    },
+    "actualizacion": 0.9119119987624728,
+    "perturbacion": {
+     "desvio_max": 0.0004664941699924485,
+     "residuo": 0.0005438936306254027,
+     "error_sonda_despues": 1.6549932027122871
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 1.9594249746068304,
+     "self_despues": 1.0000000000000002,
+     "error_sonda_despues": 2.255420272917031,
+     "error_sonda_gemelo": 2.255420272917031
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00021291117372979063,
+     "actualizacion": 0.9091385490810108,
+     "continuidad": {
+      "lag_250": 0.9999241789736983,
+      "lag_1000": 0.9998614123568718,
+      "lag_3000": 0.9997225246838906
+     },
+     "perturbacion": {
+      "desvio_max": 0.00012211782335258548,
+      "residuo": 0.00011308932848132919
+     },
+     "errores_sonda": {
+      "single": 1.6403807081674764,
+      "bridge": 3.1957018512026236,
+      "decoy": 1.0782768412124688
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.828970846080341,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.5303740507949016,
+    "error_al_regresar": 0.8077219233856484,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.989012596058281,
+     "lag_1000": 0.9656209863168328,
+     "lag_3000": 0.936475948456937
+    },
+    "actualizacion": 0.9361448492439004,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9507244573700471,
+    "perturbacion": {
+     "desvio_max": 0.11648764947331725,
+     "residuo": 0.0011113116731203895,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9397563408096098,
+     "error_sonda_inmediato": 0.5333872820292658,
+     "self_despues": 0.9659258235277849,
+     "error_sonda_despues": 0.37273210176556926,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02814891001890063,
+     "actualizacion": 0.9375968446537802,
+     "continuidad": {
+      "lag_250": 0.9929601015331577,
+      "lag_1000": 0.9776555705390799,
+      "lag_3000": 0.944729048252098
+     },
+     "perturbacion": {
+      "desvio_max": 0.04426178371330369,
+      "residuo": 0.0019000060992170956
+     },
+     "errores_sonda": {
+      "single": 0.3828935212095498,
+      "bridge": 2.037950610747746,
+      "decoy": 0.28714955737337317
+     },
+     "unidades": {
+      "activos": 16,
+      "raices": 11,
+      "puentes": 5,
+      "archivados": 4,
+      "total": 20,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 8,
+      "recall": 0.75,
+      "precision": 0.5,
+      "falsos_en_senuelos": 0,
+      "otros": 4
+     },
+     "entropia_pesos": 0.9390273069497947
+    }
+   },
+   "sin_puentes": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 4.152531112000062,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.9155062900560463,
+    "error_al_regresar": 0.9057056170845758,
+    "unidades": {
+     "activos": 13,
+     "raices": 13,
+     "puentes": 0,
+     "archivados": 0,
+     "total": 13,
+     "despertares": 1
+    },
+    "continuidad": {
+     "lag_250": 0.9899543206632121,
+     "lag_1000": 0.9641433495396211,
+     "lag_3000": 0.9294160174223951
+    },
+    "actualizacion": 0.957426891740393,
+    "puentes": {
+     "puentes": 0,
+     "recall": 0.0,
+     "precision": NaN,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.978359468196332,
+    "perturbacion": {
+     "desvio_max": 0.1472784860218841,
+     "residuo": 0.0015324852955825863,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.8596358520855076,
+     "error_sonda_inmediato": 0.43858288121993744,
+     "self_despues": 0.9895919274705783,
+     "error_sonda_despues": 0.23822718463200898,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.031828390829146236,
+     "actualizacion": 0.9462516696454295,
+     "continuidad": {
+      "lag_250": 0.9930493262531535,
+      "lag_1000": 0.9776224661306602,
+      "lag_3000": 0.944236366066362
+     },
+     "perturbacion": {
+      "desvio_max": 0.05682597098939102,
+      "residuo": 0.002331767641398412
+     },
+     "errores_sonda": {
+      "single": 0.3834007906241591,
+      "bridge": 4.123408104058947,
+      "decoy": 0.28644299348470775
+     },
+     "unidades": {
+      "activos": 11,
+      "raices": 11,
+      "puentes": 0,
+      "archivados": 1,
+      "total": 12,
+      "despertares": 1
+     },
+     "puentes": {
+      "puentes": 0,
+      "recall": 0.0,
+      "precision": NaN,
+      "falsos_en_senuelos": 0,
+      "otros": 0
+     },
+     "entropia_pesos": 0.9828341122176222
+    }
+   },
+   "solo_coactivacion": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.828978850769334,
+     "decoy": 0.26243329238553226
+    },
+    "error_final_vida": 0.5182508406777141,
+    "error_al_regresar": 0.8008989165086184,
+    "unidades": {
+     "activos": 31,
+     "raices": 13,
+     "puentes": 18,
+     "archivados": 1,
+     "total": 32,
+     "despertares": 9
+    },
+    "continuidad": {
+     "lag_250": 0.9881307088606318,
+     "lag_1000": 0.9666609377911997,
+     "lag_3000": 0.9312896703404403
+    },
+    "actualizacion": 0.9658927037654327,
+    "puentes": {
+     "puentes": 19,
+     "recall": 1.0,
+     "precision": 0.21052631578947367,
+     "falsos_en_senuelos": 4,
+     "otros": 11
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9188781143695637,
+    "perturbacion": {
+     "desvio_max": 0.05089075451215863,
+     "residuo": 0.0008304915583323413,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9012995614516168,
+     "error_sonda_inmediato": 0.8812986954105417,
+     "self_despues": 0.9856028599869231,
+     "error_sonda_despues": 0.23920544121230547,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.026250702747909305,
+     "actualizacion": 0.955266415315249,
+     "continuidad": {
+      "lag_250": 0.9931129429160874,
+      "lag_1000": 0.9791521296162123,
+      "lag_3000": 0.944373701947962
+     },
+     "perturbacion": {
+      "desvio_max": 0.027819032669335053,
+      "residuo": 0.0011310703705809527
+     },
+     "errores_sonda": {
+      "single": 0.3827169234598432,
+      "bridge": 2.0644148124940953,
+      "decoy": 0.2618828318003321
+     },
+     "unidades": {
+      "activos": 29,
+      "raices": 11,
+      "puentes": 18,
+      "archivados": 5,
+      "total": 34,
+      "despertares": 9
+     },
+     "puentes": {
+      "puentes": 22,
+      "recall": 0.75,
+      "precision": 0.18181818181818182,
+      "falsos_en_senuelos": 3,
+      "otros": 15
+     },
+     "entropia_pesos": 0.8975720782530062
+    }
+   },
+   "sin_inhibicion": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.828970846080341,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.5303740507949016,
+    "error_al_regresar": 0.8077219233856484,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.989012596058281,
+     "lag_1000": 0.9656209863168328,
+     "lag_3000": 0.936475948456937
+    },
+    "actualizacion": 0.9361448492439004,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9507244573700471,
+    "perturbacion": {
+     "desvio_max": 0.11648764947331725,
+     "residuo": 0.0011113116731203895,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9397563408096098,
+     "error_sonda_inmediato": 0.5333872820292658,
+     "self_despues": 0.9659258235277849,
+     "error_sonda_despues": 0.37273210176556926,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.028054112865474212,
+     "actualizacion": 0.9377385925569334,
+     "continuidad": {
+      "lag_250": 0.9929303298372424,
+      "lag_1000": 0.9776297241078777,
+      "lag_3000": 0.9442789190813812
+     },
+     "perturbacion": {
+      "desvio_max": 0.044354229155701974,
+      "residuo": 0.001821284426685485
+     },
+     "errores_sonda": {
+      "single": 0.3825567323214332,
+      "bridge": 2.045436975784562,
+      "decoy": 0.28716213889797726
+     },
+     "unidades": {
+      "activos": 16,
+      "raices": 11,
+      "puentes": 5,
+      "archivados": 4,
+      "total": 20,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 8,
+      "recall": 0.75,
+      "precision": 0.5,
+      "falsos_en_senuelos": 0,
+      "otros": 4
+     },
+     "entropia_pesos": 0.9381791281473937
+    }
+   },
+   "sin_poda": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.8287902232576627,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.5303032110993292,
+    "error_al_regresar": 0.7451371266231778,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 0
+    },
+    "continuidad": {
+     "lag_250": 0.9896136224312407,
+     "lag_1000": 0.9673926571660663,
+     "lag_3000": 0.9355848490967716
+    },
+    "actualizacion": 0.9367898825170917,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9502973746585003,
+    "perturbacion": {
+     "desvio_max": 0.11582488351420084,
+     "residuo": 0.0011121706544578308,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9397485737172404,
+     "error_sonda_inmediato": 0.5333872820292658,
+     "self_despues": 0.9659214415041913,
+     "error_sonda_despues": 0.37273210176556926,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02784251769518198,
+     "actualizacion": 0.9382755099495664,
+     "continuidad": {
+      "lag_250": 0.9931658739009585,
+      "lag_1000": 0.9782729281203589,
+      "lag_3000": 0.9440436074336322
+     },
+     "perturbacion": {
+      "desvio_max": 0.04487944668602417,
+      "residuo": 0.0018431507855430837
+     },
+     "errores_sonda": {
+      "single": 0.3828935212095498,
+      "bridge": 2.038267707259427,
+      "decoy": 0.28709796896625717
+     },
+     "unidades": {
+      "activos": 19,
+      "raices": 11,
+      "puentes": 8,
+      "archivados": 1,
+      "total": 20,
+      "despertares": 0
+     },
+     "puentes": {
+      "puentes": 8,
+      "recall": 0.75,
+      "precision": 0.5,
+      "falsos_en_senuelos": 0,
+      "otros": 4
+     },
+     "entropia_pesos": 0.8846439502154742
+    }
+   },
+   "sin_herencia": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.828970846080341,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.5303740507949016,
+    "error_al_regresar": 0.8077219233856484,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.989012596058281,
+     "lag_1000": 0.9656209863168328,
+     "lag_3000": 0.936475948456937
+    },
+    "actualizacion": 0.9361448492439004,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9507244573700471,
+    "perturbacion": {
+     "desvio_max": 0.11648764947331725,
+     "residuo": 0.0011113116731203895,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9397563408096098,
+     "error_sonda_inmediato": 0.5333872820292658,
+     "self_despues": 0.9659258235277849,
+     "error_sonda_despues": 0.37273210176556926,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.02814891001890063,
+     "actualizacion": 0.9375968446537802,
+     "continuidad": {
+      "lag_250": 0.9929601015331577,
+      "lag_1000": 0.9776555705390799,
+      "lag_3000": 0.944729048252098
+     },
+     "perturbacion": {
+      "desvio_max": 0.04426178371330369,
+      "residuo": 0.0019000060992170956
+     },
+     "errores_sonda": {
+      "single": 0.3828935212095498,
+      "bridge": 2.037950610747746,
+      "decoy": 0.28714955737337317
+     },
+     "unidades": {
+      "activos": 16,
+      "raices": 11,
+      "puentes": 5,
+      "archivados": 4,
+      "total": 20,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 8,
+      "recall": 0.75,
+      "precision": 0.5,
+      "falsos_en_senuelos": 0,
+      "otros": 4
+     },
+     "entropia_pesos": 0.9390273069497947
+    }
+   },
+   "sin_tope_de_peso": {
+    "errores_sonda": {
+     "single": 0.29281530997936983,
+     "bridge": 1.828970846080341,
+     "decoy": 0.3022489072634059
+    },
+    "error_final_vida": 0.5303740507949016,
+    "error_al_regresar": 0.8077219233856484,
+    "unidades": {
+     "activos": 17,
+     "raices": 13,
+     "puentes": 4,
+     "archivados": 0,
+     "total": 17,
+     "despertares": 2
+    },
+    "continuidad": {
+     "lag_250": 0.9891224718839361,
+     "lag_1000": 0.9621710650312694,
+     "lag_3000": 0.9117379454575921
+    },
+    "actualizacion": 0.9808504906569161,
+    "puentes": {
+     "puentes": 4,
+     "recall": 1.0,
+     "precision": 1.0,
+     "falsos_en_senuelos": 0,
+     "otros": 0
+    },
+    "organizacion_ari": 1.0,
+    "entropia_pesos": 0.9241947856996012,
+    "perturbacion": {
+     "desvio_max": 0.4350324057901711,
+     "residuo": 0.0073836414548772294,
+     "error_sonda_despues": 0.2915746241290275
+    },
+    "lesion": {
+     "self_inmediato": 0.9445317414252793,
+     "error_sonda_inmediato": 0.5333872820292658,
+     "self_despues": 0.980244006322774,
+     "error_sonda_despues": 0.37273210176556926,
+     "error_sonda_gemelo": 0.30085324790592455
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.015630329139548982,
+     "actualizacion": 0.9678191353359386,
+     "continuidad": {
+      "lag_250": 0.9927552873306308,
+      "lag_1000": 0.9737377327576475,
+      "lag_3000": 0.9217054411073041
+     },
+     "perturbacion": {
+      "desvio_max": 0.1366921006970383,
+      "residuo": 0.007676472230285107
+     },
+     "errores_sonda": {
+      "single": 0.3817850607511478,
+      "bridge": 2.0813371270525,
+      "decoy": 0.2948318086269347
+     },
+     "unidades": {
+      "activos": 16,
+      "raices": 11,
+      "puentes": 5,
+      "archivados": 4,
+      "total": 20,
+      "despertares": 2
+     },
+     "puentes": {
+      "puentes": 8,
+      "recall": 0.75,
+      "precision": 0.5,
+      "falsos_en_senuelos": 0,
+      "otros": 4
+     },
+     "entropia_pesos": 0.8893862809099664
+    }
+   },
+   "constitucion": {
+    "errores_sonda": {
+     "single": 0.2479593356951005,
+     "bridge": 0.2585691114270124,
+     "decoy": 0.2563916211829761
+    },
+    "error_final_vida": 0.2618197385647161,
+    "error_al_regresar": 0.29881923059784066,
+    "unidades": {
+     "recuerdos": 7000,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9998114991763469,
+     "lag_1000": 0.9995225206334375,
+     "lag_3000": 0.9992106545376277
+    },
+    "actualizacion": 0.8057081683090819,
+    "perturbacion": {
+     "desvio_max": 0.0002467182610063068,
+     "residuo": 0.00021038687055610628,
+     "error_sonda_despues": 0.24631414986852856
+    },
+    "lesion": {
+     "self_inmediato": 1.0,
+     "error_sonda_inmediato": 0.24268011205543671,
+     "self_despues": 1.0,
+     "error_sonda_despues": 0.24663177294181673,
+     "error_sonda_gemelo": 0.249000286585869
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.0002992742030799578,
+     "actualizacion": 0.7958324621675983,
+     "continuidad": {
+      "lag_250": 0.9999571571353058,
+      "lag_1000": 0.9999329079083119,
+      "lag_3000": 0.9998912065573281
+     },
+     "perturbacion": {
+      "desvio_max": 0.00014555609313438023,
+      "residuo": 0.00014555609313438023
+     },
+     "errores_sonda": {
+      "single": 0.26409107595501957,
+      "bridge": 0.2512510509145931,
+      "decoy": 0.2665176037859848
+     },
+     "unidades": {
+      "recuerdos": 7000,
+      "intereses": 8
+     }
+    }
+   },
+   "constitucion_memoria_acotada": {
+    "errores_sonda": {
+     "single": 1.6135406945922468,
+     "bridge": 1.7289831191692102,
+     "decoy": 0.7189073173762562
+    },
+    "error_final_vida": 1.0241657980901828,
+    "error_al_regresar": 0.7397424564363199,
+    "unidades": {
+     "recuerdos": 40,
+     "intereses": 8
+    },
+    "continuidad": {
+     "lag_250": 0.9997384096250052,
+     "lag_1000": 0.9993560506434462,
+     "lag_3000": 0.9988149602013813
+    },
+    "actualizacion": 0.804010974429728,
+    "perturbacion": {
+     "desvio_max": 0.00039568426585112615,
+     "residuo": 0.00026534212638445326,
+     "error_sonda_despues": 1.6135406945922468
+    },
+    "lesion": {
+     "self_inmediato": 1.0000000000000002,
+     "error_sonda_inmediato": 1.7226913700471553,
+     "self_despues": 1.0,
+     "error_sonda_despues": 1.2473084758975586,
+     "error_sonda_gemelo": 1.2473084758975586
+    },
+    "bucle": {
+     "cambio_por_contexto_propio": 0.00032005621813313567,
+     "actualizacion": 0.7984027299454788,
+     "continuidad": {
+      "lag_250": 0.9999014913605132,
+      "lag_1000": 0.9998315633397807,
+      "lag_3000": 0.9996816565086913
+     },
+     "perturbacion": {
+      "desvio_max": 0.0004985001008647183,
+      "residuo": 0.0005892902894716612
+     },
+     "errores_sonda": {
+      "single": 1.6136021448543936,
+      "bridge": 1.744695807384101,
+      "decoy": 0.777483822117022
+     },
+     "unidades": {
+      "recuerdos": 40,
+      "intereses": 8
+     }
+    }
+   }
+  }
+ ],
+ "especificidad": [
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.9284678814779781,
+    "margen": 0.030821363447675998
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.79200955080053,
+    "margen": 0.08806765916258825
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.5739067871139345,
+    "margen": 0.17995505123854194
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8469245437274889,
+    "margen": 0.09031908337700323
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.739288398490826,
+    "margen": 0.12631914103589578
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.5030826456068722,
+    "margen": 0.23611915044399878
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.923034556645509,
+    "margen": 0.043954750540910935
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8113676486865019,
+    "margen": 0.10508333208157682
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.5629654406751052,
+    "margen": 0.2781577196827441
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.9168736740007657,
+    "margen": 0.03929758465452504
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8401827766362945,
+    "margen": 0.06984829312576768
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.6362540878596415,
+    "margen": 0.19956074365042
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8791537093840078,
+    "margen": 0.06205530106852849
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.7735675189707147,
+    "margen": 0.11388275189470905
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.4988963741351968,
+    "margen": 0.32384264871397334
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8097141815306999,
+    "margen": 0.07068920245765448
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.6254730758481951,
+    "margen": 0.12529612441710727
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.448365633525941,
+    "margen": 0.26446069833615454
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.898946705949702,
+    "margen": 0.03252037880162519
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8102528297039222,
+    "margen": 0.08225782199481087
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.572412760485437,
+    "margen": 0.3206605641226794
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.9353170799994662,
+    "margen": 0.03727849901009911
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8468463277753411,
+    "margen": 0.10364986991635992
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.6640231573781409,
+    "margen": 0.23276908760893034
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8296989660102587,
+    "margen": 0.08734003405732838
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.6805601139130696,
+    "margen": 0.16086558259023787
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.46597456997681236,
+    "margen": 0.33416632083978026
+   }
+  },
+  {
+   "estructural": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.9237385590479429,
+    "margen": 0.0367293031582371
+   },
+   "sin_tope_de_peso": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.8215940676791182,
+    "margen": 0.1150764116857786
+   },
+   "constitucion": {
+    "aciertos": 1.0,
+    "similitud_entre_agentes": 0.598956016216133,
+    "margen": 0.2825880094746738
+   }
+  }
+ ],
+ "mundo_denso": [
+  {
+   "estructural": {
+    "puentes": 15,
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "falsos_en_senuelos": 2,
+    "otros": 3,
+    "nucleos": 31,
+    "entropia_pesos": 0.9272234542515113,
+    "error_par_contradictorio": 1.4046355185484631
+   },
+   "sin_inhibicion": {
+    "puentes": 15,
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "falsos_en_senuelos": 2,
+    "otros": 3,
+    "nucleos": 31,
+    "entropia_pesos": 0.9284498087921562,
+    "error_par_contradictorio": 1.410637097776213
+   },
+   "sin_herencia": {
+    "puentes": 15,
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "falsos_en_senuelos": 2,
+    "otros": 3,
+    "nucleos": 31,
+    "entropia_pesos": 0.9272234542515113,
+    "error_par_contradictorio": 1.4046355185484631
+   },
+   "solo_coactivacion": {
+    "puentes": 29,
+    "recall": 1.0,
+    "precision": 0.3448275862068966,
+    "falsos_en_senuelos": 8,
+    "otros": 11,
+    "nucleos": 46,
+    "entropia_pesos": 0.9130043292232578,
+    "error_par_contradictorio": 1.4269349470426633
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 29,
+    "recall": 1.0,
+    "precision": 0.3448275862068966,
+    "falsos_en_senuelos": 3,
+    "otros": 16,
+    "nucleos": 45,
+    "entropia_pesos": 0.9048841772219296,
+    "error_par_contradictorio": 3.087397441010455
+   },
+   "sin_inhibicion": {
+    "puentes": 28,
+    "recall": 1.0,
+    "precision": 0.35714285714285715,
+    "falsos_en_senuelos": 3,
+    "otros": 15,
+    "nucleos": 44,
+    "entropia_pesos": 0.9074382257135419,
+    "error_par_contradictorio": 3.0873664282346156
+   },
+   "sin_herencia": {
+    "puentes": 29,
+    "recall": 1.0,
+    "precision": 0.3448275862068966,
+    "falsos_en_senuelos": 3,
+    "otros": 16,
+    "nucleos": 45,
+    "entropia_pesos": 0.9048841772219296,
+    "error_par_contradictorio": 3.087397441010455
+   },
+   "solo_coactivacion": {
+    "puentes": 35,
+    "recall": 1.0,
+    "precision": 0.2857142857142857,
+    "falsos_en_senuelos": 8,
+    "otros": 17,
+    "nucleos": 51,
+    "entropia_pesos": 0.9089363981885982,
+    "error_par_contradictorio": 3.084602122404872
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 26,
+    "recall": 1.0,
+    "precision": 0.38461538461538464,
+    "falsos_en_senuelos": 3,
+    "otros": 13,
+    "nucleos": 42,
+    "entropia_pesos": 0.9210479048629187,
+    "error_par_contradictorio": 2.042252309312661
+   },
+   "sin_inhibicion": {
+    "puentes": 26,
+    "recall": 1.0,
+    "precision": 0.38461538461538464,
+    "falsos_en_senuelos": 3,
+    "otros": 13,
+    "nucleos": 42,
+    "entropia_pesos": 0.9248964638307136,
+    "error_par_contradictorio": 2.0419570416917905
+   },
+   "sin_herencia": {
+    "puentes": 26,
+    "recall": 1.0,
+    "precision": 0.38461538461538464,
+    "falsos_en_senuelos": 3,
+    "otros": 13,
+    "nucleos": 42,
+    "entropia_pesos": 0.9210479048629187,
+    "error_par_contradictorio": 2.042252309312661
+   },
+   "solo_coactivacion": {
+    "puentes": 36,
+    "recall": 1.0,
+    "precision": 0.2777777777777778,
+    "falsos_en_senuelos": 8,
+    "otros": 18,
+    "nucleos": 52,
+    "entropia_pesos": 0.9185394981658564,
+    "error_par_contradictorio": 2.1494384728418097
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 27,
+    "recall": 0.9,
+    "precision": 0.3333333333333333,
+    "falsos_en_senuelos": 4,
+    "otros": 14,
+    "nucleos": 43,
+    "entropia_pesos": 0.924158423552018,
+    "error_par_contradictorio": 2.143099349305751
+   },
+   "sin_inhibicion": {
+    "puentes": 28,
+    "recall": 0.9,
+    "precision": 0.32142857142857145,
+    "falsos_en_senuelos": 4,
+    "otros": 15,
+    "nucleos": 44,
+    "entropia_pesos": 0.9191325920096345,
+    "error_par_contradictorio": 1.9444291659242452
+   },
+   "sin_herencia": {
+    "puentes": 27,
+    "recall": 0.9,
+    "precision": 0.3333333333333333,
+    "falsos_en_senuelos": 4,
+    "otros": 14,
+    "nucleos": 43,
+    "entropia_pesos": 0.924158423552018,
+    "error_par_contradictorio": 2.143099349305751
+   },
+   "solo_coactivacion": {
+    "puentes": 41,
+    "recall": 0.9,
+    "precision": 0.21951219512195122,
+    "falsos_en_senuelos": 8,
+    "otros": 24,
+    "nucleos": 57,
+    "entropia_pesos": 0.9090347217216936,
+    "error_par_contradictorio": 2.5238339114589556
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 13,
+    "recall": 1.0,
+    "precision": 0.7692307692307693,
+    "falsos_en_senuelos": 0,
+    "otros": 3,
+    "nucleos": 29,
+    "entropia_pesos": 0.9192011552100078,
+    "error_par_contradictorio": 3.0269747931936473
+   },
+   "sin_inhibicion": {
+    "puentes": 13,
+    "recall": 1.0,
+    "precision": 0.7692307692307693,
+    "falsos_en_senuelos": 0,
+    "otros": 3,
+    "nucleos": 29,
+    "entropia_pesos": 0.9184743156011088,
+    "error_par_contradictorio": 2.1488268802777206
+   },
+   "sin_herencia": {
+    "puentes": 13,
+    "recall": 1.0,
+    "precision": 0.7692307692307693,
+    "falsos_en_senuelos": 0,
+    "otros": 3,
+    "nucleos": 29,
+    "entropia_pesos": 0.9192011552100078,
+    "error_par_contradictorio": 3.0269747931936473
+   },
+   "solo_coactivacion": {
+    "puentes": 33,
+    "recall": 1.0,
+    "precision": 0.30303030303030304,
+    "falsos_en_senuelos": 8,
+    "otros": 15,
+    "nucleos": 49,
+    "entropia_pesos": 0.908342610395515,
+    "error_par_contradictorio": 2.2081012906199136
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 16,
+    "recall": 1.0,
+    "precision": 0.625,
+    "falsos_en_senuelos": 0,
+    "otros": 6,
+    "nucleos": 32,
+    "entropia_pesos": 0.923886120498896,
+    "error_par_contradictorio": 2.296854044230782
+   },
+   "sin_inhibicion": {
+    "puentes": 16,
+    "recall": 1.0,
+    "precision": 0.625,
+    "falsos_en_senuelos": 0,
+    "otros": 6,
+    "nucleos": 32,
+    "entropia_pesos": 0.9238858770351546,
+    "error_par_contradictorio": 2.2952682749150277
+   },
+   "sin_herencia": {
+    "puentes": 16,
+    "recall": 1.0,
+    "precision": 0.625,
+    "falsos_en_senuelos": 0,
+    "otros": 6,
+    "nucleos": 32,
+    "entropia_pesos": 0.923886120498896,
+    "error_par_contradictorio": 2.296854044230782
+   },
+   "solo_coactivacion": {
+    "puentes": 30,
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "falsos_en_senuelos": 8,
+    "otros": 12,
+    "nucleos": 46,
+    "entropia_pesos": 0.9131762571715345,
+    "error_par_contradictorio": 2.359401262121067
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 30,
+    "recall": 0.8,
+    "precision": 0.3,
+    "falsos_en_senuelos": 3,
+    "otros": 18,
+    "nucleos": 47,
+    "entropia_pesos": 0.9080211913917259,
+    "error_par_contradictorio": 3.0429392073475796
+   },
+   "sin_inhibicion": {
+    "puentes": 31,
+    "recall": 0.8,
+    "precision": 0.2903225806451613,
+    "falsos_en_senuelos": 4,
+    "otros": 18,
+    "nucleos": 48,
+    "entropia_pesos": 0.9087347628960419,
+    "error_par_contradictorio": 3.04324657252932
+   },
+   "sin_herencia": {
+    "puentes": 30,
+    "recall": 0.8,
+    "precision": 0.3,
+    "falsos_en_senuelos": 3,
+    "otros": 18,
+    "nucleos": 47,
+    "entropia_pesos": 0.9080211913917259,
+    "error_par_contradictorio": 3.0429392073475796
+   },
+   "solo_coactivacion": {
+    "puentes": 33,
+    "recall": 0.7,
+    "precision": 0.24242424242424243,
+    "falsos_en_senuelos": 8,
+    "otros": 17,
+    "nucleos": 50,
+    "entropia_pesos": 0.9074886009343845,
+    "error_par_contradictorio": 3.0203407431148883
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 30,
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "falsos_en_senuelos": 0,
+    "otros": 20,
+    "nucleos": 46,
+    "entropia_pesos": 0.9176105858911074,
+    "error_par_contradictorio": 2.1416491817318533
+   },
+   "sin_inhibicion": {
+    "puentes": 31,
+    "recall": 1.0,
+    "precision": 0.3225806451612903,
+    "falsos_en_senuelos": 0,
+    "otros": 21,
+    "nucleos": 47,
+    "entropia_pesos": 0.9164213945403369,
+    "error_par_contradictorio": 2.14737232582565
+   },
+   "sin_herencia": {
+    "puentes": 30,
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "falsos_en_senuelos": 0,
+    "otros": 20,
+    "nucleos": 46,
+    "entropia_pesos": 0.9176105858911074,
+    "error_par_contradictorio": 2.1416491817318533
+   },
+   "solo_coactivacion": {
+    "puentes": 46,
+    "recall": 1.0,
+    "precision": 0.21739130434782608,
+    "falsos_en_senuelos": 7,
+    "otros": 29,
+    "nucleos": 62,
+    "entropia_pesos": 0.9169144437003722,
+    "error_par_contradictorio": 2.183787895733247
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 18,
+    "recall": 1.0,
+    "precision": 0.5555555555555556,
+    "falsos_en_senuelos": 0,
+    "otros": 8,
+    "nucleos": 34,
+    "entropia_pesos": 0.913650389141863,
+    "error_par_contradictorio": 1.4818916485497697
+   },
+   "sin_inhibicion": {
+    "puentes": 18,
+    "recall": 1.0,
+    "precision": 0.5555555555555556,
+    "falsos_en_senuelos": 0,
+    "otros": 8,
+    "nucleos": 34,
+    "entropia_pesos": 0.9135761181301726,
+    "error_par_contradictorio": 1.4820184123916242
+   },
+   "sin_herencia": {
+    "puentes": 18,
+    "recall": 1.0,
+    "precision": 0.5555555555555556,
+    "falsos_en_senuelos": 0,
+    "otros": 8,
+    "nucleos": 34,
+    "entropia_pesos": 0.913650389141863,
+    "error_par_contradictorio": 1.4818916485497697
+   },
+   "solo_coactivacion": {
+    "puentes": 32,
+    "recall": 1.0,
+    "precision": 0.3125,
+    "falsos_en_senuelos": 8,
+    "otros": 14,
+    "nucleos": 48,
+    "entropia_pesos": 0.9064962647325099,
+    "error_par_contradictorio": 1.5371829205995708
+   }
+  },
+  {
+   "estructural": {
+    "puentes": 11,
+    "recall": 1.0,
+    "precision": 0.9090909090909091,
+    "falsos_en_senuelos": 0,
+    "otros": 1,
+    "nucleos": 27,
+    "entropia_pesos": 0.9397694003583669,
+    "error_par_contradictorio": 0.9833355031082917
+   },
+   "sin_inhibicion": {
+    "puentes": 11,
+    "recall": 1.0,
+    "precision": 0.9090909090909091,
+    "falsos_en_senuelos": 0,
+    "otros": 1,
+    "nucleos": 27,
+    "entropia_pesos": 0.9397669712762717,
+    "error_par_contradictorio": 0.9823645017140417
+   },
+   "sin_herencia": {
+    "puentes": 11,
+    "recall": 1.0,
+    "precision": 0.9090909090909091,
+    "falsos_en_senuelos": 0,
+    "otros": 1,
+    "nucleos": 27,
+    "entropia_pesos": 0.9397694003583669,
+    "error_par_contradictorio": 0.9833355031082917
+   },
+   "solo_coactivacion": {
+    "puentes": 29,
+    "recall": 1.0,
+    "precision": 0.3448275862068966,
+    "falsos_en_senuelos": 8,
+    "otros": 11,
+    "nucleos": 45,
+    "entropia_pesos": 0.9221045917139549,
+    "error_par_contradictorio": 1.0084415819671886
+   }
+  }
+ ]
+}
