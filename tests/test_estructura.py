@@ -1,0 +1,141 @@
+import numpy as np
+
+from ia.estructura import metricas as M
+from ia.estructura.control import ConstitutionSelf, ControlParams
+from ia.estructura.mundo import Schedule, World, probes, stream, unit
+from ia.estructura.nucleos import Params, StructuralSelf
+
+
+def _life(seed=1, T=2500, **kw):
+    w = World.make(seed=seed)
+    e = w.biography(np.random.default_rng(seed))
+    return w, e, stream(w, e, Schedule(T=T, dormant_span=(0.3, 0.5), **kw), seed)
+
+
+def test_world_is_reproducible_and_burst_leaves_rest_of_life_identical():
+    w, e, a = _life()
+    _, _, b = _life()
+    assert all(np.allclose(x.x, y.x) for x, y in zip(a, b))
+    _, _, c = _life(burst_at=1000, burst_len=100)
+    same = [np.allclose(x.x, y.x) for t, (x, y) in enumerate(zip(a, c)) if not 1000 <= t < 1100]
+    assert all(same)
+    assert any(ep.kind == "intruder" for ep in c[1000:1100])
+
+
+def test_bridge_outcome_contradicts_parents():
+    w = World.make(seed=0)
+    a, b = w.bridges[0]
+    avg = (w.outcomes[a] + w.outcomes[b]) / 2
+    assert np.linalg.norm(w.bridge_out[(a, b)] - avg) > 1.0
+
+
+def test_roots_find_the_themes():
+    w, _, life = _life()
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    assert M.organisation(agent, w, probes(w)["single"]) > 0.8
+
+
+def test_bridges_are_born_on_contradictions_not_on_mere_co_occurrence():
+    w, _, life = _life(T=5000)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    rec = M.bridge_recovery(agent, w)
+    assert rec["recall"] >= 0.75 and rec["precision"] >= 0.75
+    hebb = StructuralSelf(w.cfg.dim, w.cfg.out_dim, Params(contradiction=False), seed=1)
+    M.run(hebb, life)
+    assert M.bridge_recovery(hebb, w)["puentes"] > rec["puentes"]
+
+
+def test_bridge_takes_over_from_its_parents():
+    w, _, life = _life(T=5000)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    bridge = next(n for n in agent.nuclei if n.kind == "bridge")
+    pa, pb = (agent.nuclei[k] for k in bridge.parents)
+    raw, eff = agent.activations(unit(pa.proto + pb.proto))
+    assert raw[bridge.id] > 0.5 and eff[pa.id] < raw[pa.id]
+
+
+def test_inheritance_mixes_parents_lineage():
+    w, _, life = _life(T=5000)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    bridge = next(n for n in agent.nuclei if n.kind == "bridge")
+    for k in bridge.parents:
+        assert float(bridge.z @ agent.nuclei[k].z) > 0.4
+
+
+def test_lateral_inhibition_blocks_kin_after_a_birth():
+    w, _, life = _life(T=5000)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    birth = next(e for e in agent.events if e.kind == "birth_bridge")
+    assert birth.parents and all(k in agent.inhibited_until for k in birth.parents)
+
+
+def test_pruning_archives_without_deleting_and_nuclei_can_wake():
+    p = Params(decay=0.99, min_age=50)
+    w, _, life = _life(T=2500)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, p, seed=1)
+    M.run(agent, life)
+    kinds = {e.kind for e in agent.events}
+    assert "archive" in kinds and "wake" in kinds
+    assert all(n.proto.any() for n in agent.nuclei)   # archived = asleep, not erased
+    nopr = StructuralSelf(w.cfg.dim, w.cfg.out_dim, Params(decay=0.99, pruning=False), seed=1)
+    M.run(nopr, life)
+    assert not any(e.kind == "archive" for e in nopr.events)
+
+
+def test_self_is_read_from_structure_and_lesion_changes_it():
+    w, _, life = _life()
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(agent, life)
+    s = agent.self_vector()
+    assert abs(np.linalg.norm(s) - 1) < 1e-9
+    assert M.cos(agent.lesion(0.5, seed=0).self_vector(), s) < 0.999
+
+
+def test_control_keeps_constitution_and_reflects_at_most_three_changes():
+    w, e, life = _life()
+    c = unit(e @ w.protos)
+    ctrl = ConstitutionSelf(w.cfg.dim, w.cfg.out_dim, c, ControlParams(alpha=0.93), seed=1)
+    M.run(ctrl, life)
+    assert max(ctrl.reflections) <= 3
+    assert M.cos(ctrl.self_vector(), c) > 0.9
+    assert ctrl.counts()["recuerdos"] == len(life)
+
+
+def test_loop_feeds_own_output_back():
+    w, _, life = _life(T=800)
+    a = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    b = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=1)
+    M.run(a, life)
+    M.run(b, life, beta=0.3)
+    assert M.cos(a.self_vector(), b.self_vector()) < 1 - 1e-6
+    assert any(e.own_share > 0 for e in b.events)
+
+
+def test_metrics_helpers():
+    assert abs(M.adjusted_rand([0, 0, 1, 1], [5, 5, 7, 7]) - 1) < 1e-9
+    v = [unit(np.eye(3)[i]) for i in range(3)]
+    r = M.self_recognition(v, v)
+    assert r["aciertos"] == 1.0
+
+
+def test_real_memory_adapter_on_a_toy_database(tmp_path):
+    from ia.estructura.fuente_memoria import describe, grow, load_turns
+    from ia.memory import Memory
+    db = tmp_path / "memoria.sqlite"
+    mem = Memory(db)
+    topics = ["neuronas organoides conciencia medición", "música radiohead viaje carretera",
+              "laboratorio examen semestre calificaciones"]
+    rng = np.random.default_rng(0)
+    for i in range(120):
+        mem.add("s", "usx", topics[rng.integers(3)] + f" detalle{i % 7}")
+    turns = load_turns(db)
+    agent, _ = grow(turns)
+    d = describe(agent)
+    assert d["conteo"]["raices"] >= 2
+    words = {w for n in d["nucleos"] for w in n["palabras"]}
+    assert {"neuronas", "radiohead"} & words
