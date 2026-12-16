@@ -1,0 +1,330 @@
+"""The structural agent: a self made of memory nuclei that grow, inhibit and sleep.
+
+Rules (all local; no central designer decides what is born):
+
+1. Root nuclei (themes, people, projects). An input that matches no active nucleus first
+   looks in the archive (a sleeping nucleus can wake up); if nothing matches, a new root is
+   born (ART-style novelty). Each root gets an intrinsic state `z` that never changes with
+   learning: its lineage.
+2. Bridge nuclei (Gus's rule). When two nuclei co-activate repeatedly AND contradict each
+   other (they predict different things) AND the contradiction stays unresolved (the error
+   of the blended prediction stays high), a bridge is born. It fires only when both parents
+   fire (a conjunction, the "corpus callosum" between them) and, when active, it takes over
+   from its parents (the specific explains what the general could not). Its `z` is
+   inherited from both parents.
+3. Lateral inhibition (Nisioti et al. 2024). After a birth, the parents and their kin
+   (nuclei of the same lineage, by `z`) cannot give birth for `inhibit_steps` steps.
+4. Pruning that archives. Every nucleus loses weight with time and gains it with use. Below
+   `w_min` it is archived with all its state (asleep, not deleted).
+
+The self of the agent is read from the structure only: S = sum of the weighted
+prototypes of its active nuclei. Nothing is written as instructions.
+"""
+from __future__ import annotations
+
+import copy
+from dataclasses import dataclass, field
+
+import numpy as np
+
+from ia.estructura.mundo import unit
+
+
+@dataclass
+class Params:
+    theta_new: float = 0.55      # vigilance: below this similarity to every root, novel
+    theta_act: float = 0.45      # similarity at which a root starts to fire
+    theta_full: float = 0.70     # similarity at which a root fires fully (a pair still does)
+    lr_proto: float = 0.03
+    theta_learn: float = 0.85    # a root reshapes its prototype only on a good match (ART)
+    merge_sim: float = 0.92      # two roots this similar are the same nucleus
+    distinct: float = 0.5        # a bridge links two DIFFERENT things (prototype cos below)
+    lr_pred: float = 0.10
+    co_min_act: float = 0.6      # both parents must fire clearly to count as co-activation
+    n_co_min: int = 12           # repeated co-activation
+    disagree: float = 1.0        # parents must predict different outcomes (distance)
+    tension_min: float = 1.0     # mean unresolved error needed to give birth
+    co_only_min: float = 0.05    # (ablation "solo coactivación") mean co-activation needed
+    inhibit_steps: int = 200
+    kin_sim: float = 0.7         # lineage similarity that counts as kin
+    decay: float = 0.9985
+    gain: float = 0.02
+    w_max: float = 1.5
+    w_min: float = 0.05
+    min_age: int = 300
+    kappa: float = 0.5           # how much the self colours what the agent says (loop)
+    # switches for ablations
+    bridges: bool = True
+    contradiction: bool = True   # False = bridges from co-activation alone (Hebbian)
+    inhibition: bool = True
+    pruning: bool = True
+    inheritance: bool = True
+    higher_order: bool = False   # allow bridges between bridges (off in E7 v1)
+
+
+@dataclass
+class Nucleus:
+    id: int
+    kind: str                     # "root" | "bridge"
+    proto: np.ndarray
+    pred: np.ndarray
+    z: np.ndarray                 # intrinsic, inherited state (lineage)
+    born: int
+    parents: tuple[int, ...] = ()
+    w: float = 0.5
+    archived: bool = False
+    own_share: float = 0.0        # share of self-generated context in the evidence for its birth
+    uses: int = 0
+
+
+@dataclass
+class Event:
+    t: int
+    kind: str                     # "birth_root" | "birth_bridge" | "archive" | "wake"
+    nucleus: int
+    parents: tuple[int, ...] = ()
+    own_share: float = 0.0
+
+
+class StructuralSelf:
+    def __init__(self, dim: int, out_dim: int, params: Params | None = None, seed: int = 0):
+        self.p = params or Params()
+        self.dim, self.out_dim = dim, out_dim
+        self.rng = np.random.default_rng(seed)
+        self.nuclei: list[Nucleus] = []
+        self.t = 0
+        self.co: dict[tuple[int, int], list[float]] = {}  # pair -> [count, tension, own]
+        self.inhibited_until: dict[int, int] = {}
+        self.events: list[Event] = []
+        self._last_out = np.zeros(dim)
+
+    # ---------- structure ----------
+    def active(self) -> list[Nucleus]:
+        return [n for n in self.nuclei if not n.archived]
+
+    def bridge_of(self, i: int, j: int) -> Nucleus | None:
+        key = tuple(sorted((i, j)))
+        for n in self.nuclei:
+            if n.kind == "bridge" and tuple(sorted(n.parents)) == key:
+                return n
+        return None
+
+    def _lineage(self) -> np.ndarray:
+        return unit(self.rng.normal(size=self.dim))
+
+    def _new_root(self, x: np.ndarray, y: np.ndarray, own: float) -> Nucleus:
+        n = Nucleus(len(self.nuclei), "root", x.copy(), y.copy(), self._lineage(), self.t,
+                    own_share=own)
+        self.nuclei.append(n)
+        self.events.append(Event(self.t, "birth_root", n.id, (), own))
+        return n
+
+    def _new_bridge(self, a: Nucleus, b: Nucleus, y: np.ndarray, own: float) -> Nucleus:
+        if self.p.inheritance:
+            z = unit(a.z + b.z + 0.1 * self.rng.normal(size=self.dim))
+        else:
+            z = self._lineage()
+        n = Nucleus(len(self.nuclei), "bridge", unit(a.proto + b.proto), y.copy(), z, self.t,
+                    parents=(a.id, b.id), own_share=own)
+        self.nuclei.append(n)
+        self.events.append(Event(self.t, "birth_bridge", n.id, n.parents, own))
+        if self.p.inhibition:
+            until = self.t + self.p.inhibit_steps
+            for m in self.active():
+                kin = any(float(m.z @ par.z) > self.p.kin_sim for par in (a, b)) \
+                    if self.p.inheritance else m.id in (a.id, b.id)
+                if kin or m.id in (a.id, b.id):
+                    self.inhibited_until[m.id] = until
+        return n
+
+    def _ancestors(self, n: Nucleus) -> set[int]:
+        out, stack = set(), list(n.parents)
+        while stack:
+            k = stack.pop()
+            if k not in out:
+                out.add(k)
+                stack.extend(self.nuclei[k].parents)
+        return out
+
+    # ---------- dynamics ----------
+    def activations(self, x: np.ndarray) -> tuple[dict[int, float], dict[int, float]]:
+        """Raw activation of each active nucleus, and effective activation after children
+        (bridges) take over from their parents."""
+        raw: dict[int, float] = {}
+        for n in self.nuclei:   # parents always come before children
+            if n.archived:
+                continue
+            if n.kind == "root":
+                c = float(x @ n.proto)
+                raw[n.id] = float(np.clip((c - self.p.theta_act)
+                                          / (self.p.theta_full - self.p.theta_act), 0, 1))
+            else:
+                a, b = (raw.get(k, 0.0) for k in n.parents)
+                both = a >= self.p.co_min_act and b >= self.p.co_min_act
+                raw[n.id] = float(np.sqrt(a * b)) if both else 0.0
+        eff = dict(raw)
+        for n in self.nuclei:
+            if not n.archived and n.kind == "bridge" and raw[n.id] > 0:
+                for k in self._ancestors(n):
+                    if k in eff:
+                        eff[k] *= (1.0 - min(1.0, raw[n.id]))
+        return raw, eff
+
+    def predict(self, x: np.ndarray) -> np.ndarray:
+        _, eff = self.activations(x)
+        tot = sum(eff.values())
+        if tot <= 1e-9:
+            return np.zeros(self.out_dim)
+        return sum(a * self.nuclei[k].pred for k, a in eff.items()) / tot
+
+    def say(self, x: np.ndarray) -> np.ndarray:
+        """What the agent puts back into its own context: its activated structure,
+        coloured by its self. This is the 'contexto propio' that closes the loop."""
+        _, eff = self.activations(x)
+        v = np.zeros(self.dim)
+        for k, a in eff.items():
+            v += a * self.nuclei[k].w * self.nuclei[k].proto
+        return unit(unit(v) + self.p.kappa * self.self_vector())
+
+    def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0) -> float:
+        """One experience. `own` = share of the input that the agent generated itself.
+        Returns the prediction error made BEFORE learning."""
+        p = self.p
+        roots = [n for n in self.active() if n.kind == "root"]
+        best = max((float(x @ n.proto) for n in roots), default=-1.0)
+        if best < p.theta_new:
+            sleeping = [n for n in self.nuclei if n.archived and n.kind == "root"]
+            wake = max(sleeping, key=lambda n: float(x @ n.proto), default=None)
+            if wake is not None and float(x @ wake.proto) >= p.theta_new:
+                wake.archived, wake.w = False, 0.5
+                self.events.append(Event(self.t, "wake", wake.id))
+            else:
+                self._new_root(x, y, own)
+        # sleeping bridges wake when both parents are awake again
+        for n in self.nuclei:
+            if n.archived and n.kind == "bridge" and all(
+                    not self.nuclei[k].archived for k in n.parents):
+                raw, _ = self.activations(x)
+                if all(raw.get(k, 0) >= p.co_min_act for k in n.parents):
+                    n.archived, n.w = False, 0.5
+                    self.events.append(Event(self.t, "wake", n.id))
+
+        raw, eff = self.activations(x)
+        tot = sum(eff.values())
+        y_hat = (sum(a * self.nuclei[k].pred for k, a in eff.items()) / tot
+                 if tot > 1e-9 else np.zeros(self.out_dim))
+        err = float(np.linalg.norm(y - y_hat))
+
+        # local learning. A root learns its shape and what follows it only from inputs
+        # that are clearly about it alone (ART resonance); a bridge learns from the
+        # conjunction it detects. Nobody absorbs an error that belongs to a pair.
+        for n in self.active():
+            if n.kind == "root" and float(x @ n.proto) >= p.theta_learn:
+                n.proto = unit(n.proto + p.lr_proto * (x - n.proto))
+                n.pred += p.lr_pred * (y - n.pred)
+                n.uses += 1
+            elif n.kind == "bridge" and raw.get(n.id, 0.0) > 0:
+                n.pred += p.lr_pred * raw[n.id] * (y - n.pred)
+                n.uses += 1
+        for n in self.active():
+            if n.kind == "bridge":
+                n.proto = unit(sum(self.nuclei[k].proto for k in n.parents))
+
+        if p.bridges:
+            self._tension(raw, err, own)
+
+        self._merge()
+        # weight: decays with time, grows with use; below threshold -> archive
+        for n in self.active():
+            n.w = min(p.w_max, n.w * p.decay + p.gain * raw.get(n.id, 0.0))
+            if p.pruning and n.w < p.w_min and self.t - n.born > p.min_age:
+                n.archived = True
+                self.events.append(Event(self.t, "archive", n.id))
+        self.t += 1
+        return err
+
+    def _merge(self) -> None:
+        """Two roots that became the same thing fuse (the younger is archived and its
+        weight passes to the older): consolidation, not deletion."""
+        roots = [n for n in self.active() if n.kind == "root"]
+        for i in range(len(roots)):
+            for j in range(i + 1, len(roots)):
+                a, b = roots[i], roots[j]
+                if not a.archived and not b.archived and float(a.proto @ b.proto) > self.p.merge_sim:
+                    a.w = min(self.p.w_max, a.w + b.w)
+                    b.archived = True
+                    b.proto = a.proto.copy()
+                    self.events.append(Event(self.t, "merge", b.id, (a.id,)))
+
+    def _tension(self, raw: dict[int, float], err: float, own: float) -> None:
+        p = self.p
+        on = [k for k, a in raw.items() if a >= p.co_min_act
+              and (p.higher_order or self.nuclei[k].kind == "root")]
+        for ii in range(len(on)):
+            for jj in range(ii + 1, len(on)):
+                i, j = on[ii], on[jj]
+                a, b = self.nuclei[i], self.nuclei[j]
+                if i in self._ancestors(b) or j in self._ancestors(a):
+                    continue
+                if self.bridge_of(i, j) is not None:
+                    continue
+                if float(a.proto @ b.proto) >= p.distinct:
+                    continue
+                key = (min(i, j), max(i, j))
+                rec = self.co.setdefault(key, [0.0, 0.0, 0.0])
+                strength = raw[i] * raw[j]
+                if p.contradiction:
+                    contradict = float(np.linalg.norm(a.pred - b.pred)) > p.disagree
+                    evidence = err if contradict else 0.0
+                else:
+                    evidence = strength
+                rec[0] += 1
+                rec[1] += evidence
+                rec[2] += own
+                if rec[0] < p.n_co_min:
+                    continue
+                if any(self.inhibited_until.get(k, -1) > self.t for k in key):
+                    continue
+                mean = rec[1] / rec[0]
+                if mean >= (p.tension_min if p.contradiction else p.co_only_min):
+                    self._new_bridge(a, b, (a.pred + b.pred) / 2,
+                                     rec[2] / rec[0])
+                    del self.co[key]
+                    return   # one birth per step
+
+    # ---------- the self, read from structure ----------
+    def self_vector(self) -> np.ndarray:
+        v = np.zeros(self.dim)
+        for n in self.active():
+            v += n.w * n.proto
+        return unit(v)
+
+    def lineage_vector(self) -> np.ndarray:
+        v = np.zeros(self.dim)
+        for n in self.active():
+            v += n.w * n.z
+        return unit(v)
+
+    def lesion(self, frac: float, seed: int = 0) -> "StructuralSelf":
+        """A copy with a random fraction of its active nuclei removed (archived and
+        unable to wake: as if destroyed)."""
+        other = copy.deepcopy(self)
+        rng = np.random.default_rng(seed)
+        act = other.active()
+        k = int(round(frac * len(act)))
+        for idx in rng.choice(len(act), size=k, replace=False):
+            n = act[idx]
+            n.archived = True
+            n.proto = np.zeros_like(n.proto)   # destroyed: cannot wake
+        return other
+
+    def counts(self) -> dict[str, int]:
+        act = self.active()
+        return {
+            "activos": len(act),
+            "raices": sum(n.kind == "root" for n in act),
+            "puentes": sum(n.kind == "bridge" for n in act),
+            "archivados": sum(n.archived for n in self.nuclei),
+            "total": len(self.nuclei),
+            "despertares": sum(e.kind == "wake" for e in self.events),
+        }
