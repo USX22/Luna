@@ -108,6 +108,9 @@ Estado al 2026-11-05. Diseño detallado de cada fase en `docs/arquitectura.md`.
    voz definitiva (por ejemplo, una voz neuronal local como Piper).
 9. **Cuerpo** (exploración futura).
 
+Línea de investigación paralela: F, yo estructural (E7 v1 hecho en CPU; E7b con LLM
+pendiente).
+
 ## Decisiones de diseño
 
 - **2026-11-03**: Objetivo definido a partir de la visión de Usx (`docs/vision.md`).
@@ -188,6 +191,19 @@ Estado al 2026-11-05. Diseño detallado de cada fase en `docs/arquitectura.md`.
   implementa E6: JEPA frente a predicción generativa en osciladores acoplados observados
   por sensores mezclados con ruido, con extracción de leyes simbólicas a partir del
   latente. PyTorch se agrega como dependencia opcional (`pip install -e ".[mundo]"`).
+
+- **2026-12-16 (propuesto por Usx)**: **Línea F: el yo estructural**
+  (`docs/investigacion/yo_estructural.md`). Se pone a prueba la hipótesis de que el yo
+  sale de la estructura de la memoria y no de instrucciones. Se implementa
+  `src/ia/estructura/` (núcleos que nacen por novedad, módulos puente que nacen cuando
+  dos núcleos coactivan y se contradicen, inhibición lateral, poda que archiva sin
+  borrar, yo leído de los pesos, bucle con el propio contexto) y E7, que lo compara con
+  un yo por constitución en la proporción actual de Luna (93 % del prompt). Solo NumPy;
+  no modifica la memoria ni el prompt de Luna. Resultados v1: la regla de contradicción
+  da puentes con precisión 1.00 frente a 0.22 de la coactivación sola; el yo
+  estructural es continuo y se recupera de lesiones, pero es menos distintivo que una
+  constitución exacta, y el bucle genera puentes falsos. La versión con LLM (E7b) queda
+  pendiente de la GPU.
 
 ## Preguntas abiertas
 

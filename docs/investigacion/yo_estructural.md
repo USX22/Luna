@@ -1,0 +1,226 @@
+# Línea F: el yo estructural (E7)
+
+Estado: v1, corrida el 2026-12-16 en CPU (10 semillas, ~10 minutos). Código en
+`src/ia/estructura/`, experimento en `experiments/e7_yo_estructural.py`, datos en
+`evaluaciones/e7/`.
+
+## 1. La hipótesis, en forma falsable
+
+La Luna actual tiene el yo **por instrucciones**: una constitución y un automodelo en
+texto que el modelo de lenguaje lee en cada turno (el 93 % del prompt del sistema es la
+constitución). La hipótesis de Usx es la contraria:
+
+> **H-estructura.** El yo no viene de leer una descripción de sí mismo, sino de la forma
+> de la memoria: qué núcleos existen, cómo están conectados y cuánto pesan. Esa
+> estructura se construye con el contexto, y el contexto que el propio agente genera
+> vuelve a cambiar la estructura (bucle contexto → estructura → yo → contexto).
+
+Para poder perderla, la hipótesis se parte en cinco predicciones, cada una con su
+resultado esperado si fuera falsa:
+
+| | predicción | se pierde si |
+|---|---|---|
+| P1 | La regla de Usx para crear un módulo puente (dos núcleos que se activan juntos **y se contradicen**) encuentra las contradicciones reales del mundo y no inventa puentes donde solo hay coincidencia. | precisión de puentes ≤ la de la regla de solo coactivación (Hebbiana). |
+| P2 | Un yo leído de la estructura es continuo (se reconoce a sí mismo en el tiempo) y a la vez se actualiza con lo que vive. | continuidad < 0.8 a 1000 pasos, o actualización ≤ la del yo por constitución. |
+| P3 | El yo estructural se recupera de perturbaciones y lesiones sin que nadie se lo reescriba. | residuo de perturbación > 0.05, o el error tras una lesión no baja. |
+| P4 | El bucle (el agente recibe parte de su propio contexto) cambia el yo de forma medible. | cambio atribuible al bucle ≈ 0. |
+| P5 | El yo estructural es más **propio** (distingue mejor una vida de otra) que una constitución. | margen de autorreconocimiento ≤ el de la constitución. |
+
+## 2. Diseño
+
+Todo es NumPy, sin modelo de lenguaje, para aislar la pregunta: ¿puede la estructura,
+sola, sostener algo que se comporte como un yo? Si no puede ni en un mundo de juguete,
+no tiene sentido pagarlo con un LLM.
+
+**Mundo** (`mundo.py`). 12 temas (vectores en 48 dimensiones), cada uno con un desenlace.
+Hay 4 pares **contradictorios**: cuando los dos temas aparecen juntos, el desenlace es el
+opuesto de lo que cada uno predice por separado (como "A bueno, B bueno, A y B juntos
+malo", el patrón negativo de la psicología del aprendizaje). Hay 4 pares **señuelo** que
+aparecen juntos igual de seguido pero sin contradicción. Cada agente tiene una biografía
+(qué temas le tocan más), un tema que se duerme y vuelve, y una ráfaga de perturbación.
+Las primeras 600 experiencias son de un solo tema (una "infancia").
+
+**Agente estructural** (`nucleos.py`).
+- *Núcleos raíz*: nacen cuando llega algo que no se parece a ningún núcleo (regla de
+  novedad tipo ART), aprenden solo de lo que es claramente suyo y se fusionan si quedan
+  duplicados.
+- *Módulo puente*: nace solo cuando dos núcleos se activan juntos al menos 12 veces,
+  **predicen cosas distintas** y el error sigue alto. El puente toma la conjunción y
+  silencia a sus padres cuando está activo.
+- *Herencia*: el puente nace con un estado interno que mezcla el de sus padres.
+- *Inhibición lateral*: después de un nacimiento, los padres y sus parientes no pueden
+  engendrar otro puente durante 200 pasos.
+- *Poda que archiva*: el peso de cada núcleo sube con el uso y decae sin él; por debajo
+  de un umbral el núcleo se archiva (no se borra) y despierta si su tema vuelve.
+- *El yo*: `self_vector()` es la suma de los prototipos ponderada por peso. No hay texto
+  que diga quién es; el yo se **lee** de la estructura.
+- *Habla*: lo que el agente "dice" mezcla lo que tiene activo con su yo; en el modo bucle,
+  el 30 % de la siguiente entrada es lo que dijo antes.
+
+**Control justo** (`control.py`): el yo por instrucciones. Una constitución fija que
+describe **con exactitud** la biografía del agente (ventaja deliberada para el control),
+una memoria plana que guarda todo y predice por vecinos cercanos, y una reflexión que cada
+250 pasos agrega a lo sumo 3 intereses nuevos (como `reflection.py`). Su yo es 0.93 ×
+constitución + 0.07 × intereses, la misma proporción que tiene hoy el prompt de Luna.
+Una segunda versión limita la memoria a 40 recuerdos, para comparar con un presupuesto
+parecido al de los ~17 núcleos.
+
+**Ablaciones**: sin puentes, solo coactivación (puente Hebbiano, sin pedir contradicción),
+sin inhibición, sin poda, sin herencia, sin tope de peso.
+
+## 3. Métricas: cuáles miden y cuáles son por construcción
+
+| métrica | qué es | tipo |
+|---|---|---|
+| Puentes: recall, precisión, falsos en señuelos | ¿los puentes caen en los pares contradictorios plantados? | **empírica** |
+| Organización (ARI) | ¿los núcleos raíz corresponden a los temas? | empírica |
+| Error en sondas | predicción en tema solo, par contradictorio, par señuelo, tema que regresa | empírica |
+| Continuidad | coseno entre el yo de ahora y el de hace 250/1000/3000 pasos | empírica para el estructural; **por construcción** 1.0 en el control |
+| Actualización | coseno entre el yo y la mezcla de temas de los últimos 500 pasos | empírica en ambos, pero el control parte de una constitución exacta |
+| Perturbación | desvío máximo durante una ráfaga y residuo 1000 pasos después, frente a un gemelo sin ráfaga | empírica |
+| Lesión | se archiva el 25 % de los núcleos (o de los recuerdos) y se miden el yo y el error | empírica |
+| Bucle | cambio del yo atribuible a su propio contexto: mismo agente con y sin bucle | empírica (contrafactual) |
+| Entropía de pesos | uniformidad del peso entre núcleos; baja = se obsesiona con pocos temas | empírica |
+| Especificidad | 6 agentes con vidas distintas en el mismo mundo: ¿cada uno reconoce su yo pasado entre los demás, y con qué margen? | empírica |
+
+## 4. Resultados (10 semillas, media ± desviación)
+
+Tabla completa en `evaluaciones/e7/e7_1797460635.md`.
+
+| | estructural | solo coactivación | sin puentes | constitución | constitución, 40 recuerdos |
+|---|---|---|---|---|---|
+| puentes: recall | 0.95 ± 0.10 | 0.95 ± 0.10 | — | — | — |
+| puentes: precisión | **1.00 ± 0.00** | 0.22 ± 0.04 | — | — | — |
+| puentes falsos en señuelos | **0.0** | 3.7 | — | — | — |
+| unidades de memoria | 16.7 | 30.2 | 12.9 | 7000 | 40 |
+| error, tema solo | 0.32 | 0.32 | 0.32 | 0.26 | 1.96 |
+| error, par contradictorio | 1.66 ± 0.91 | 1.66 | 5.44 | 0.25 | 2.42 |
+| error, tema que regresa | 1.28 ± 0.87 | 1.29 | 2.11 | 0.31 | 1.60 |
+| continuidad 1000 / 3000 pasos | 0.95 / 0.90 | 0.95 / 0.90 | 0.96 / 0.92 | 1.00 / 1.00 | 1.00 / 1.00 |
+| actualización | 0.93 | 0.95 | 0.92 | 0.89 | 0.89 |
+| perturbación: desvío / residuo | 0.08 / 0.00 | 0.05 / 0.00 | 0.12 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 |
+| lesión: error inmediato → 800 pasos después | 0.79 → 0.36 | 0.81 → 0.39 | 0.70 → 0.34 | 0.26 → 0.26 | 2.10 → 2.08 |
+| bucle: cambio del yo por contexto propio | 0.04 ± 0.02 | 0.03 | 0.03 | 0.00 | 0.00 |
+| bucle: precisión de puentes | 0.26 ± 0.14 | 0.14 | — | — | — |
+| especificidad: margen de autorreconocimiento | 0.05 ± 0.02 | — | — | **0.27 ± 0.05** | — |
+
+Lectura, predicción por predicción:
+
+- **P1 se sostiene.** Exigir contradicción además de coactivación deja la misma
+  cobertura (0.95) con precisión perfecta (1.00 frente a 0.22) y ningún puente en los
+  pares que solo coinciden. Con la mitad de unidades. Es el resultado más limpio.
+  En un mundo más denso (16 temas, 10 contradicciones, 8 señuelos, con bucle) la ventaja
+  se mantiene pero baja: precisión 0.52 frente a 0.29.
+- **P2 se sostiene a medias.** El yo estructural es continuo (0.95 a 1000 pasos) y se
+  actualiza un poco mejor que la constitución (0.93 frente a 0.89). Pero la continuidad
+  del control es perfecta por construcción, así que la comparación de continuidad no
+  dice nada a favor de ninguno.
+- **P3 se sostiene.** Tras una lesión del 25 % el error se duplica y vuelve a bajar solo
+  (0.79 → 0.36). La perturbación no deja residuo. Ojo: el control con memoria completa
+  no sufre la lesión porque tiene 7000 copias; el de 40 recuerdos no se recupera.
+- **P4 se sostiene, pero el efecto es pequeño, y tiene un costo.** El bucle mueve el yo
+  0.04 (coseno), medible pero chico con β = 0.3. Y el contexto que el agente se genera
+  a sí mismo **produce puentes falsos**: la precisión cae de 1.00 a 0.26. Es decir, el
+  bucle que la hipótesis pone en el centro es también la vía por la que el agente
+  empieza a "creerse" contradicciones que no están en el mundo.
+- **P5 falla.** Con el yo definido como suma de prototipos ponderada por uso, los yoes
+  estructurales de vidas distintas se parecen mucho entre sí (0.89) y cada uno se
+  distingue de los demás por poco (margen 0.05). Una constitución exacta distingue
+  mejor (0.27). Quitar el tope de peso sube el margen a 0.11 pero baja la entropía
+  (más obsesión). La estructura guarda lo que el mundo tiene en común; lo que es propio
+  de cada vida queda diluido.
+- **Inhibición y herencia: sin efecto medible**, en ninguno de los dos mundos. No es una
+  refutación: en estos mundos los puentes nunca compiten por nacer al mismo tiempo, así
+  que no hay presión que la inhibición pueda resolver, y la herencia no cambia lo que el
+  puente aprende. Para probarlas hace falta un mundo con crecimiento en cascada.
+- **Predicción pura**: la memoria plana gana (0.25 frente a 1.66 en contradicciones),
+  pero guardando 7000 episodios. A presupuesto parecido (40), la estructura gana en
+  todo.
+
+## 5. Lo que no se pudo medir
+
+1. **Si un LLM con yo estructural mantiene la personalidad mejor que uno con
+   constitución** bajo trabajo denso. Es la pregunta que más le importa a Luna y no se
+   puede correr aquí: hace falta Ollama y la GPU. Se propone E7b (sección 8).
+2. **Conciencia o experiencia.** Nada de esto mide que haya alguien adentro. Mide si una
+   estructura tiene las propiedades funcionales que la hipótesis atribuye al yo.
+3. **"Yo soy yo" en lenguaje**: el agente de E7 no habla en palabras.
+4. **La memoria real de Luna.** El adaptador (`python -m ia.estructura.fuente_memoria`)
+   está hecho y probado con una base de juguete, pero la memoria de Luna vive en la PC
+   de Usx (`~/.luna/memoria.sqlite`) y no se corrió con datos reales. Corre solo en local
+   y no sube nada.
+5. **Inhibición lateral y herencia**: ver arriba.
+
+## 6. Cambios hechos después de ver datos (no confirmatorios)
+
+Para que la comparación sea honesta: varios parámetros se ajustaron mirando corridas
+exploratorias, antes de la corrida final de 10 semillas. La fase de "infancia" (solo
+temas aislados al inicio), los umbrales de activación y aprendizaje de los núcleos raíz,
+la regla de que un puente necesita a los dos padres activos, la fusión de raíces
+duplicadas y la variante sin tope de peso. Ningún parámetro del control se tocó después
+de ver resultados. Una réplica confirmatoria debería fijar todo antes, cambiar la
+semilla del mundo y correr con al menos 30 semillas.
+
+## 7. ¿Qué hay de novedoso?
+
+Revisión hecha el 2026-12-16. Veredicto corto: **las piezas tienen antecedentes; la
+combinación y la forma de probarla, hasta donde encontré, no**.
+
+Lo que ya existe:
+- **Crecer módulos por experiencia.** Cascade-correlation (Fahlman y Lebiere, 1990)
+  recluta unidades nuevas cuando el error persiste; la neurogénesis en redes profundas
+  (Draelos et al., 2016, arXiv:1612.03770) agrega neuronas cuando llega algo nuevo; ART
+  (Carpenter y Grossberg) crea categorías por novedad. Los *Neural Developmental
+  Programs* (Najarro, Sudhakaran y Risi, 2023, arXiv:2307.08197) hacen crecer redes, la
+  versión con estado heredado e inhibición lateral es de Nisioti et al. (2024,
+  arXiv:2405.08510), y los *Lifelong NDPs* (Plantec et al., 2024, arXiv:2406.09787) ya
+  crean y podan conexiones según actividad y recompensa durante la vida. Así que
+  "crecimiento dependiente de experiencia" en sí no es nuevo.
+- **Un módulo nuevo cuando hay contradicción.** En psicología del aprendizaje, el
+  patrón negativo (A+, B+, AB−) solo se resuelve con una unidad configural (modelo de
+  Pearce); en inferencia de causas latentes (Gershman, Blei y Niv, 2010) se postula una
+  causa nueva cuando lo observado no encaja. La regla puente de Usx se parece a ambas.
+- **La personalidad por instrucciones se desgasta.** Li et al. (2024, arXiv:2402.10962)
+  miden que un LLM pierde la persona del prompt en unas 8 rondas por decaimiento de la
+  atención. Es evidencia independiente de la premisa de Usx. Y los *persona vectors*
+  (Chen et al., Anthropic, 2025, arXiv:2507.21509) muestran que los rasgos viven como
+  direcciones en las activaciones, no en el texto: otra forma de "el yo está en la
+  estructura".
+- **Medir identidad de agentes.** Perrier y Bennett (2025, arXiv:2507.17257) proponen
+  métricas de identificabilidad, continuidad, consistencia, persistencia y recuperación,
+  muy cercanas a las de E7. La memoria que se reorganiza sola (A-Mem, arXiv:2502.12110)
+  existe para agentes con LLM, pero como herramienta, no como sede del yo.
+- **Marco teórico.** Metzinger (el automodelo), Hofstadter (el yo como bucle extraño),
+  el espacio de trabajo global, el procesamiento predictivo y la lista de indicadores de
+  Butlin et al. (2023) ya contienen la idea de un yo que es modelo y no sustancia.
+
+Lo que parece nuevo:
+1. **La regla de nacimiento**: un puente local entre dos módulos que ya existen, que nace
+   solo si coactivan **y** predicen cosas incompatibles **y** el error persiste. Los NDP
+   crecen por reglas aprendidas o por actividad; cascade-correlation por error global;
+   Pearce postula la unidad configural pero no la hace nacer de forma local. E7 muestra
+   que esa condición triple es la que separa contradicción de coincidencia (1.00 frente a
+   0.22).
+2. **El yo como lectura de la estructura**, puesto a competir contra un yo por
+   constitución con la misma proporción que usa un agente real (Luna), y con métricas
+   etiquetadas como empíricas o por construcción.
+3. **El bucle medido de forma contrafactual**: cuánto del yo viene del propio contexto
+   del agente, y el hallazgo de que ese mismo bucle es la fuente de puentes falsos.
+
+Lo que no puedo afirmar: que nadie lo haya hecho. Busqué en arXiv y en la literatura de
+crecimiento de redes y de identidad de agentes; puede haber trabajo de neurociencia
+computacional o de vida artificial que no encontré.
+
+## 8. Siguientes pasos propuestos
+
+- **E7b, con LLM** (necesita la PC): mismo modelo local con tres condiciones: (a)
+  constitución en el prompt, (b) prompt que solo lista los núcleos con más peso y sus
+  puentes, leídos de la memoria real, (c) ambas. Medir adherencia a la persona después
+  de 5, 20 y 50 turnos de trabajo denso, con el crítico de E3.
+- **P5 de nuevo**: definir el yo por lo que es raro en cada vida (peso relativo a una
+  población de agentes) en vez de por el peso bruto, y ver si el margen supera al de la
+  constitución. Decidir esta definición antes de correrlo.
+- **Un mundo con crecimiento en cascada** (contradicciones entre puentes) para poder
+  probar inhibición y herencia.
+- **Frenar los puentes falsos del bucle**: pedir que la contradicción se confirme con
+  entrada externa y no con la propia.
