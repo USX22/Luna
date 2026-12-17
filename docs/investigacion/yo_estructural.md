@@ -380,3 +380,35 @@ continuidad a 3000 pasos.
 lesión: los núcleos que vuelven a nacer empiezan con peso lento bajo y tardan 10 veces más
 en recuperarlo, así que en 800 pasos la parte estable podría no rehacerse y C2 podría
 fallar.
+
+## 14. E7e: resultados
+
+Corrido el 2026-12-17, 30 mundos nuevos × 6 vidas, 7 minutos en CPU. Datos en
+`evaluaciones/e7/e7e_1797472426.{json,md}`. Nada se cambió entre el prerregistro y la
+corrida.
+
+| | peso | distintivo | combinado (E7d) | **núcleo lento + borde** | constitución |
+|---|---|---|---|---|---|
+| se reconoce a sí misma | 0.99 | 1.00 | 1.00 | 1.00 | 1.00 |
+| margen de autorreconocimiento | 0.05 | 0.38 | 0.28 | **0.28** | 0.25 |
+| continuidad 1000 pasos | 1.00 | 0.96 | 0.98 | **0.98** | 1.00 |
+| continuidad 3000 pasos (no decide) | 0.88 | 0.45 | 0.59 | **0.71** | 1.00 |
+| yo 800 pasos después de la lesión | 0.99 | 0.90 | 0.95 | **0.96** | 1.00 |
+
+**Decisión prerregistrada: la hipótesis pasa.** C1: margen 0.28 frente a 0.25; diferencia
+0.03, IC 95 % de 0.01 a 0.05, 100 % de aciertos. C2: continuidad 0.98 a 1000 pasos y 0.96
+tras la lesión.
+
+Lo que aporta la lentitud: el yo se mantiene más a largo plazo (0.71 frente a 0.59 a 3000
+pasos) sin perder lo distintivo ni la recuperación. El riesgo que esperaba (que la parte
+lenta no se rehiciera tras la lesión) no apareció. La ventaja sobre la constitución en lo
+distintivo es chica en estos mundos (0.03, con un intervalo que casi toca 0), y la
+constitución sigue siendo más continua a 3000 pasos, porque no cambia nunca. El yo
+distintivo a dos ritmos (no decide) distingue mucho más (0.39) y se mantiene igual (0.70),
+pero se recupera de la lesión solo hasta 0.90.
+
+Resumen de la línea F hasta aquí: un yo que no lee ninguna descripción de sí mismo, sino
+que sale de una estructura con dos velocidades, cumple a la vez las dos condiciones que
+Usx puso (distinguirse y mantenerse) frente a una constitución exacta, en dos réplicas
+prerregistradas con mundos nuevos (E7d y E7e). Falta lo más importante para Luna: E7b,
+con un modelo de lenguaje, en la PC.
