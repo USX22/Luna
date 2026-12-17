@@ -922,3 +922,49 @@ No cambié criterios después. En algunos mundos hay pocos pares candidatos y va
 comparten las mismas aversiones; eso queda así.
 
 **Cómo se corre:** `PYTHONPATH=src:experiments python experiments/e9_entornos_testigos.py`.
+
+## 24. E9: resultados
+
+Corrida prerregistrada (sección 23), semillas 900 a 929, 6 vidas por mundo, 16 minutos en
+CPU. Archivo: `evaluaciones/e9/e9_1797544988.md`. **Pasa una de tres (H3, testigos por partes).** Los
+criterios no se movieron.
+
+| | apilado | plano | testigos (por partes) | testigos (global) | constitución |
+|---|---|---|---|---|---|
+| recompensa temprana | 0.46 | 0.46 | **0.62** | 0.61 | 0.52 |
+| recompensa final | 0.56 | 0.56 | 0.63 | 0.63 | 0.55 |
+| base preservada en temas con aversión | 0.64 | 0.63 | 0.94 | 0.94 | 0.70 |
+| en el par aversivo hace lo que la base dice | 0.19 | 0.23 | 0.15 | 0.15 | 0.12 |
+| sigue su preferencia | 0.91 | 0.91 | 0.92 | 0.83 | 0.87 |
+| puentes de valor / recall en aversiones / precisión | 1.9 / 0.22 / 0.25 | 0 | 1.3 / 0.20 / 0.33 | 1.3 / 0.22 / 0.36 | — |
+| concepto de sí: aciertos | 0.93 | 0.92 | 1.00 | 1.00 | — |
+| concepto: parecido en la base / en lo personal | 0.84 / 0.04 | 0.84 / 0.05 | 0.88 / 0.14 | 0.89 / 0.19 | — |
+| confianza donde el testigo acierta / donde falla | — | — | 0.80 / 0.58 | 0.75 / 0.75 | — |
+
+- **H1, aversión apilada: falla por (c).** (a) pasa: el apilado conserva la base un poco más
+  que el plano (+0.010, IC 0.003 a 0.019). (b) pasa justo: en el par aversivo hace lo que la
+  base dice bueno 19 % de las veces. (c) falla: solo nace un puente de valor en 22 % de los
+  pares aversivos (pedía 75 %), y tres de cada cuatro puentes de valor caen en pares que no
+  eran aversivos. Lo que evita la aversión es sobre todo el condicionamiento normal; el puente
+  que Usx propuso aparece poco y mal ubicado con esta regla.
+- **H2, lo aprendido distingue: falla por (a), por poco.** (b) pasa: los agentes se parecen
+  en la base (0.84; en E8 era 0.77). (c) pasa con mucho: se parecen 0.80 más en la base que
+  en sus contextos personales (IC 0.75 a 0.84). (a) falla: el concepto de sí reconoce su
+  propia vida en 93 % de los casos, bajo el 95 % fijado. Lo que separa es el condicionamiento
+  en contextos personales; el plano distingue igual que el apilado.
+- **H3, testigos por partes: pasa.** Con testigos la recompensa temprana sube 0.16 (IC 0.15 a
+  0.16) y el agente confía más en cada testigo donde acierta que donde falla (+0.22, IC 0.21
+  a 0.23). Con una sola confianza por testigo esa diferencia casi desaparece (+0.004) y sigue
+  peor sus preferencias (0.83 frente a 0.92).
+
+Secundarios, sin criterio: con testigos el concepto de sí reconoce su vida en 100 % de los
+casos y nacen más núcleos de yo (11.5 frente a 6.8); conserva la base en 0.94. Con testigos
+el agente aprende pocas aversiones propias (recall 0.20): el testigo que comparte su entorno
+lo avisa antes de enfermarse. El apilado gana a la constitución en recompensa final por 0.012
+(IC 0.006 a 0.018).
+
+**Lo que enseña:** la mitad de la idea de Usx se sostiene. Con la misma base y entornos
+distintos, los agentes se parecen en lo común y se separan en lo aprendido, que es lo que
+faltó en E8; y los testigos sirven cuando se toman por partes. Lo que no se sostiene es que
+la aversión viva en un puente: con esta regla el puente de valor nace poco y donde no toca, y
+el condicionamiento simple hace casi todo el trabajo.
