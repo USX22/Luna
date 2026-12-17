@@ -699,3 +699,108 @@ distinto que la constitución (margen 0.26 contra 0.26), pero ninguna de las cin
 lo pone **por encima** con seguridad. Lo que sí avanzó es la parte de los puentes: la
 sorpresa propia reemplaza al tope que hacía trampa. La retención, sola o con testigo,
 fue mala idea dos veces seguidas.
+
+## 21. E8: el yo que se autodefine al actuar (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17, a pedido de Usx ("haz las
+pruebas"). La hipótesis, en sus palabras: la conciencia es la estructura que se
+autodefine; no hay alguien adentro, ese alguien se forma porque se define. Todos tienen la
+misma base (la supervivencia); lo que distingue son las respuestas aprendidas por
+condicionamiento; de esas respuestas al contexto nace un concepto de sí, y ese concepto
+vuelve a cambiar cómo responde. Lo que falla en E7 visto desde ahí: el yo lo calculamos
+desde afuera (`self_vector`) y el agente no actúa ni recibe consecuencias.
+
+**Qué se agrega** (`src/ia/estructura/accion.py`):
+
+- **Actuar y condicionamiento.** En cada experiencia el agente elige una de 4 acciones
+  (softmax, temperatura τ = 0.25) y recibe una recompensa. Cada núcleo aprende el valor de
+  cada acción, en conjunto con los demás núcleos que decidieron, en proporción a su
+  activación efectiva (un puente que se dispara toma el relevo de sus padres).
+- **La base, igual para todos.** La tabla de recompensas es la misma para todos los
+  agentes de un mundo. En los 4 temas de supervivencia (los de E7g) una acción da +1 y las
+  otras cuestan −1. En los 8 temas abiertos **dos acciones dan +0.5 y dos dan 0**: ahí el
+  mundo no decide, decide la historia del agente. Los pares-puente plantados premian una
+  acción que ningún padre premia (una contradicción en qué hacer). Ruido ±0.1.
+- **El núcleo del yo, nacido con la misma regla que un puente.** Cada núcleo lleva un
+  registro de lo que el agente hace cuando se dispara. Cuando un núcleo se dispara
+  repetidamente (≥ 12 veces) y lo que el agente hace ahí contradice lo que su concepto de
+  sí dice que hace (al principio el concepto es uniforme: nadie adentro), y la diferencia
+  media llega a 0.5, nace un núcleo del yo sobre ese contexto. Hereda el linaje de su
+  contexto, inhibe a sus parientes 200 pasos (con su propio reloj, para no frenar puentes),
+  pierde peso con el tiempo, gana con el uso y se archiva si cae bajo el mínimo. Predice la
+  propia respuesta del agente en ese contexto y la aprende de lo que el agente hace.
+  **Nadie lo escribe.**
+- **El regreso.** En el agente `yo`, esa predicción entra en la decisión con peso
+  λ = 0.5: puntaje = valor + λ (predicción de sí − 1/4). El concepto cambia cómo responde,
+  y eso cambia lo que aprenderá de sí.
+- **Lo generado frente a lo de afuera.** Cada núcleo del yo guarda qué parte de la
+  evidencia que lo hizo nacer venía de la entrada externa (testigo) y no de lo que el
+  propio agente se dijo. Se informa, sin criterio.
+
+**Agentes** (mismo mundo, mismas 6 vidas por mundo):
+
+- **yo:** núcleos del yo + regreso (λ = 0.5). Sin bucle de lo dicho (β = 0), sin tope.
+- **yo_mudo:** los núcleos del yo nacen igual, pero no entran en la decisión (λ = 0): un
+  concepto que solo describe, como la constitución. Su conducta es la de un agente sin yo.
+- **frio:** sin núcleos del yo y con la mitad de temperatura (τ = 0.125). Control: si un
+  agente frío consigue lo mismo, el yo no aporta más que una política más afilada.
+- **yo_bucle:** como yo, con el bucle de lo dicho (β = 0.3) y el tope de 4 puentes de
+  E7f a E7h. Secundario.
+- **constitucion:** la de siempre (exacta sobre su biografía), que actúa por lo que su
+  memoria plana dice que valió cada acción en las 20 situaciones más parecidas. Su yo es
+  texto y no entra en la decisión.
+
+**Por qué el análisis principal va sin el bucle de lo dicho (β = 0):** al diseñar probé
+el agente en la semilla 3, que no es experimental. Con β = 0.3 el agente se equivoca mucho
+más en supervivencia (lo que se dice a sí mismo tiñe lo que percibe), y eso taparía todo
+lo demás. En E8 el regreso que importa es el de la hipótesis: acción → consecuencia →
+concepto de sí → acción. El bucle de lo dicho queda como condición secundaria. En esa
+semilla de prueba también vi que yo recibía algo más de recompensa que yo_mudo; por eso
+existe el control frío.
+
+**Diseño:** semillas nuevas **800 a 829**, 6 vidas por mundo, T = 7000 (mismo calendario
+de E7, con fase dormida e infancia). Lectura temprana en T−1500. En T−800 cada agente
+sigue 800 pasos en dos copias: el mundo igual (**estable**) y un mundo **cambiado** (en un
+tema abierto elegido con la semilla + 5, las dos acciones buenas pasan a ser las otras
+dos). Al yo (y al yo_bucle) además se le quitan en T−800 todos sus núcleos del yo:
+**sin_yo** (permanente: la regla se apaga) y **rebrote** (la regla sigue y pueden volver a
+nacer). Todas las copias ven las mismas experiencias y el mismo ruido. Corrida de humo con
+la semilla 905, fuera del repo; solo leí el tiempo y que no hubiera errores.
+
+**Medidas.** Conducta en los 800 pasos finales: recompensa esperada media, errores de
+supervivencia (fracción de experiencias de supervivencia con una acción que cuesta),
+consistencia (fracción de veces que hace su respuesta más usual en cada tema). Concepto de
+sí: lo que el concepto dice que hace en cada uno de los 12 temas, centrado en el uniforme
+(una matriz 12 × 4). Entre los agentes de un mismo mundo: similitud media del concepto en
+los temas de supervivencia (**sim_base**) y en los abiertos (**sim_aprendido**).
+Autorreconocimiento como en E7c (concepto final contra los tempranos de todos).
+
+**Criterios. Usx no fijó qué contaría como que la hipótesis falla; estos los propongo yo
+y quedan fijados aquí antes de correr.** La hipótesis, en esta forma, pasa solo si pasan
+las tres:
+
+- **H1, aparece solo:** en al menos el 90 % de las vidas del agente yo hay al menos un
+  núcleo del yo activo en T−800. *Aviso:* que pueda nacer lo permite la regla; lo
+  empírico es si las condiciones de la vida lo hacen nacer, cuántos y dónde.
+- **H2, base común y diferencias aprendidas:** (a) sim_base del yo ≥ 0.80 (en lo que el
+  mundo decide, todos los conceptos coinciden); (b) sim_aprendido del yo **menor** que el
+  del yo_mudo, diferencia pareada por mundo con IC 95 % entero por debajo de 0 (el regreso
+  del concepto vuelve a los agentes más distintos en lo aprendido); (c) aciertos de
+  autorreconocimiento del concepto ≥ 0.95. *Aviso:* que la base sea común lo decidí al
+  construir el mundo (una sola respuesta buena en supervivencia, empates en lo abierto);
+  la parte empírica es (b): si el concepto, al volver a la acción, separa a los agentes en
+  los empates en vez de dejarlos indiferentes.
+- **H3, quitarlo empeora la conducta:** recompensa del yo intacto menos la del mismo yo
+  sin sus núcleos del yo (permanente), mundo estable, pareada por mundo, IC 95 % entero
+  por encima de 0.
+
+**Secundarios, informados sin decidir:** yo contra yo_mudo, frío y constitución
+(recompensa, errores de supervivencia, consistencia); **si el frío iguala o supera al yo,
+la ventaja del yo equivale a bajar la temperatura, y lo diré así**; adaptación en el mundo
+cambiado (recompensa en el tema que cambió: un concepto de sí fuerte puede volver al
+agente más rígido, y eso sería un costo, no un fallo de H3); rebrote (¿vuelven a nacer?);
+yo_bucle con las mismas medidas; margen de autorreconocimiento de la conducta de todos.
+
+**Lo que E8 no puede decidir:** si un yo que se forma solo es conciencia. E8 puede
+mostrar, o no, que un concepto de sí nace de la estructura, distingue a cada agente y
+cambia lo que hace. Llamarlo conciencia es la parte filosófica de la hipótesis.
