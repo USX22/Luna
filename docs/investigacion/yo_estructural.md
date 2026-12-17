@@ -857,3 +857,68 @@ algo que convierta una elección casual en un hábito propio. Siguiente prueba p
 sin correr: variar λ de antemano (por ejemplo 0.5, 1, 2, 4) y buscar el punto donde el
 regreso del concepto fija hábitos distintos en los empates, midiendo el costo en
 adaptación. Ese punto de quiebre sería la parte interesante.
+
+## 23. E9: base común, entornos propios y varios testigos (prerregistro)
+
+Escrito antes de correr. Los criterios los fijé yo (Claude); Usx eligió la prueba y la idea
+del helado, no los umbrales.
+
+**Idea de Usx.** Todos tenemos la misma base (lo dulce es bueno porque da energía). Encima,
+cada entorno condiciona cosas distintas: a uno le gusta el chocolate, a otro la vainilla, y
+a quien un helado le cayó mal le queda aversión a esa forma aunque siga siendo dulce. Lo que
+distingue a un agente de otro son esas respuestas aprendidas. Los testigos ayudan, pero uno
+no le cree todo a uno: toma de cada testigo las partes que le sirven.
+
+**Cómo lo traduje.**
+- *Base común* (`Rewards.make(..., ties=False)`): supervivencia como en E8 y, en cada tema
+  abierto, una sola acción buena para todos (+0.5). Sin empates, para que lo común sea común.
+- *Entorno propio* (`Rewards.personal`): cada vida recibe 2 preferencias (en un tema abierto
+  una acción neutra le vale +1, el +0.5 de la base sigue ahí) y 2 aversiones (en un par
+  planeado de dos temas abiertos, las acciones que la base dice buenas cuestan −1; cada tema
+  solo sigue igual). Las aversiones se eligen primero y las preferencias van en otros temas.
+- *Aversión como puente* (regla de Usx, `value_bridges=True`): cuando dos raíces distintas se
+  activan juntas y lo que pasa contradice una y otra vez lo que su mezcla dice que vale
+  (error medio ≥ 0.8 en al menos 12 coactivaciones), nace un puente que toma el par y deja a
+  los padres intactos. A diferencia del puente de E7 no exige que los padres discrepen: "lo
+  dulce es bueno" y "el helado está bien" coinciden, y aun así cayó mal.
+- *Testigos* (`n_witness=3`): antes de actuar, cada testigo dice cuánto dará cada acción según
+  su entorno, con ruido 0.2: uno comparte el entorno del agente, otro solo sabe la base, otro
+  vive su propio entorno (elegido evitando los contextos del agente cuando se puede). El
+  agente suma su consejo con peso 0.5 × confianza y aprende la confianza por lo bien que
+  predijo lo que pasó. *Por partes*: cada núcleo guarda su confianza en cada testigo. *Global*:
+  una confianza por testigo para todo.
+
+**Agentes** (λ=0.5, τ=0.25, β=0, como el análisis principal de E8): `apilado` (con puentes de
+valor), `plano` (sin ellos: solo condicionamiento), `testigos` (apilado + 3 testigos, por
+partes), `testigos_global`, y la constitución que actúa (E8).
+
+**Mundos.** 30 mundos con semillas nuevas 900 a 929, 6 vidas por mundo y agente, T=7000,
+`WorldConfig(n_decoys=10)` para que haya pares que se den juntos y puedan volverse aversivos.
+Las métricas finales usan los últimos 800 pasos; la recompensa temprana, los pasos 600 a 2600.
+
+**Criterios (IC95 por bootstrap pareado por mundo).**
+- **H1, la aversión se apila sobre la base.** Pasa si (a) en los temas de un par aversivo, solos,
+  el apilado sigue haciendo lo que la base dice bueno más que el plano (IC95 de la diferencia
+  > 0), (b) en el par aversivo el apilado hace lo que la base dice bueno ≤ 20 % de las veces, y
+  (c) nacen puentes de valor en ≥ 75 % de los pares aversivos.
+- **H2, lo aprendido distingue.** Con el concepto de sí del apilado: (a) se reconoce a sí mismo
+  entre las 6 vidas del mundo (aciertos ≥ 0.95, como en E7), (b) se parece a los demás en la
+  base (similitud en los contextos de supervivencia ≥ 0.80) y (c) se parece más en la base que
+  en sus contextos personales (IC95 de base − personal > 0). Es lo que falló en E8.
+- **H3, los testigos se toman por partes.** (a) Con testigos la recompensa temprana es mayor
+  que sin ellos (IC95 > 0) y (b) la confianza del agente en el testigo de la base y en el de
+  otro entorno es mayor en los contextos donde ese testigo acierta la mejor acción que donde
+  falla (IC95 > 0).
+
+**Secundarios, sin criterio:** por partes contra global, si con testigos el agente aprende la
+aversión por su cuenta, recompensa final, evitación, preferencias y la constitución.
+
+**Lo que vi antes de fijar esto.** Desarrollé sobre la semilla 3 (que no entra). Ahí vi que
+el plano deja escapar la aversión al tema dulce solo y el apilado no, y que con testigos el
+agente casi no aprende aversiones propias: el testigo que comparte su entorno lo avisa y no se
+enferma. Después de escribir el código de decisión corrí una prueba de humo con las semillas
+5003 y 5004, también fuera del experimento, para revisar tiempos y errores, y vi sus números.
+No cambié criterios después. En algunos mundos hay pocos pares candidatos y varias vidas
+comparten las mismas aversiones; eso queda así.
+
+**Cómo se corre:** `PYTHONPATH=src:experiments python experiments/e9_entornos_testigos.py`.

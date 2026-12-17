@@ -116,3 +116,63 @@ def test_step_is_not_used_for_acting_agents():
     ag = ActingSelf(w.cfg.dim, w.cfg.out_dim, seed=3)
     with pytest.raises(RuntimeError):
         ag.step(life[0].x, life[0].y)
+
+
+def _e9_setup(seed=3, T=3000):
+    from ia.estructura.mundo import WorldConfig
+    w = World.make(WorldConfig(n_decoys=8), seed=seed)
+    e = w.biography(np.random.default_rng(seed))
+    life = stream(w, e, Schedule(T=T, dormant_span=(0.3, 0.4)), seed)
+    base = Rewards.make(w, {0, 1, 2, 3}, seed, ties=False)
+    return w, life, base
+
+
+def test_base_without_ties_has_one_good_action_per_open_theme():
+    _, _, base = _e9_setup()
+    for k in base.open:
+        assert (base.table[k] == base.table[k].max()).sum() == 1
+
+
+def test_personal_environment_keeps_the_base_and_adds_own_contexts():
+    w, _, base = _e9_setup()
+    env, info = base.personal(w, 3)
+    assert len(info["preferencias"]) == 2 and len(info["aversiones"]) >= 1
+    in_avers = {k for pr in info["aversiones"] for k in pr}
+    assert not set(info["preferencias"]) & in_avers
+    for k in range(w.cfg.n_concepts):
+        if k in info["preferencias"]:   # base-good kept, a neutral action now worth more
+            assert env.table[k].max() == 1.0 and (env.table[k] == base.table[k].max()).any()
+        else:
+            assert np.allclose(env.table[k], base.table[k])
+    for a, b in info["aversiones"]:      # alone still good; together, the base-good hurts
+        r = env.bridge[(a, b)]
+        for parent in (a, b):
+            assert r[int(np.argmax(base.table[parent]))] == -1.0
+    other, oinfo = base.personal(w, 3 + 500_000, exclude=info)
+    assert oinfo != info
+    assert np.allclose(base.table, Rewards.make(w, {0, 1, 2, 3}, 3, ties=False).table)
+
+
+def test_value_bridges_are_born_only_when_switched_on():
+    w, life, base = _e9_setup()
+    env, info = base.personal(w, 3)
+    on = ActingSelf(w.cfg.dim, w.cfg.out_dim, seed=3, value_bridges=True)
+    off = ActingSelf(w.cfg.dim, w.cfg.out_dim, seed=3, value_bridges=False)
+    live(on, life, env, 0.0, 3)
+    live(off, life, env, 0.0, 3)
+    assert any(e.kind == "birth_value_bridge" for e in on.events)
+    assert not any(e.kind == "birth_value_bridge" for e in off.events)
+
+
+def test_witnesses_help_early_and_trust_is_learned_by_parts():
+    w, life, base = _e9_setup()
+    env, info = base.personal(w, 3)
+    other, _ = base.personal(w, 3 + 500_000, exclude=info)
+    alone = ActingSelf(w.cfg.dim, w.cfg.out_dim, seed=3, value_bridges=True)
+    told = ActingSelf(w.cfg.dim, w.cfg.out_dim, seed=3, value_bridges=True, n_witness=3)
+    la = live(alone, life, env, 0.0, 3)
+    lt = live(told, life, env, 0.0, 3, witnesses=[env, base, other])
+    assert np.mean(lt.reward[600:2000]) > np.mean(la.reward[600:2000])
+    assert len(told.trust) > 1   # one trust vector per nucleus, not one for everything
+    t = np.array(list(told.trust.values()))
+    assert t.shape[1] == 3 and np.all((t >= 0) & (t <= 1))
