@@ -173,3 +173,20 @@ def test_combined_self_sits_between_core_and_edge():
     p, d, c = (agent.self_vector(m) for m in ("peso", "distintivo", "combinado"))
     assert np.isclose(np.linalg.norm(c), 1.0)
     assert np.isclose(c @ p, c @ d)   # equal say for core and edge
+
+
+def test_slow_weight_follows_use_more_slowly():
+    """Same rule, slower: after a stretch of use the fast weight has moved further than
+    the slow one, and the slow one does not touch the fast dynamics."""
+    world = World.make(seed=0)
+    life = stream(world, np.ones(world.cfg.n_concepts) / world.cfg.n_concepts,
+                  Schedule(T=800), 0)
+    a = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(), seed=0)
+    b = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(slow_factor=50.0), seed=0)
+    M.run(a, life)
+    M.run(b, life)
+    for n in a.active():
+        assert abs(n.w_slow - 0.5) <= abs(n.w - 0.5) + 1e-9
+    assert np.allclose(a.self_vector("peso"), b.self_vector("peso"))
+    for mode in ("peso_lento", "distintivo_lento", "combinado_lento", "distintivo_dos_ritmos"):
+        assert np.isclose(np.linalg.norm(a.self_vector(mode)), 1.0)

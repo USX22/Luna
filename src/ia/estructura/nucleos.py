@@ -51,6 +51,7 @@ class Params:
     gain: float = 0.02
     w_max: float = 1.5
     w_min: float = 0.05
+    slow_factor: float = 10.0     # the slow weight changes this many times more slowly
     min_age: int = 300
     kappa: float = 0.5           # how much the self colours what the agent says (loop)
     # switches for ablations
@@ -72,6 +73,7 @@ class Nucleus:
     born: int
     parents: tuple[int, ...] = ()
     w: float = 0.5
+    w_slow: float = 0.5           # same rule as w, slow_factor times slower
     archived: bool = False
     own_share: float = 0.0        # share of self-generated context in the evidence for its birth
     uses: int = 0
@@ -236,7 +238,12 @@ class StructuralSelf:
         self._merge()
         # weight: decays with time, grows with use; below threshold -> archive
         for n in self.active():
-            n.w = min(p.w_max, n.w * p.decay + p.gain * raw.get(n.id, 0.0))
+            r = raw.get(n.id, 0.0)
+            n.w = min(p.w_max, n.w * p.decay + p.gain * r)
+            # slow weight: same equilibrium, slow_factor times slower; it lives in the
+            # nucleus (a lesion destroys it too) and is kept, frozen, while archived
+            slow_decay = 1.0 - (1.0 - p.decay) / p.slow_factor
+            n.w_slow = min(p.w_max, n.w_slow * slow_decay + p.gain / p.slow_factor * r)
             if p.pruning and n.w < p.w_min and self.t - n.born > p.min_age:
                 n.archived = True
                 self.events.append(Event(self.t, "archive", n.id))
@@ -252,6 +259,7 @@ class StructuralSelf:
                 a, b = roots[i], roots[j]
                 if not a.archived and not b.archived and float(a.proto @ b.proto) > self.p.merge_sim:
                     a.w = min(self.p.w_max, a.w + b.w)
+                    a.w_slow = min(self.p.w_max, a.w_slow + b.w_slow)
                     b.archived = True
                     b.proto = a.proto.copy()
                     self.events.append(Event(self.t, "merge", b.id, (a.id,)))
@@ -302,17 +310,29 @@ class StructuralSelf:
           the agent DIFFERENT). Needs no population: it only uses the agent's own weights.
         - "combinado": a stable core plus a distinctive edge, with equal say:
           unit(unit(peso) + unit(distintivo)).
+        - "peso_lento", "distintivo_lento": the same readouts from the slow weights.
+        - "combinado_lento": the stable core read from the slow weights, the edge from
+          the fast ones: unit(unit(peso_lento) + unit(distintivo)).
+        - "distintivo_dos_ritmos": unit(unit(distintivo_lento) + unit(distintivo)).
         """
-        if mode == "combinado":
-            return unit(self.self_vector("peso") + self.self_vector("distintivo"))
+        pairs = {"combinado": ("peso", "distintivo"),
+                 "combinado_lento": ("peso_lento", "distintivo"),
+                 "distintivo_dos_ritmos": ("distintivo_lento", "distintivo")}
+        if mode in pairs:
+            a, b = pairs[mode]
+            return unit(self.self_vector(a) + self.self_vector(b))
         act = self.active()
-        if mode == "peso":
-            ws = [n.w for n in act]
-        elif mode == "distintivo":
-            mean = float(np.mean([n.w for n in act])) if act else 0.0
-            ws = [n.w - mean for n in act]
+        if mode in ("peso", "distintivo"):
+            base = [n.w for n in act]
+        elif mode in ("peso_lento", "distintivo_lento"):
+            base = [n.w_slow for n in act]
         else:
             raise ValueError(f"modo desconocido: {mode}")
+        if mode.startswith("distintivo"):
+            mean = float(np.mean(base)) if act else 0.0
+            ws = [w - mean for w in base]
+        else:
+            ws = base
         v = np.zeros(self.dim)
         for w, n in zip(ws, act):
             v += w * n.proto

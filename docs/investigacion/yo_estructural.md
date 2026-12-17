@@ -351,3 +351,32 @@ mueve nunca; y es un mundo sintético sin lenguaje.
 Usx pidió después que la parte estable también nazca de la estructura pero más lenta
 (sección 13). En E7d la parte estable ya sale de la estructura (los pesos de los núcleos),
 pero a la misma velocidad que el resto.
+
+## 13. E7e: el núcleo estable nace de la estructura, pero más lento (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17. Pedido de Usx: "que la parte
+estable no sea texto impuesto, que también nazca de la estructura, solo que más lenta".
+
+**Cambio en el agente:** cada núcleo tiene, además de su peso, un **peso lento** con la
+misma regla (crece con el uso, decae sin él, mismo equilibrio y mismo tope) pero 10 veces
+más lento. Vive dentro del núcleo: una lesión lo destruye igual que al resto. Mientras el
+núcleo está archivado, el peso lento se congela; al despertar, lo conserva. No afecta la
+dinámica rápida (predicción, nacimientos, poda), así que E7 a E7d no cambian.
+
+**Lectura del yo que decide, fijada de antemano:**
+`yo = unit(unit(yo_peso_lento) + unit(yo_distintivo))`: el núcleo estable leído de los
+pesos lentos y el borde distintivo de los rápidos, con el mismo peso. Factor de lentitud
+10, sin probar otros.
+
+**Diseño:** idéntico a E7c y E7d, con semillas nuevas, **300 a 329**. Antes, una corrida
+de humo con la semilla 901 cuya salida se descarta sin leerla.
+
+**Criterios:** los mismos C1 y C2, con esta lectura y el agente `estructural`. Se
+informan sin que decidan: E7d repetido en estos mundos (`combinado`), el peso lento solo,
+un yo distintivo a dos ritmos (`distintivo_dos_ritmos`), la variante sin tope de peso y la
+continuidad a 3000 pasos.
+
+**Qué espero, sin que cuente:** más continuidad a 3000 pasos que E7d. El riesgo está en la
+lesión: los núcleos que vuelven a nacer empiezan con peso lento bajo y tardan 10 veces más
+en recuperarlo, así que en 800 pasos la parte estable podría no rehacerse y C2 podría
+fallar.
