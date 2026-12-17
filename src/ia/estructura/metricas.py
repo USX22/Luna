@@ -20,10 +20,12 @@ class Trace:
 
 
 def run(agent, episodes: list[Episode], beta: float = 0.0, every: int = 50,
-        window: int = 500, trace: Trace | None = None, stake=None) -> Trace:
+        window: int = 500, trace: Trace | None = None, stake=None,
+        sleep_every: int | None = None) -> Trace:
     """Feed a life to an agent. With beta > 0 a share of each input is what the agent said
     on the previous step (its own context): structure -> context -> structure.
-    `stake(episode)`, if given, is what getting that episode wrong costs the agent."""
+    `stake(episode)`, if given, is what getting that episode wrong costs the agent.
+    `sleep_every`: every so many experiences the agent sleeps (no input, see sleep())."""
     tr = trace or Trace(every)
     said = None
     recent: list[np.ndarray] = []
@@ -36,6 +38,8 @@ def run(agent, episodes: list[Episode], beta: float = 0.0, every: int = 50,
         tr.errors.append(agent.step(x, ep.y, own, x_ext=ep.x,
                                     stake=stake(ep) if stake else 0.0))
         said = agent.say(x)
+        if sleep_every and hasattr(agent, "sleep") and (t0 + i + 1) % sleep_every == 0:
+            agent.sleep()
         recent.append(ep.x)
         if len(recent) > window:
             recent.pop(0)

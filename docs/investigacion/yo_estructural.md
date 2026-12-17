@@ -559,3 +559,59 @@ cumple los tres:
 puentes son idénticos a los de la referencia y **B no puede pasar por construcción**. Esa
 condición, tal como la definió Usx, no puede pasar la prueba completa; se informa igual,
 con C1 y C2 por separado.
+
+## 18. E7h: las cinco ideas (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17, mientras E7g corría y antes de ver
+sus resultados. Usx aprobó probar las cinco ideas propuestas tras E7g. Reglas de siempre:
+CPU, mundos nuevos, bucle encendido (β = 0.3), contra la referencia actual (tope de 4
+puentes, yo combinado lento) y contra la constitución. Los temas de supervivencia y la
+necesidad son los de E7g (sección 17). **Los criterios de las ideas 1, 3 y 5 los propuse
+yo, porque Usx no los fijó; quedan fijados aquí antes de correr.** Las ideas 2 y 4 usan
+los criterios que Usx fijó para E7g (B, C1, C2).
+
+**Diseño común:** semillas nuevas **700 a 729**, 6 vidas por mundo, mismas marcas de
+tiempo que E7c a E7g, lesión del 25 % en T−800 y 800 pasos más. Corrida de humo con la
+semilla 904, descartada sin leer.
+
+**1) Tope por sorpresa (`sorpresa`).** Sin tope fijo de puentes. Un puente nace cuando el
+error medio de la coactivación supera la sorpresa habitual del propio agente: media
+móvil de sus errores + 1 desviación (memoria de unos 500 pasos), en vez del umbral fijo.
+El número real de contradicciones no entra en ningún lado. k = 1 fijado de antemano, sin
+ajustar. *Criterio (mío):* el tope fijo de 4 es igual al número real de contradicciones,
+o sea, una trampa; lo que se pide es no ser peor que esa trampa. Pasa si (a) los puentes
+espurios al final no superan a los de la referencia por 1 o más (IC 95 % alto de la
+diferencia < 1), (b) el recall al final no baja más de 0.10, y (c) C1 y C2 como siempre.
+
+**2) Testigo más retención (`testigo_retencion`).** Tope de 4, testigo (la coactivación
+debe verse en la entrada externa) y retención (sección 17). *Criterio (de Usx, E7g):* B
+(menos espurios al final que la referencia, IC entero < 0, recall no baja más de 0.10),
+C1 y C2.
+
+**3) Despertar el archivo tras la lesión (`despertar`).** A la copia lesionada de la
+referencia se le despiertan, justo después de la lesión, todos los núcleos archivados que
+conservan su forma (podados por desuso; los destruidos por la lesión y los soltados no
+vuelven), y sigue 800 pasos con el bucle. Se compara con la misma copia sin despertar
+(`lesion_sola`). *Criterio (mío):* pasa si (a) el margen de autorreconocimiento del yo
+despertado supera al de la lesión sola (pareado por mundo, IC 95 % entero > 0: vuelve la
+distinción), (b) supera al de la constitución lesionada igual (IC entero > 0) con aciertos
+≥ 0.95, y (c) el yo despertado, 800 pasos después, tiene coseno ≥ 0.90 con el intacto.
+
+**4) Sueño (`sueno`).** Tope de 4. Cada 500 experiencias, una pausa sin entrada: cada
+puente con más de 300 pasos que predice lo mismo que uno de sus padres, o que el promedio
+de ellos (distancia < 0.5), no aporta nada y se suelta. No usa ninguna información de
+fuera. *Criterio (de Usx, E7g):* B, C1 y C2.
+
+**5) Autorreconocimiento (`autorreconocimiento`).** Al final de cada vida de la
+referencia, el agente ve 300 experiencias nuevas (no vistas) de su propia biografía y 300
+de la biografía de cada uno de los otros 5 agentes de su mundo. Su familiaridad con una
+huella es la activación media de sus núcleos pesada por su uso. Un par acierta si su
+propia huella le resulta más familiar que la otra. *Criterio (mío):* pasa si los aciertos
+medios son ≥ 0.80 y el IC 95 % sobre el azar (0.5) está entero por encima de 0.
+*Secundario, informado sin decidir:* la constitución con su memoria (familiaridad = cuán
+cerca está cada experiencia de su recuerdo más parecido) hace la misma prueba, y se
+informa la diferencia.
+
+**Aviso fijado de antemano:** la referencia tiene el tope de 4 = número real de
+contradicciones, como en E7f y E7g; las ideas 2, 3 y 4 se miden contra eso. Las cinco se
+informan pasen o no, sin mover criterios.

@@ -57,6 +57,10 @@ class Params:
     witness: bool = False         # a contradiction counts only if the outside world shows it
     need_rate: float = 0.01       # how fast a nucleus' 'need' follows its costly errors
     retention: bool = False       # only bridges tied to the agent's need stay and consolidate
+    surprise_k: float | None = None   # own bar for a birth: mean error + k sd of its errors
+    surprise_rate: float = 0.002  # memory of that running mean and sd (~500 steps)
+    sleep_margin: float = 0.5     # in sleep, a bridge that predicts what a parent already
+                                  # predicts (closer than this) adds nothing and is let go
     min_age: int = 300
     kappa: float = 0.5           # how much the self colours what the agent says (loop)
     # switches for ablations
@@ -102,6 +106,7 @@ class StructuralSelf:
         self.p = params or Params()
         self.purpose = None if purpose is None else np.atleast_2d(purpose)
         self.released: set[int] = set()   # bridges let go by retention: they do not wake
+        self.err_mu, self.err_var = 0.0, 0.0   # running surprise statistics
         self._x_ext = np.zeros(dim)
         self.dim, self.out_dim = dim, out_dim
         self.rng = np.random.default_rng(seed)
@@ -236,6 +241,9 @@ class StructuralSelf:
         err = float(np.linalg.norm(y - y_hat))
         for n in self.active():
             n.need += p.need_rate * (raw.get(n.id, 0.0) * stake * err - n.need)
+        a = p.surprise_rate
+        self.err_mu += a * (err - self.err_mu)
+        self.err_var += a * ((err - self.err_mu) ** 2 - self.err_var)
 
         # local learning. A root learns its shape and what follows it only from inputs
         # that are clearly about it alone (ART resonance); a bridge learns from the
@@ -330,11 +338,55 @@ class StructuralSelf:
                 if p.bridge_budget is not None and n_bridges >= p.bridge_budget:
                     continue
                 mean = rec[1] / rec[0]
-                if mean >= (p.tension_min if p.contradiction else p.co_only_min):
+                if p.surprise_k is not None:   # the bar comes from the agent's own surprise
+                    bar = self.err_mu + p.surprise_k * float(np.sqrt(max(self.err_var, 0.0)))
+                else:
+                    bar = p.tension_min if p.contradiction else p.co_only_min
+                if mean >= bar:
                     self._new_bridge(a, b, (a.pred + b.pred) / 2,
                                      rec[2] / rec[0])
                     del self.co[key]
                     return   # one birth per step
+
+    # ---------- offline ----------
+    def sleep(self) -> int:
+        """A stretch with no input: the structure reviews its bridges and lets go of the
+        ones that predict nothing their parents do not already predict. Uses no outside
+        information. Returns how many were let go."""
+        gone = 0
+        for n in self.active():
+            if n.kind != "bridge" or self.t - n.born <= self.p.min_age:
+                continue
+            ps = [self.nuclei[k].pred for k in n.parents]
+            refs = ps + [np.mean(ps, axis=0)]
+            if min(float(np.linalg.norm(n.pred - r)) for r in refs) < self.p.sleep_margin:
+                n.archived = True
+                self.released.add(n.id)
+                self.events.append(Event(self.t, "sleep_release", n.id))
+                gone += 1
+        return gone
+
+    def wake_archive(self) -> int:
+        """Wake every archived nucleus that still has its shape (pruned by disuse, not
+        destroyed and not let go). Returns how many woke."""
+        woke = 0
+        for n in self.nuclei:
+            if n.archived and n.id not in self.released and float(np.linalg.norm(n.proto)) > 0:
+                n.archived, n.w = False, 0.5
+                self.events.append(Event(self.t, "wake", n.id))
+                woke += 1
+        return woke
+
+    def familiarity(self, xs: list[np.ndarray]) -> float:
+        """How much a trace of experiences resonates with this structure: mean over the
+        trace of the use-weighted activation of its nuclei."""
+        vals = []
+        for x in xs:
+            raw, _ = self.activations(x)
+            num = sum(self.nuclei[k].w * a for k, a in raw.items())
+            den = sum(n.w for n in self.active()) or 1.0
+            vals.append(num / den)
+        return float(np.mean(vals))
 
     def mean_need(self) -> float:
         roots = [n.need for n in self.active() if n.kind == "root"]

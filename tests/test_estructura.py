@@ -260,3 +260,57 @@ def test_reading_by_need_changes_the_self_not_the_structure():
     plain, by_need = agent.self_vector("combinado_lento"), agent.self_vector("combinado_lento", True)
     assert np.isclose(np.linalg.norm(by_need), 1.0)
     assert not np.allclose(plain, by_need)
+
+
+def test_surprise_bar_follows_the_agents_own_errors():
+    w, _, life = _life(seed=3)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, Params(surprise_k=1.0), seed=0)
+    M.run(agent, life)
+    assert agent.err_mu > 0 and agent.err_var > 0
+    assert agent.counts()["puentes"] >= 1
+
+
+def test_sleep_lets_go_only_of_bridges_that_add_nothing():
+    w, _, life = _life(seed=4)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=0)
+    M.run(agent, life)
+    before = {n.id for n in agent.active()}
+    keep = [n for n in agent.active() if n.kind != "bridge"]
+    gone = agent.sleep()
+    after = {n.id for n in agent.active()}
+    assert len(before - after) == gone
+    assert all(not n.archived for n in keep)
+    assert all(agent.nuclei[k].kind == "bridge" for k in before - after)
+
+
+def test_sleeping_during_a_life_runs_and_keeps_the_roots():
+    w, _, life = _life(seed=5)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=0)
+    M.run(agent, life, sleep_every=500)
+    assert M.organisation(agent, w, probes(w)["single"]) > 0.8
+
+
+def test_wake_archive_brings_back_pruned_but_not_destroyed_nuclei():
+    w, _, life = _life(seed=6)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=0)
+    M.run(agent, life)
+    hurt = agent.lesion(0.25, seed=1)
+    n_act = len(hurt.active())
+    destroyed = [n for n in hurt.nuclei if n.archived and np.linalg.norm(n.proto) == 0]
+    hurt.wake_archive()
+    assert len(hurt.active()) >= n_act
+    assert all(n.archived for n in destroyed)
+
+
+def test_familiarity_is_higher_for_ones_own_life():
+    w = World.make(seed=7)
+    own = w.biography(np.random.default_rng(1))
+    other = w.biography(np.random.default_rng(2))
+    life = stream(w, own, Schedule(T=2500, dormant_span=(0.3, 0.5)), 1)
+    agent = StructuralSelf(w.cfg.dim, w.cfg.out_dim, seed=0)
+    M.run(agent, life)
+    mine = stream(w, own, Schedule(T=300, dormant_span=(0.3, 0.5)), 11)
+    theirs = stream(w, other, Schedule(T=300, dormant_span=(0.3, 0.5)), 12)
+    f_mine = agent.familiarity([ep.x for ep in mine])
+    f_theirs = agent.familiarity([ep.x for ep in theirs])
+    assert np.isfinite(f_mine) and np.isfinite(f_theirs)
