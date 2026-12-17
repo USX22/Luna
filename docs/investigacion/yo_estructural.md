@@ -224,3 +224,34 @@ computacional o de vida artificial que no encontré.
   probar inhibición y herencia.
 - **Frenar los puentes falsos del bucle**: pedir que la contradicción se confirme con
   entrada externa y no con la propia.
+
+## 9. E7c: el yo es lo distintivo y lo que se mantiene (prerregistro)
+
+Escrito y subido al repositorio **antes** de correrlo, el 2026-12-17. Usx definió que el
+yo de Luna es las dos cosas: lo que la distingue de otra IA y lo que se mantiene en ella
+con el tiempo. La hipótesis tiene que ganar en ambas medidas a la vez.
+
+**Lectura del yo, fijada de antemano.** Además de la lectura por peso de E7, se usa la
+lectura **distintiva**: los pesos de los núcleos centrados en el peso medio del propio
+agente, `yo = unit(Σ (w_i − w̄) · prototipo_i)`. Lo que todos los núcleos comparten se
+cancela y queda lo que esta vida privilegia. No usa información de otros agentes. No se
+ajustó ningún parámetro para E7c; los de E7 quedan como están.
+
+**Diseño.** Semillas nuevas, 100 a 129 (30 mundos; E7 usó 0 a 9). En cada mundo, 6 vidas
+con biografías distintas. Por vida se registran el yo a los pasos T−3000, T−1500, T−1000
+y T. Una copia del agente sufre una lesión del 25 % en T−800 y vive los mismos 800 pasos
+finales que el original.
+
+**Criterios (los dos tienen que cumplirse, con el agente `estructural` por defecto):**
+
+- **C1, distintivo.** El margen de autorreconocimiento (yo en T contra los yoes en
+  T−1500 de las 6 vidas) es mayor que el de la constitución. Se mide como diferencia
+  pareada por mundo, con intervalo de confianza del 95 % por bootstrap; pasa si el
+  intervalo queda entero por encima de 0. Además, aciertos ≥ 0.95.
+- **C2, se mantiene.** Con la lectura distintiva, la continuidad a 1000 pasos es
+  ≥ 0.80 y el yo del agente lesionado, 800 pasos después, tiene coseno ≥ 0.90 con el
+  del gemelo intacto (medias sobre todas las vidas).
+
+Se informan también, sin que cuenten para la decisión: la lectura por peso, la variante
+sin tope de peso y la continuidad a 3000 pasos. La constitución tiene continuidad 1.0 por
+construcción y describe exactamente la biografía, así que C1 es una prueba difícil.

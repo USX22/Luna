@@ -293,10 +293,25 @@ class StructuralSelf:
                     return   # one birth per step
 
     # ---------- the self, read from structure ----------
-    def self_vector(self) -> np.ndarray:
+    def self_vector(self, mode: str = "peso") -> np.ndarray:
+        """The self read from the structure.
+
+        - "peso": every active nucleus weighted by its use (what the agent IS made of).
+        - "distintivo": weights centred on the agent's own mean weight, so what every
+          nucleus shares cancels out and what this life leans on stands out (what makes
+          the agent DIFFERENT). Needs no population: it only uses the agent's own weights.
+        """
+        act = self.active()
+        if mode == "peso":
+            ws = [n.w for n in act]
+        elif mode == "distintivo":
+            mean = float(np.mean([n.w for n in act])) if act else 0.0
+            ws = [n.w - mean for n in act]
+        else:
+            raise ValueError(f"modo desconocido: {mode}")
         v = np.zeros(self.dim)
-        for n in self.active():
-            v += n.w * n.proto
+        for w, n in zip(ws, act):
+            v += w * n.proto
         return unit(v)
 
     def lineage_vector(self) -> np.ndarray:
