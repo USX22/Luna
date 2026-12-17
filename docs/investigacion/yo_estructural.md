@@ -463,3 +463,55 @@ Criterios:
 
 También se informan, sin que decidan, el yo (aciertos, margen y recuperación tras una
 lesión del 25 %) de cada condición frente a la constitución, con el bucle encendido.
+
+## 16. E7f: resultados
+
+Corrido el 2026-12-17 en CPU (7 y 15 minutos). Datos en `evaluaciones/e7/e7f_lesion_1797475407.{json,md}`
+y `evaluaciones/e7/e7f_condiciones_1797476333.{json,md}`. Nada se cambió entre el prerregistro y la corrida.
+
+### Parte 1: curva de lesión (lectura núcleo lento + borde)
+
+| núcleos destruidos | 0 % | 10 % | 25 % | 40 % | 50 % |
+|---|---|---|---|---|---|
+| yo recuperado frente al gemelo intacto (C2, mínimo 0.90) | — | 0.97 | 0.96 | 0.94 | 0.92 |
+| margen del yo estructural | 0.28 | 0.26 | 0.24 | 0.23 | 0.23 |
+| margen de la constitución | 0.25 | 0.25 | 0.25 | 0.25 | 0.25 |
+| diferencia (IC 95 %) | | 0.01 (−0.02 a 0.03) | −0.01 (−0.03 a 0.01) | −0.02 (−0.05 a −0.00) | −0.03 (−0.05 a −0.01) |
+
+**Decisión prerregistrada: punto de quiebre en 10 %, por C1.** El yo se rehace muy bien:
+aun con la mitad de los núcleos destruidos vuelve a 0.92 de su forma original (C2 pasa en
+todas las fracciones). Lo que no resiste es la **ventaja en distinguirse**: en estos mundos
+el yo intacto le ganaba a la constitución por solo 0.03, y cualquier lesión la borra. Con
+40 % o más, la constitución distingue mejor (intervalos enteros por debajo de 0). Es decir:
+después del daño el agente vuelve a ser **él mismo**, pero un poco **menos distinto de los
+demás**. La lectura de E7d (sin núcleo lento) da casi lo mismo.
+
+### Parte 2: propósito y testigo (con bucle, tope de 4 puentes)
+
+| | sin tope | tope (referencia) | propósito | testigo | los dos |
+|---|---|---|---|---|---|
+| puentes espurios | 11.8 | 3.2 | 3.5 | **2.5** | 2.4 |
+| precisión | 0.25 | 0.46 | 0.41 | **0.54** | 0.51 |
+| recall de contradicciones plantadas | 0.72 | 0.61 | 0.53 | 0.64 | 0.54 |
+| recall de las que tocan el propósito | 0.73 | 0.62 | 0.65 | 0.66 | 0.67 |
+| recall de las que no lo tocan | 0.71 | 0.63 | 0.06 | 0.62 | 0.00 |
+| yo: aciertos / margen / recuperación | 0.87 / 0.20 / 0.85 | 0.93 / 0.24 / 0.91 | 0.91 / 0.24 / 0.91 | 0.93 / 0.23 / 0.92 | 0.91 / 0.24 / 0.92 |
+| constitución: aciertos / margen / recuperación | | 1.00 / 0.25 / 1.00 | | | |
+
+- **T1, testigo: pasa.** 0.74 puentes espurios menos que la referencia (IC 95 % de −0.96 a
+  −0.52), sin perder recall (0.64 frente a 0.61). Pero no los elimina: la precisión queda
+  en 0.54, lejos del 1.00 que había sin bucle. Parte de lo espurio no viene de la
+  coactivación imaginada sino de otra vía del bucle que el testigo no ve (por ejemplo,
+  raíces que se forman mezcladas con el propio contexto; no lo verifiqué).
+- **T2, propósito: no pasa.** Con el filtro hay **más** puentes espurios, no menos (+0.22,
+  IC de 0.04 a 0.39). El filtro hace lo que se diseñó (casi no nacen puentes fuera del
+  propósito) y mantiene los de dentro, pero no limpia el ruido. Mi interpretación, sin
+  probar: los espurios se concentran en los temas en los que el agente más piensa, que
+  son los del propósito, y los lugares que el filtro libera en el presupuesto los ocupa
+  ese ruido.
+- **Lo que más cambió fue el tope de puentes**, que no era una condición a probar: de 11.8
+  a 3.2 espurios, y el yo se rehace mejor tras la lesión (0.85 a 0.91). Ojo: el tope de 4
+  es el número exacto de contradicciones plantadas, un dato que un agente real no tendría.
+- Con el bucle encendido, ninguna condición le gana a la constitución en lo distintivo
+  (margen 0.23 a 0.24 frente a 0.25) y los aciertos bajan de 0.95. El bucle sigue siendo
+  el punto débil del yo estructural.

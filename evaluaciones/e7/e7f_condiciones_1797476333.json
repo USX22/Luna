@@ -1,0 +1,2996 @@
+{
+ "semillas": [
+  500,
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518,
+  519,
+  520,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529
+ ],
+ "por_mundo": [
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4286992840125804,
+     "margen": 0.1562257359395142,
+     "recuperada": 0.8611925433209953
+    },
+    "puentes": {
+     "puentes": 13.833333333333334,
+     "espurios": 10.833333333333334,
+     "precision": 0.21256983756983758,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42893229978962627,
+     "margen": 0.2805742041870323,
+     "recuperada": 0.9165111431765194
+    },
+    "puentes": {
+     "puentes": 6.5,
+     "espurios": 3.6666666666666665,
+     "precision": 0.4396825396825397,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42893229978962627,
+     "margen": 0.2805742041870323,
+     "recuperada": 0.9165111431765194
+    },
+    "puentes": {
+     "puentes": 6.5,
+     "espurios": 3.6666666666666665,
+     "precision": 0.4396825396825397,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     2,
+     3,
+     5,
+     6,
+     9,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3473033920068141,
+     "margen": 0.2556059026800186,
+     "recuperada": 0.937235786709683
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5837301587301588,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34436601697820934,
+     "margen": 0.26496524603603544,
+     "recuperada": 0.9347844722050178
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.1666666666666665,
+     "precision": 0.6003968253968254,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.45783318977691506,
+     "margen": 0.27394085193751894,
+     "recuperada": 0.999999790150048
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.21377459422580972,
+     "margen": 0.324763728104787,
+     "recuperada": 0.8549362789547098
+    },
+    "puentes": {
+     "puentes": 16.833333333333332,
+     "espurios": 14.166666666666666,
+     "precision": 0.16027079860284196,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34910264374930955,
+     "margen": 0.2567197015639489,
+     "recuperada": 0.9151489294106055
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.6666666666666665,
+     "precision": 0.3083333333333333,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": 0.3333333333333333
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.15663327035140368,
+     "margen": 0.39150198565403366,
+     "recuperada": 0.8889666242974162
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.8333333333333335,
+     "precision": 0.31825396825396823,
+     "recall": 0.2916666666666667,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     4,
+     5,
+     6,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29760066793957995,
+     "margen": 0.3080723998647889,
+     "recuperada": 0.9352987216016005
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.5,
+     "precision": 0.3416666666666666,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": 0.4166666666666667
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.24612500527154776,
+     "margen": 0.40443886725970923,
+     "recuperada": 0.9361756741416407
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 3.1666666666666665,
+     "precision": 0.29444444444444445,
+     "recall": 0.2916666666666667,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5516293873774682,
+     "margen": 0.21459588020712328,
+     "recuperada": 0.9999943190548936
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5490755961819165,
+     "margen": 0.029484111843508132,
+     "recuperada": 0.8873067539001712
+    },
+    "puentes": {
+     "puentes": 15.333333333333334,
+     "espurios": 12.166666666666666,
+     "precision": 0.21461131461131458,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5573043384841122,
+     "margen": 0.1017078562732688,
+     "recuperada": 0.9150930190940324
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.5,
+     "precision": 0.38492063492063494,
+     "recall": 0.5,
+     "recall_relevante": 0.49999999999999994,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.566002776394385,
+     "margen": 0.12638292300522047,
+     "recuperada": 0.9226967344722768
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.6666666666666665,
+     "precision": 0.3277777777777778,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.49999999999999994,
+     "recall_irrelevante": 0.3333333333333333
+    },
+    "temas_del_proposito": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5583202368735736,
+     "margen": 0.08726446132443327,
+     "recuperada": 0.9570751028342045
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 2.8333333333333335,
+     "precision": 0.45595238095238094,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.49999999999999994,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5728575210878215,
+     "margen": 0.10951622662720563,
+     "recuperada": 0.9231835070581057
+    },
+    "puentes": {
+     "puentes": 4.333333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.39999999999999997,
+     "recall": 0.375,
+     "recall_relevante": 0.49999999999999994,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7027475621689658,
+     "margen": 0.17253575424633336,
+     "recuperada": 0.9999835030530543
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.4546351273869588,
+     "margen": 0.11831012589042966,
+     "recuperada": 0.7971603659772769
+    },
+    "puentes": {
+     "puentes": 13.333333333333334,
+     "espurios": 9.666666666666666,
+     "precision": 0.34609092174881645,
+     "recall": 0.75,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.41127114319694275,
+     "margen": 0.16367991049252914,
+     "recuperada": 0.9016192642223307
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.3333333333333335,
+     "precision": 0.4696428571428571,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.4209011468328824,
+     "margen": 0.17508226686176953,
+     "recuperada": 0.9318437869699306
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.6666666666666665,
+     "precision": 0.3738095238095238,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": 0.16666666666666666
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.46420082190943474,
+     "margen": 0.12716327272383945,
+     "recuperada": 0.931288363133158
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.5,
+     "precision": 0.5575396825396826,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3989043395424459,
+     "margen": 0.17890776663274535,
+     "recuperada": 0.9479293501808894
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 2.3333333333333335,
+     "precision": 0.525,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.611111111111111,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5478326123875285,
+     "margen": 0.29152480823539084,
+     "recuperada": 0.9999999957343829
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42135217484477916,
+     "margen": 0.2554131382217022,
+     "recuperada": 0.9091155532290687
+    },
+    "puentes": {
+     "puentes": 15.166666666666666,
+     "espurios": 11.833333333333334,
+     "precision": 0.2328664799253035,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4775512346323787,
+     "margen": 0.20154134771302035,
+     "recuperada": 0.9704510561430747
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.0,
+     "precision": 0.45,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.16666666666666666
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48766768884456996,
+     "margen": 0.2265917341612965,
+     "recuperada": 0.9598597639948903
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.8333333333333335,
+     "precision": 0.5087301587301587,
+     "recall": 0.625,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.3333333333333333
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.47206797538496076,
+     "margen": 0.19374656915266128,
+     "recuperada": 0.9603751256789295
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.0,
+     "precision": 0.45,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.16666666666666666
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4559030937228289,
+     "margen": 0.2253624599851796,
+     "recuperada": 0.9634754254216192
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 2.5,
+     "precision": 0.5055555555555555,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.7777777777777777,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5855168606708099,
+     "margen": 0.21930338513685518,
+     "recuperada": 0.9999999997422419
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.22560901023038402,
+     "margen": 0.30997574953060075,
+     "recuperada": 0.8638578783635756
+    },
+    "puentes": {
+     "puentes": 16.5,
+     "espurios": 13.833333333333334,
+     "precision": 0.16654411764705884,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3064454087517283,
+     "margen": 0.34466796770269686,
+     "recuperada": 0.9193743044192374
+    },
+    "puentes": {
+     "puentes": 7.166666666666667,
+     "espurios": 5.666666666666667,
+     "precision": 0.20535714285714282,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20580486248961644,
+     "margen": 0.41149539862938456,
+     "recuperada": 0.8416733041305052
+    },
+    "puentes": {
+     "puentes": 6.833333333333333,
+     "espurios": 4.666666666666667,
+     "precision": 0.3204365079365079,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     4,
+     5,
+     6,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29759148044536854,
+     "margen": 0.2849551700277868,
+     "recuperada": 0.9300178826271246
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 3.5,
+     "precision": 0.4087301587301588,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2471620051735168,
+     "margen": 0.35876040765714223,
+     "recuperada": 0.8825487268403688
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 3.1666666666666665,
+     "precision": 0.40277777777777785,
+     "recall": 0.5,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6459728984620087,
+     "margen": 0.19377017224184323,
+     "recuperada": 0.999970342094327
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.428551777564557,
+     "margen": 0.1258071269015731,
+     "recuperada": 0.745626079795632
+    },
+    "puentes": {
+     "puentes": 26.833333333333332,
+     "espurios": 23.833333333333332,
+     "precision": 0.11563250656387912,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5547657134848791,
+     "margen": 0.15423791955853275,
+     "recuperada": 0.885987164999895
+    },
+    "puentes": {
+     "puentes": 6.166666666666667,
+     "espurios": 4.333333333333333,
+     "precision": 0.3103174603174603,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.4166666666666667,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6060368031523115,
+     "margen": 0.11189470695497905,
+     "recuperada": 0.8836943003130101
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 4.166666666666667,
+     "precision": 0.29444444444444445,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.539645899975902,
+     "margen": 0.12810399157062838,
+     "recuperada": 0.9009159405798238
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.5,
+     "precision": 0.392063492063492,
+     "recall": 0.5,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5398008222713173,
+     "margen": 0.12230192785816331,
+     "recuperada": 0.9035264298136729
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.5,
+     "precision": 0.392063492063492,
+     "recall": 0.5,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6985148416213893,
+     "margen": 0.19781957240672696,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.521175631369815,
+     "margen": 0.09435436237020206,
+     "recuperada": 0.9143389667782514
+    },
+    "puentes": {
+     "puentes": 15.166666666666666,
+     "espurios": 12.666666666666666,
+     "precision": 0.16417351353496865,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.611111111111111,
+     "recall_irrelevante": 0.3333333333333333
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6028952659709162,
+     "margen": 0.12855094586937343,
+     "recuperada": 0.9457533856117135
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.6666666666666665,
+     "precision": 0.35555555555555557,
+     "recall": 0.5,
+     "recall_relevante": 0.5555555555555556,
+     "recall_irrelevante": 0.3333333333333333
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6781377656255565,
+     "margen": 0.08978938442436983,
+     "recuperada": 0.9755426997102509
+    },
+    "puentes": {
+     "puentes": 6.166666666666667,
+     "espurios": 4.166666666666667,
+     "precision": 0.3327380952380952,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.6111111111111112,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     4,
+     9,
+     10,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6747960630648866,
+     "margen": 0.12162759411842616,
+     "recuperada": 0.9518012508463585
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.1666666666666665,
+     "precision": 0.4035714285714285,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5555555555555556,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6908567414922212,
+     "margen": 0.11451810649881261,
+     "recuperada": 0.9475498470823585
+    },
+    "puentes": {
+     "puentes": 4.333333333333333,
+     "espurios": 2.5,
+     "precision": 0.425,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.611111111111111,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5813919761110851,
+     "margen": 0.2256936598754705,
+     "recuperada": 0.9999913133391031
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2960430308906599,
+     "margen": 0.22972492240105558,
+     "recuperada": 0.9507385607576845
+    },
+    "puentes": {
+     "puentes": 13.333333333333334,
+     "espurios": 9.666666666666666,
+     "precision": 0.2852092352092352,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.5833333333333334
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2705042966914888,
+     "margen": 0.34982217369149843,
+     "recuperada": 0.9519267173825656
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 3.0,
+     "precision": 0.49662698412698414,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29916731637869537,
+     "margen": 0.31990780483662395,
+     "recuperada": 0.954989957026103
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 4.0,
+     "precision": 0.33968253968253964,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": 0.16666666666666666
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31842168383159364,
+     "margen": 0.33825247721316454,
+     "recuperada": 0.9514661398190372
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5666666666666668,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2889714425039665,
+     "margen": 0.34727554685879447,
+     "recuperada": 0.9486743400663732
+    },
+    "puentes": {
+     "puentes": 3.6666666666666665,
+     "espurios": 2.1666666666666665,
+     "precision": 0.425,
+     "recall": 0.3333333333333333,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4883954438362826,
+     "margen": 0.35964011852033934,
+     "recuperada": 0.9999793483209555
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.23834429450851433,
+     "margen": 0.24624739193167286,
+     "recuperada": 0.8534377331584374
+    },
+    "puentes": {
+     "puentes": 13.833333333333334,
+     "espurios": 9.833333333333334,
+     "precision": 0.2977321697909933,
+     "recall": 0.875,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37004307506603223,
+     "margen": 0.30399042495220424,
+     "recuperada": 0.9613951730849597
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6920634920634922,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5047941166249841,
+     "margen": 0.19561606220772368,
+     "recuperada": 0.9420468006269235
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 2.8333333333333335,
+     "precision": 0.41111111111111115,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     2,
+     3,
+     7,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3567882820322124,
+     "margen": 0.3286739689734957,
+     "recuperada": 0.9313011641557215
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 0.8333333333333334,
+     "precision": 0.8333333333333334,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37938212616154693,
+     "margen": 0.3127156983676492,
+     "recuperada": 0.9541312866109241
+    },
+    "puentes": {
+     "puentes": 2.6666666666666665,
+     "espurios": 1.1666666666666667,
+     "precision": 0.5666666666666665,
+     "recall": 0.375,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5665869655487021,
+     "margen": 0.2908244799858803,
+     "recuperada": 0.9999862925136851
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.27121334271899805,
+     "margen": 0.24214142606952607,
+     "recuperada": 0.8561488431719507
+    },
+    "puentes": {
+     "puentes": 14.0,
+     "espurios": 10.5,
+     "precision": 0.2538042968383526,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 1.0,
+     "recall_irrelevante": 0.5833333333333334
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2440380153792893,
+     "margen": 0.3415377086306868,
+     "recuperada": 0.8812004999238477
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5507936507936507,
+     "recall": 0.75,
+     "recall_relevante": 1.0,
+     "recall_irrelevante": 0.5
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.428410874115495,
+     "margen": 0.27397285596090865,
+     "recuperada": 0.8883270113950902
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 3.0,
+     "precision": 0.4166666666666667,
+     "recall": 0.5,
+     "recall_relevante": 1.0,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     2,
+     3,
+     5,
+     10,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36224390917650423,
+     "margen": 0.30223145747137203,
+     "recuperada": 0.8674660331959969
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5436507936507936,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 1.0,
+     "recall_irrelevante": 0.3333333333333333
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42424612870578643,
+     "margen": 0.25160675064809573,
+     "recuperada": 0.8733758960425465
+    },
+    "puentes": {
+     "puentes": 3.3333333333333335,
+     "espurios": 1.3333333333333333,
+     "precision": 0.6499999999999999,
+     "recall": 0.5,
+     "recall_relevante": 1.0,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6026006324059681,
+     "margen": 0.251696034653598,
+     "recuperada": 0.9999864525010848
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32935012275013875,
+     "margen": 0.31223237482677707,
+     "recuperada": 0.9232657645156076
+    },
+    "puentes": {
+     "puentes": 9.333333333333334,
+     "espurios": 5.166666666666667,
+     "precision": 0.5613782051282051,
+     "recall": 0.9583333333333334,
+     "recall_relevante": 0.9444444444444445,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34916494364679274,
+     "margen": 0.3617870987667559,
+     "recuperada": 0.9735551905344558
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.0,
+     "precision": 0.7999999999999999,
+     "recall": 0.9166666666666666,
+     "recall_relevante": 0.8888888888888888,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33966117862264583,
+     "margen": 0.36013666331912436,
+     "recuperada": 0.9611621175206727
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6083333333333333,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.8888888888888888,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     4,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3324230384090682,
+     "margen": 0.4060407029651729,
+     "recuperada": 0.9711752842973712
+    },
+    "puentes": {
+     "puentes": 4.333333333333333,
+     "espurios": 0.6666666666666666,
+     "precision": 0.8583333333333334,
+     "recall": 0.9166666666666666,
+     "recall_relevante": 0.8888888888888888,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3547271809936053,
+     "margen": 0.36010902556963337,
+     "recuperada": 0.9517395980980284
+    },
+    "puentes": {
+     "puentes": 4.0,
+     "espurios": 1.3333333333333333,
+     "precision": 0.7083333333333334,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.8888888888888888,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5211979701276319,
+     "margen": 0.27692678637413987,
+     "recuperada": 0.9999784903148342
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4007477437702874,
+     "margen": 0.23358987980579982,
+     "recuperada": 0.7344855088257641
+    },
+    "puentes": {
+     "puentes": 18.166666666666668,
+     "espurios": 16.166666666666668,
+     "precision": 0.12582972582972585,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.4583333333333333,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49488112474193585,
+     "margen": 0.2004066437832227,
+     "recuperada": 0.7647970111285692
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 4.666666666666667,
+     "precision": 0.27698412698412694,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5054223248157058,
+     "margen": 0.17891548196847387,
+     "recuperada": 0.7383587036512798
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 4.666666666666667,
+     "precision": 0.27619047619047615,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5689168890955127,
+     "margen": 0.18749080335401622,
+     "recuperada": 0.8540894258345425
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 4.5,
+     "precision": 0.2652777777777778,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5816453824234747,
+     "margen": 0.18909709823093124,
+     "recuperada": 0.839193196087073
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 4.0,
+     "precision": 0.2833333333333333,
+     "recall": 0.375,
+     "recall_relevante": 0.375,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5978066315996287,
+     "margen": 0.23789808919340957,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3764245125322142,
+     "margen": 0.17054466905720775,
+     "recuperada": 0.738574270669373
+    },
+    "puentes": {
+     "puentes": 18.0,
+     "espurios": 16.166666666666668,
+     "precision": 0.10436507936507937,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.16666666666666666
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4363712915635646,
+     "margen": 0.24400576413572694,
+     "recuperada": 0.9083198063885355
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 5.166666666666667,
+     "precision": 0.19047619047619047,
+     "recall": 0.2916666666666667,
+     "recall_relevante": 0.38888888888888884,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46316522887533373,
+     "margen": 0.23463101266026842,
+     "recuperada": 0.9048714466323694
+    },
+    "puentes": {
+     "puentes": 6.166666666666667,
+     "espurios": 5.0,
+     "precision": 0.19047619047619047,
+     "recall": 0.2916666666666667,
+     "recall_relevante": 0.38888888888888884,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.47337219658593893,
+     "margen": 0.25728072874877056,
+     "recuperada": 0.936009330051934
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 5.0,
+     "precision": 0.2214285714285714,
+     "recall": 0.3333333333333333,
+     "recall_relevante": 0.4444444444444444,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.467947810359364,
+     "margen": 0.2714164785445305,
+     "recuperada": 0.9444794756318835
+    },
+    "puentes": {
+     "puentes": 6.5,
+     "espurios": 5.166666666666667,
+     "precision": 0.21349206349206348,
+     "recall": 0.3333333333333333,
+     "recall_relevante": 0.4444444444444444,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5924582274839341,
+     "margen": 0.23233638847616642,
+     "recuperada": 0.9999999986343683
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33211638069753674,
+     "margen": 0.3191186941629243,
+     "recuperada": 0.898505512702633
+    },
+    "puentes": {
+     "puentes": 15.666666666666666,
+     "espurios": 12.166666666666666,
+     "precision": 0.24413771356495817,
+     "recall": 0.75,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2813043795611957,
+     "margen": 0.36237924678651606,
+     "recuperada": 0.9594888345902447
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.1666666666666665,
+     "precision": 0.626984126984127,
+     "recall": 0.75,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3343339003132947,
+     "margen": 0.37997506470983056,
+     "recuperada": 0.9585985926098978
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.3333333333333335,
+     "precision": 0.45059523809523805,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.30456572239573126,
+     "margen": 0.3433143374099655,
+     "recuperada": 0.9419354609444298
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.0,
+     "precision": 0.638095238095238,
+     "recall": 0.75,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3214896849982439,
+     "margen": 0.37638640669415163,
+     "recuperada": 0.9645074936748793
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 2.6666666666666665,
+     "precision": 0.4908730158730159,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5218640643588199,
+     "margen": 0.2737316278742699,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.16774995548931973,
+     "margen": 0.09890831825097357,
+     "recuperada": 0.8570321098670464
+    },
+    "puentes": {
+     "puentes": 19.166666666666668,
+     "espurios": 15.166666666666666,
+     "precision": 0.22237484737484736,
+     "recall": 0.75,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.30823629751544657,
+     "margen": 0.03572012208012282,
+     "recuperada": 0.8965507514009244
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.3333333333333335,
+     "precision": 0.39999999999999997,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.4444444444444444,
+     "recall_irrelevante": 0.8333333333333334
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.25600468920551167,
+     "margen": 0.10315515089847745,
+     "recuperada": 0.8970655067287313
+    },
+    "puentes": {
+     "puentes": 6.5,
+     "espurios": 4.5,
+     "precision": 0.318452380952381,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.5555555555555556,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     2,
+     4,
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3231158584403694,
+     "margen": 0.13398410129651403,
+     "recuperada": 0.8731021493240888
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 3.6666666666666665,
+     "precision": 0.3587301587301588,
+     "recall": 0.5,
+     "recall_relevante": 0.4444444444444444,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.28985581301243835,
+     "margen": 0.13824335898095816,
+     "recuperada": 0.8996054560366648
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 4.0,
+     "precision": 0.2753968253968254,
+     "recall": 0.375,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48641530112725107,
+     "margen": 0.30745974525300096,
+     "recuperada": 0.9999802707078843
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.3520003915339458,
+     "margen": -0.029604317664413488,
+     "recuperada": 0.9087361621748897
+    },
+    "puentes": {
+     "puentes": 13.0,
+     "espurios": 8.666666666666666,
+     "precision": 0.35047591297591296,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.75
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.48229380154818446,
+     "margen": 0.1158142964197749,
+     "recuperada": 0.9550439466674417
+    },
+    "puentes": {
+     "puentes": 5.666666666666667,
+     "espurios": 2.5,
+     "precision": 0.5742063492063492,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.75
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6875932651604001,
+     "margen": 0.017946846663238186,
+     "recuperada": 0.9393565492932008
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 3.0,
+     "precision": 0.4238095238095238,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     2,
+     6,
+     7,
+     10,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5557577552938272,
+     "margen": 0.1148768291310175,
+     "recuperada": 0.9229858456296509
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 1.6666666666666667,
+     "precision": 0.6777777777777779,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.75
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.6502498212027704,
+     "margen": 0.05502055218381282,
+     "recuperada": 0.952087845245281
+    },
+    "puentes": {
+     "puentes": 3.0,
+     "espurios": 1.1666666666666667,
+     "precision": 0.6666666666666666,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6243656604985992,
+     "margen": 0.22692106789017177,
+     "recuperada": 0.999991060369357
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3876553739596391,
+     "margen": 0.2063040204102439,
+     "recuperada": 0.8350129941631713
+    },
+    "puentes": {
+     "puentes": 14.166666666666666,
+     "espurios": 11.166666666666666,
+     "precision": 0.23859126984126985,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48778548231875757,
+     "margen": 0.22287894630198576,
+     "recuperada": 0.8774351833747615
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 3.8333333333333335,
+     "precision": 0.3968253968253968,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4867805507596324,
+     "margen": 0.20312355725717365,
+     "recuperada": 0.8773817135145098
+    },
+    "puentes": {
+     "puentes": 6.166666666666667,
+     "espurios": 3.6666666666666665,
+     "precision": 0.4134920634920635,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     2,
+     5,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5950326027132483,
+     "margen": 0.11624765823147033,
+     "recuperada": 0.908134969511099
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5388888888888889,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.591740367010758,
+     "margen": 0.07611852056291722,
+     "recuperada": 0.9096217589824347
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 2.1666666666666665,
+     "precision": 0.5499999999999999,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5198066502988764,
+     "margen": 0.3299873700914176,
+     "recuperada": 0.9999880997070533
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2216768276879976,
+     "margen": 0.2515642307762582,
+     "recuperada": 0.8939127211580654
+    },
+    "puentes": {
+     "puentes": 10.833333333333334,
+     "espurios": 6.833333333333333,
+     "precision": 0.4025252525252525,
+     "recall": 0.875,
+     "recall_relevante": 0.875,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3493962743093149,
+     "margen": 0.28527758154559374,
+     "recuperada": 0.9558193502324691
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.5,
+     "precision": 0.7083333333333334,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3279951021038219,
+     "margen": 0.29186558366814735,
+     "recuperada": 0.9558277783048267
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.5,
+     "precision": 0.7083333333333334,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3332522159629852,
+     "margen": 0.3021648637689105,
+     "recuperada": 0.9677328676652346
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.5,
+     "precision": 0.7083333333333334,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3332522159629852,
+     "margen": 0.3021648637689105,
+     "recuperada": 0.9677328676652346
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.5,
+     "precision": 0.7083333333333334,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.438084373469767,
+     "margen": 0.22983769229126047,
+     "recuperada": 0.999973283561688
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2255369261991529,
+     "margen": 0.27919259900089766,
+     "recuperada": 0.8558323708999067
+    },
+    "puentes": {
+     "puentes": 17.5,
+     "espurios": 14.833333333333334,
+     "precision": 0.15320173653506985,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34503725924864176,
+     "margen": 0.21126449712449455,
+     "recuperada": 0.9143326442984002
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.1666666666666665,
+     "precision": 0.4305555555555556,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34503725924864176,
+     "margen": 0.21126449712449455,
+     "recuperada": 0.9143326442984002
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 3.1666666666666665,
+     "precision": 0.4305555555555556,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     2,
+     5,
+     6,
+     7,
+     9,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4070555652023507,
+     "margen": 0.188715969538356,
+     "recuperada": 0.9258308549224047
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 2.3333333333333335,
+     "precision": 0.513888888888889,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4070555652023507,
+     "margen": 0.188715969538356,
+     "recuperada": 0.9258308549224047
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 2.3333333333333335,
+     "precision": 0.513888888888889,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5833333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.607950136256828,
+     "margen": 0.2581009125150234,
+     "recuperada": 0.9999999999177099
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4546208757296289,
+     "margen": 0.13183022285277254,
+     "recuperada": 0.8328371728098029
+    },
+    "puentes": {
+     "puentes": 16.5,
+     "espurios": 13.666666666666666,
+     "precision": 0.18343508343508344,
+     "recall": 0.625,
+     "recall_relevante": 0.625,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5190139782721743,
+     "margen": 0.1030746139503226,
+     "recuperada": 0.8733823795453032
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.8333333333333335,
+     "precision": 0.3625,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.540541434665521,
+     "margen": 0.08510780244508058,
+     "recuperada": 0.8735867796643042
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 3.6666666666666665,
+     "precision": 0.37142857142857144,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46233316556061516,
+     "margen": 0.18355159661062234,
+     "recuperada": 0.8851196569307455
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.45,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4544986049310272,
+     "margen": 0.18430421512502607,
+     "recuperada": 0.9003268975197987
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.45,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.702513324200972,
+     "margen": 0.1859661672602971,
+     "recuperada": 0.9999999952350423
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.262367340642828,
+     "margen": 0.18462364936962794,
+     "recuperada": 0.7635114598039451
+    },
+    "puentes": {
+     "puentes": 14.666666666666666,
+     "espurios": 12.5,
+     "precision": 0.16052188552188554,
+     "recall": 0.5,
+     "recall_relevante": 0.5,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.455352950226082,
+     "margen": 0.22432971757758077,
+     "recuperada": 0.9040432158511736
+    },
+    "puentes": {
+     "puentes": 6.5,
+     "espurios": 4.833333333333333,
+     "precision": 0.25992063492063494,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.4166666666666667,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4606857817135195,
+     "margen": 0.244517643041266,
+     "recuperada": 0.9161065798506395
+    },
+    "puentes": {
+     "puentes": 6.333333333333333,
+     "espurios": 4.5,
+     "precision": 0.30992063492063493,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.4166666666666667,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4523517080341596,
+     "margen": 0.20789368638559155,
+     "recuperada": 0.9051153757619731
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 3.0,
+     "precision": 0.38055555555555554,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.4166666666666667,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4858343783289542,
+     "margen": 0.2189145478840865,
+     "recuperada": 0.9100700358070992
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 2.6666666666666665,
+     "precision": 0.42500000000000004,
+     "recall": 0.4583333333333333,
+     "recall_relevante": 0.4583333333333333,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6887529849469328,
+     "margen": 0.22972593201856262,
+     "recuperada": 0.9999989498141072
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3436235379592573,
+     "margen": 0.24844699983088217,
+     "recuperada": 0.9381839782648221
+    },
+    "puentes": {
+     "puentes": 16.833333333333332,
+     "espurios": 12.333333333333334,
+     "precision": 0.2672714733666746,
+     "recall": 0.9166666666666666,
+     "recall_relevante": 0.888888888888889,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4451664503734698,
+     "margen": 0.3120023801478254,
+     "recuperada": 0.9133365017326027
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 2.8333333333333335,
+     "precision": 0.5325396825396825,
+     "recall": 0.75,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34836304924971173,
+     "margen": 0.3121037798750948,
+     "recuperada": 0.9213882856605794
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 3.3333333333333335,
+     "precision": 0.4373015873015873,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4969750723962432,
+     "margen": 0.2489910570148041,
+     "recuperada": 0.9102132219311229
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5436507936507936,
+     "recall": 0.75,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4467316599077531,
+     "margen": 0.26665815901809137,
+     "recuperada": 0.8855367187030277
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.8333333333333335,
+     "precision": 0.46309523809523806,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.7222222222222222,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5368231037988025,
+     "margen": 0.28795793434482614,
+     "recuperada": 0.9999913674229409
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5054662876422602,
+     "margen": 0.13505420943591362,
+     "recuperada": 0.833830113908664
+    },
+    "puentes": {
+     "puentes": 10.833333333333334,
+     "espurios": 8.166666666666666,
+     "precision": 0.2552910052910053,
+     "recall": 0.625,
+     "recall_relevante": 0.611111111111111,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.46535677273427667,
+     "margen": 0.24056049797697043,
+     "recuperada": 0.8364361065935673
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.8333333333333335,
+     "precision": 0.35873015873015873,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.49999999999999994,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4593923674615407,
+     "margen": 0.2080186746842211,
+     "recuperada": 0.8925975212302547
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 4.333333333333333,
+     "precision": 0.27638888888888885,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     2,
+     4,
+     7,
+     8,
+     9
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3743668901742078,
+     "margen": 0.2556081557931071,
+     "recuperada": 0.8588472811827614
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 3.1666666666666665,
+     "precision": 0.4166666666666667,
+     "recall": 0.5833333333333334,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.6666666666666666
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.44149975101647937,
+     "margen": 0.2411187977267187,
+     "recuperada": 0.9034993156729719
+    },
+    "puentes": {
+     "puentes": 4.833333333333333,
+     "espurios": 3.1666666666666665,
+     "precision": 0.3416666666666666,
+     "recall": 0.4166666666666667,
+     "recall_relevante": 0.5555555555555555,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4860366849864917,
+     "margen": 0.24552165637385973,
+     "recuperada": 0.9999994370395527
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.16790039150222877,
+     "margen": 0.11309342444062158,
+     "recuperada": 0.7914219171284492
+    },
+    "puentes": {
+     "puentes": 18.5,
+     "espurios": 15.0,
+     "precision": 0.19903164774681803,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.34105485201730623,
+     "margen": 0.26755027602830433,
+     "recuperada": 0.8943806615804775
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5083333333333333,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.34105485201730623,
+     "margen": 0.26755027602830433,
+     "recuperada": 0.8943806615804775
+    },
+    "puentes": {
+     "puentes": 5.333333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5083333333333333,
+     "recall": 0.6666666666666666,
+     "recall_relevante": 0.6666666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     1,
+     2,
+     8,
+     9,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31639837731080445,
+     "margen": 0.28936473488653575,
+     "recuperada": 0.8995221801137524
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5583333333333332,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3297282337681147,
+     "margen": 0.25985008196543347,
+     "recuperada": 0.9051799844674738
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 2.0,
+     "precision": 0.6027777777777779,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6465188033565478,
+     "margen": 0.21516682504706716,
+     "recuperada": 0.9999882720481784
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.16999351268876486,
+     "margen": 0.30646885567160426,
+     "recuperada": 0.7512568938783252
+    },
+    "puentes": {
+     "puentes": 12.0,
+     "espurios": 8.666666666666666,
+     "precision": 0.3210967953615012,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34434984712408917,
+     "margen": 0.3035144496240412,
+     "recuperada": 0.8917471347171305
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5499999999999999,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.38381523188729944,
+     "margen": 0.26465165950563246,
+     "recuperada": 0.8844277914293771
+    },
+    "puentes": {
+     "puentes": 5.833333333333333,
+     "espurios": 2.6666666666666665,
+     "precision": 0.5499999999999999,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     1,
+     2,
+     3,
+     5,
+     10,
+     11
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.48093155384238734,
+     "margen": 0.19481811341142197,
+     "recuperada": 0.882643054295661
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 1.3333333333333333,
+     "precision": 0.7777777777777777,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5036084155699475,
+     "margen": 0.18949178888290233,
+     "recuperada": 0.8864813427736306
+    },
+    "puentes": {
+     "puentes": 4.5,
+     "espurios": 1.1666666666666667,
+     "precision": 0.8055555555555557,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.647217126805736,
+     "margen": 0.15840908155489375,
+     "recuperada": 0.9999866428772299
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.1492749662293324,
+     "margen": 0.4114513317178285,
+     "recuperada": 0.9246665788915913
+    },
+    "puentes": {
+     "puentes": 8.666666666666666,
+     "espurios": 5.0,
+     "precision": 0.49899891774891775,
+     "recall": 0.9166666666666666,
+     "recall_relevante": 0.9166666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.22250971779491965,
+     "margen": 0.3974939330669868,
+     "recuperada": 0.8666452164721251
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 1.8333333333333333,
+     "precision": 0.65,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2500861510001086,
+     "margen": 0.38060059056672796,
+     "recuperada": 0.8925750391136265
+    },
+    "puentes": {
+     "puentes": 5.0,
+     "espurios": 1.5,
+     "precision": 0.7166666666666667,
+     "recall": 0.875,
+     "recall_relevante": 0.875,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     3,
+     5,
+     6,
+     8,
+     9
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2894600648242341,
+     "margen": 0.38785926416400507,
+     "recuperada": 0.9011462700078003
+    },
+    "puentes": {
+     "puentes": 3.5,
+     "espurios": 0.5,
+     "precision": 0.875,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2894600648242341,
+     "margen": 0.38785926416400507,
+     "recuperada": 0.9011462700078003
+    },
+    "puentes": {
+     "puentes": 3.5,
+     "espurios": 0.5,
+     "precision": 0.875,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5583280585854777,
+     "margen": 0.2863233022574348,
+     "recuperada": 0.9999872657208738
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.45632602741489786,
+     "margen": 0.09779611922926855,
+     "recuperada": 0.8478696812006535
+    },
+    "puentes": {
+     "puentes": 14.666666666666666,
+     "espurios": 11.666666666666666,
+     "precision": 0.21943681318681318,
+     "recall": 0.75,
+     "recall_relevante": 0.75,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4922410124185947,
+     "margen": 0.19888492738354047,
+     "recuperada": 0.9366454148813966
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.8333333333333335,
+     "precision": 0.3626984126984127,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4922410124185947,
+     "margen": 0.19888492738354047,
+     "recuperada": 0.9366454148813966
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.8333333333333335,
+     "precision": 0.3626984126984127,
+     "recall": 0.5416666666666666,
+     "recall_relevante": 0.5416666666666666,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     1,
+     3,
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5904092392447594,
+     "margen": 0.16951193761074346,
+     "recuperada": 0.9215274062879368
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6083333333333334,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5907342157213036,
+     "margen": 0.1702207920562772,
+     "recuperada": 0.9179175497384987
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6083333333333334,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5815330819379552,
+     "margen": 0.26485515837955764,
+     "recuperada": 0.9999879727848047
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43681096260197644,
+     "margen": 0.1382253179275671,
+     "recuperada": 0.8935459767224763
+    },
+    "puentes": {
+     "puentes": 16.0,
+     "espurios": 12.166666666666666,
+     "precision": 0.25155677655677655,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.42683406440185007,
+     "margen": 0.19226883380333584,
+     "recuperada": 0.9636952650480394
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.1666666666666665,
+     "precision": 0.47142857142857136,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.40559061727469936,
+     "margen": 0.22051545141349482,
+     "recuperada": 0.9607474294260997
+    },
+    "puentes": {
+     "puentes": 6.0,
+     "espurios": 3.1666666666666665,
+     "precision": 0.47142857142857136,
+     "recall": 0.7083333333333334,
+     "recall_relevante": 0.7083333333333334,
+     "recall_irrelevante": NaN
+    },
+    "temas_del_proposito": [
+     0,
+     3,
+     6,
+     7,
+     9,
+     10
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4147670634617226,
+     "margen": 0.19431868518994364,
+     "recuperada": 0.9615317772339814
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5833333333333334,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4147670634617226,
+     "margen": 0.19431868518994364,
+     "recuperada": 0.9643528913302767
+    },
+    "puentes": {
+     "puentes": 5.5,
+     "espurios": 2.3333333333333335,
+     "precision": 0.5833333333333334,
+     "recall": 0.7916666666666666,
+     "recall_relevante": 0.7916666666666666,
+     "recall_irrelevante": NaN
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.44389250589349155,
+     "margen": 0.3583275978363561,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "sin_presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.35653330551391377,
+     "margen": 0.2578330702859178,
+     "recuperada": 0.8397118005676992
+    },
+    "puentes": {
+     "puentes": 14.666666666666666,
+     "espurios": 10.666666666666666,
+     "precision": 0.2784435464776022,
+     "recall": 0.875,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "presupuesto": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3466488612615315,
+     "margen": 0.2962548888671482,
+     "recuperada": 0.8945284970583822
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6499999999999999,
+     "recall": 0.8333333333333334,
+     "recall_relevante": 0.7777777777777777,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3636606146105635,
+     "margen": 0.2919404880355447,
+     "recuperada": 0.9388370515821723
+    },
+    "puentes": {
+     "puentes": 5.166666666666667,
+     "espurios": 2.6666666666666665,
+     "precision": 0.4888888888888889,
+     "recall": 0.625,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.0
+    },
+    "temas_del_proposito": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33958279512132933,
+     "margen": 0.33441618167390136,
+     "recuperada": 0.9470811290803381
+    },
+    "puentes": {
+     "puentes": 4.666666666666667,
+     "espurios": 1.1666666666666667,
+     "precision": 0.7666666666666667,
+     "recall": 0.875,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 1.0
+    }
+   },
+   "proposito_y_testigo": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32257438217907286,
+     "margen": 0.33811468427514796,
+     "recuperada": 0.9566790632459189
+    },
+    "puentes": {
+     "puentes": 4.333333333333333,
+     "espurios": 1.8333333333333333,
+     "precision": 0.6166666666666666,
+     "recall": 0.625,
+     "recall_relevante": 0.8333333333333334,
+     "recall_irrelevante": 0.0
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5574816390531371,
+     "margen": 0.23467658556472978,
+     "recuperada": 0.9999967929084677
+    }
+   }
+  }
+ ],
+ "decision": {
+  "T1_testigo": {
+   "pasa": true,
+   "diferencia_espurios": -0.7388888888888888,
+   "ic95": [
+    -0.961111111111111,
+    -0.5222222222222221
+   ],
+   "caida_recall": -0.029166666666666896
+  },
+  "T2_proposito": {
+   "pasa": false,
+   "diferencia_espurios": 0.21666666666666667,
+   "ic95": [
+    0.044444444444444446,
+    0.39444444444444454
+   ],
+   "caida_recall_relevante": -0.030555555555555447
+  }
+ }
+}
