@@ -635,9 +635,10 @@ condiciones pasa.** Los criterios no se movieron.
 
 - **Retención: falla B, C1 y C2.** Deja **más** puentes espurios al final que la
   referencia (+1.19, IC 1.00 a 1.38) y el recall se desploma de 0.57 a 0.15. Al soltar
-  los puentes que no tocan lo que el agente necesita, suelta sobre todo los buenos: las
-  contradicciones reales no tienen por qué caer en los temas de supervivencia, y los
-  espurios del bucle sí suelen colgar de raíces muy usadas, que son las "necesarias".
+  los puentes que no tocan lo que el agente necesita, suelta sobre todo los buenos. Mi
+  lectura, no medida aquí: las contradicciones reales no tienen por qué caer en los
+  temas de supervivencia, y los espurios del bucle probablemente cuelgan de raíces muy
+  usadas, que son las que salen "necesarias".
   Además, soltar libera lugar en el tope y nacen casi el doble de puentes. C1: margen
   +0.02 sobre la constitución, IC −0.02 a 0.05. C2: el yo tras la lesión queda en 0.89.
 - **Peso al leer el yo: falla B (por construcción, como se avisó) y C1; pasa C2.** Leer el
