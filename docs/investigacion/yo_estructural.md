@@ -292,3 +292,30 @@ eso sugiere que el tope de peso, que se puso para evitar obsesiones, es parte de
 Siguiente paso posible, a prerregistrar aparte: un yo que combine las dos lecturas (un
 núcleo estable más un borde distintivo) y un mecanismo de consolidación que proteja lo
 distintivo del daño.
+
+## 11. E7d: yo combinado (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17, a pedido de Usx. E7c mostró que la
+lectura por peso es estable pero poco distintiva, y la distintiva al revés. E7d prueba un
+yo que tenga las dos partes.
+
+**Lectura del yo, fijada de antemano:** `yo = unit(unit(yo_peso) + unit(yo_distintivo))`.
+El núcleo estable y el borde distintivo pesan lo mismo; no se prueba ninguna otra
+proporción. No cambia ningún parámetro del agente.
+
+**Diseño:** idéntico a E7c (mismas vidas por mundo, mismas marcas de tiempo, misma
+lesión), con semillas nuevas, **200 a 229**. Antes de la corrida solo se hizo una corrida
+de humo con la semilla 900 para comprobar que el código no falla; su salida se descartó
+sin leerla.
+
+**Criterios:** los mismos C1 y C2 de E7c, ahora con la lectura combinada del agente
+`estructural` por defecto. C1: margen mayor que el de la constitución, con IC 95 % por
+bootstrap entero por encima de 0, y aciertos ≥ 0.95. C2: continuidad a 1000 pasos ≥ 0.80
+y yo tras la lesión, 800 pasos después, con coseno ≥ 0.90 frente al gemelo intacto. La
+hipótesis pasa solo si se cumplen los dos. Se informan sin que decidan: las lecturas por
+peso y distintiva, la variante sin tope de peso y la continuidad a 3000 pasos.
+
+**Qué espero, sin que cuente:** que la combinada quede entre las dos lecturas en todas las
+métricas. Si queda entre ellas, pasar C1 y C2 a la vez no está garantizado, porque la
+parte por peso es casi igual entre agentes y puede bajar el margen por debajo del de la
+constitución.

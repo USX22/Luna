@@ -26,15 +26,17 @@ MARKS = (T - 3000, T - 1500, T - 1000)
 LESION_AT, LESION_FRAC = T - 800, 0.25
 
 
-def readouts(agent) -> dict[str, np.ndarray]:
+MODES = ("peso", "distintivo")
+
+
+def readouts(agent, modes=MODES) -> dict[str, np.ndarray]:
     if isinstance(agent, StructuralSelf):
-        return {"peso": agent.self_vector("peso"),
-                "distintivo": agent.self_vector("distintivo")}
+        return {m: agent.self_vector(m) for m in modes}
     s = agent.self_vector()
-    return {"peso": s, "distintivo": s}   # the constitution has a single self
+    return {m: s for m in modes}   # the constitution has a single self
 
 
-def one_world(seed: int) -> dict:
+def one_world(seed: int, modes=MODES) -> dict:
     world = World.make(seed=seed)
     out: dict = {}
     for name in AGENTS:
@@ -50,17 +52,17 @@ def one_world(seed: int) -> dict:
                 M.run(agent, life[t:mark])
                 t = mark
                 if mark in MARKS:
-                    snaps[mark].append(readouts(agent))
+                    snaps[mark].append(readouts(agent, modes))
             hurt = agent.lesion(LESION_FRAC, seed=s)   # a damaged copy
-            imm = readouts(hurt)
+            imm = readouts(hurt, modes)
             M.run(agent, life[t:])
             M.run(hurt, life[t:])
-            final, rec = readouts(agent), readouts(hurt)
+            final, rec = readouts(agent, modes), readouts(hurt, modes)
             snaps[T].append(final)
             lesion_imm.append({k: M.cos(imm[k], final[k]) for k in final})
             lesion_rec.append({k: M.cos(rec[k], final[k]) for k in final})
         r = {}
-        for mode in ("peso", "distintivo"):
+        for mode in modes:
             fin = [x[mode] for x in snaps[T]]
             r[mode] = {
                 **M.self_recognition(fin, [x[mode] for x in snaps[T - 1500]]),
@@ -81,14 +83,14 @@ def boot_ci(x: np.ndarray, n: int = 10000, seed: int = 0) -> tuple[float, float]
     return float(np.percentile(means, 2.5)), float(np.percentile(means, 97.5))
 
 
-def decide(per_world: list[dict]) -> dict:
-    s = np.array([w["estructural"]["distintivo"]["margen"] for w in per_world])
-    c = np.array([w["constitucion"]["distintivo"]["margen"] for w in per_world])
+def decide(per_world: list[dict], mode: str = "distintivo") -> dict:
+    s = np.array([w["estructural"][mode]["margen"] for w in per_world])
+    c = np.array([w["constitucion"][mode]["margen"] for w in per_world])
     diff = s - c
     lo, hi = boot_ci(diff)
-    acc = float(np.mean([w["estructural"]["distintivo"]["aciertos"] for w in per_world]))
-    cont = float(np.mean([w["estructural"]["distintivo"]["continuidad_1000"] for w in per_world]))
-    rec = float(np.mean([w["estructural"]["distintivo"]["lesion_recuperada"] for w in per_world]))
+    acc = float(np.mean([w["estructural"][mode]["aciertos"] for w in per_world]))
+    cont = float(np.mean([w["estructural"][mode]["continuidad_1000"] for w in per_world]))
+    rec = float(np.mean([w["estructural"][mode]["lesion_recuperada"] for w in per_world]))
     c1 = bool(lo > 0 and acc >= 0.95)
     c2 = bool(cont >= 0.80 and rec >= 0.90)
     return {"C1_distintivo": {"pasa": c1, "diferencia_margen": float(diff.mean()),
@@ -102,9 +104,9 @@ ROWS = ["aciertos", "margen", "similitud_entre_agentes", "continuidad_1000",
         "continuidad_3000", "lesion_inmediata", "lesion_recuperada"]
 
 
-def table(per_world: list[dict]) -> str:
-    cols = [(a, m) for a in AGENTS for m in ("peso", "distintivo")
-            if not (a == "constitucion" and m == "distintivo")]
+def table(per_world: list[dict], modes=MODES) -> str:
+    cols = [(a, m) for a in AGENTS for m in modes
+            if not (a == "constitucion" and m != "peso")]
     head = "| métrica | " + " | ".join(f"{a} ({m})" for a, m in cols) + " |"
     lines = [head, "|" + "---|" * (len(cols) + 1)]
     for row in ROWS:

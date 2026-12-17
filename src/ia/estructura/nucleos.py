@@ -300,7 +300,11 @@ class StructuralSelf:
         - "distintivo": weights centred on the agent's own mean weight, so what every
           nucleus shares cancels out and what this life leans on stands out (what makes
           the agent DIFFERENT). Needs no population: it only uses the agent's own weights.
+        - "combinado": a stable core plus a distinctive edge, with equal say:
+          unit(unit(peso) + unit(distintivo)).
         """
+        if mode == "combinado":
+            return unit(self.self_vector("peso") + self.self_vector("distintivo"))
         act = self.active()
         if mode == "peso":
             ws = [n.w for n in act]

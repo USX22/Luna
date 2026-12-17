@@ -160,3 +160,16 @@ def test_distinctive_self_cancels_what_is_shared():
     assert agent.self_vector("peso") @ act[1].proto < d @ act[1].proto
     with pytest.raises(ValueError):
         agent.self_vector("otro")
+
+
+def test_combined_self_sits_between_core_and_edge():
+    agent = StructuralSelf(8, 2, Params(), seed=0)
+    eye = np.eye(8)
+    for i in range(3):
+        agent.step(eye[i], np.zeros(2))
+    act = agent.active()
+    for n, w in zip(act, (1.0, 1.5, 1.0)):
+        n.w = w
+    p, d, c = (agent.self_vector(m) for m in ("peso", "distintivo", "combinado"))
+    assert np.isclose(np.linalg.norm(c), 1.0)
+    assert np.isclose(c @ p, c @ d)   # equal say for core and edge
