@@ -615,3 +615,43 @@ informa la diferencia.
 **Aviso fijado de antemano:** la referencia tiene el tope de 4 = número real de
 contradicciones, como en E7f y E7g; las ideas 2, 3 y 4 se miden contra eso. Las cinco se
 informan pasen o no, sin mover criterios.
+
+## 19. E7g: resultados
+
+Corrida prerregistrada (sección 17), semillas 600 a 629, 6 vidas por mundo, bucle
+encendido. Archivo: `evaluaciones/e7/e7g_1797485934.md`. **Ninguna de las dos
+condiciones pasa.** Los criterios no se movieron.
+
+| | referencia | retención | peso al leer | constitución |
+|---|---|---|---|---|
+| puentes espurios al final | 2.08 | 3.28 | 2.08 | — |
+| recall al final | 0.57 | 0.15 | 0.57 | — |
+| puentes nacidos | 5.6 | 9.8 | 5.6 | — |
+| margen del yo | 0.25 | 0.24 | 0.13 | 0.22 |
+| similitud entre agentes | 0.41 | 0.43 | 0.57 | 0.61 |
+| aciertos | 0.94 | 0.97 | 0.88 | 1.00 |
+| continuidad a 1000 | 0.94 | 0.93 | 0.96 | 1.00 |
+| yo tras la lesión | 0.91 | 0.89 | 0.95 | 1.00 |
+
+- **Retención: falla B, C1 y C2.** Deja **más** puentes espurios al final que la
+  referencia (+1.19, IC 1.00 a 1.38) y el recall se desploma de 0.57 a 0.15. Al soltar
+  los puentes que no tocan lo que el agente necesita, suelta sobre todo los buenos: las
+  contradicciones reales no tienen por qué caer en los temas de supervivencia, y los
+  espurios del bucle sí suelen colgar de raíces muy usadas, que son las "necesarias".
+  Además, soltar libera lugar en el tope y nacen casi el doble de puentes. C1: margen
+  +0.02 sobre la constitución, IC −0.02 a 0.05. C2: el yo tras la lesión queda en 0.89.
+- **Peso al leer el yo: falla B (por construcción, como se avisó) y C1; pasa C2.** Leer el
+  yo pesando la necesidad lo hace **menos distinto** (margen 0.13 contra 0.22 de la
+  constitución, IC −0.12 a −0.07) y los agentes se parecen más entre sí (0.57 contra
+  0.41). A cambio es más estable (continuidad 0.96, lesión 0.95).
+
+**Lo que enseña:** la necesidad de seguir existiendo, tal como se definió, es casi la
+misma para todos los agentes de un mundo, porque los temas de supervivencia son del
+mundo. Por eso, pesar el yo por necesidad empuja hacia lo común, no hacia lo propio: da
+una frontera entre lo que importa y lo que no, pero no entre un agente y otro. Y como
+filtro de retención, ata la estructura a lo que cuesta, no a lo que es verdad. Es una
+predicción falsada de la idea, no un fallo de implementación (la prueba unitaria
+confirma que la necesidad crece donde hay algo en juego).
+
+Dato lateral, sin criterio: la referencia sola, con bucle, queda en margen 0.25 contra
+0.22 de la constitución, con aciertos 0.94 (por debajo de 0.95).
