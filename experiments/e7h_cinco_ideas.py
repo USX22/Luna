@@ -212,6 +212,10 @@ def table(per_world: list[dict], names) -> str:
 
 
 if __name__ == "__main__":
+    import os
+    from pathlib import Path
+    if os.environ.get("E7_SALIDA"):   # e.g. the smoke run, outside the repo
+        G.OUT = Path(os.environ["E7_SALIDA"])
     G.table = table
     run_main(one_world, decide, NAMES + ("constitucion_lesionada",), "e7h", 700,
              "E7h: cinco ideas")
