@@ -656,3 +656,46 @@ confirma que la necesidad crece donde hay algo en juego).
 
 Dato lateral, sin criterio: la referencia sola, con bucle, queda en margen 0.25 contra
 0.22 de la constitución, con aciertos 0.94 (por debajo de 0.95).
+
+## 20. E7h: resultados de las cinco ideas
+
+Corrida prerregistrada (sección 18), semillas 700 a 729, 6 vidas por mundo, bucle
+encendido. Archivo: `evaluaciones/e7/e7h_1797486786.md`. **Pasa una de cinco, el
+autorreconocimiento, con un criterio que propuse yo.** Los criterios no se movieron.
+
+| | referencia | sorpresa | testigo + retención | sueño | constitución |
+|---|---|---|---|---|---|
+| puentes espurios al final | 1.81 | 1.76 | 1.39 | 1.70 | — |
+| recall al final | 0.63 | 0.70 | 0.19 | 0.60 | — |
+| margen del yo | 0.26 | 0.26 | 0.23 | 0.28 | 0.26 |
+| aciertos | 0.95 | 0.95 | 0.95 | 0.96 | 1.00 |
+| continuidad a 1000 | 0.94 | 0.95 | 0.94 | 0.95 | 1.00 |
+| yo tras la lesión | 0.91 | 0.92 | 0.93 | 0.91 | 1.00 |
+
+1. **Tope por sorpresa: falla (por C1).** En puentes **iguala a la trampa** sin saber el
+   número real de contradicciones: espurios −0.04 (IC −0.35 a 0.28, no inferior) y recall
+   0.70 contra 0.63. Pasa también C2. Falla C1: margen igual al de la constitución
+   (diferencia 0.00, IC −0.03 a 0.03). Es el resultado más útil de la tanda: el tope de 4
+   ya no hace falta, la sorpresa propia del agente lo reemplaza.
+2. **Testigo más retención: falla (B y C1).** Menos espurios (−0.41, IC −0.66 a −0.18),
+   pero el recall cae de 0.63 a 0.19: la retención vuelve a soltar los puentes buenos,
+   como en E7g. C1: −0.03 (IC −0.06 a 0.01). Pasa C2.
+3. **Despertar el archivo: falla.** Solo había unos 2 núcleos podados por desuso por vida
+   para despertar, y no cambian nada: margen igual al de la lesión sola (−0.003, IC −0.01
+   a 0.01), por debajo de la constitución lesionada (−0.06, IC −0.09 a −0.03), aciertos
+   0.89 y yo tras la lesión 0.898 (umbral 0.90). La distinción perdida en la lesión no
+   está guardada en el archivo; se perdió con lo destruido.
+4. **Sueño: falla (B por poco, y C1).** Menos espurios pero sin seguridad (−0.11, IC −0.24
+   a 0.03), recall casi igual (−0.03). Tiene el mayor margen de la tanda (0.28), pero no
+   alcanza a la constitución con seguridad (+0.02, IC −0.01 a 0.05). Pasa C2.
+5. **Autorreconocimiento: pasa.** Ante huellas nuevas, la estructura reconoce su propia
+   vida frente a la de otro en 0.89 de los pares (IC sobre el azar 0.37 a 0.41). Secundario
+   sin decidir: la constitución, con su memoria completa, lo hace mejor (0.98; diferencia
+   −0.09, IC −0.11 a −0.07). La frontera yo/no-yo existe en la estructura, pero una
+   memoria literal la marca más fuerte.
+
+**Lo que enseña la tanda:** con el bucle encendido, el yo estructural ya es igual de
+distinto que la constitución (margen 0.26 contra 0.26), pero ninguna de las cinco ideas
+lo pone **por encima** con seguridad. Lo que sí avanzó es la parte de los puentes: la
+sorpresa propia reemplaza al tope que hacía trampa. La retención, sola o con testigo,
+fue mala idea dos veces seguidas.

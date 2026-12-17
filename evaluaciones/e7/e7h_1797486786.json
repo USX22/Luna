@@ -1,0 +1,3607 @@
+{
+ "semillas": [
+  700,
+  701,
+  702,
+  703,
+  704,
+  705,
+  706,
+  707,
+  708,
+  709,
+  710,
+  711,
+  712,
+  713,
+  714,
+  715,
+  716,
+  717,
+  718,
+  719,
+  720,
+  721,
+  722,
+  723,
+  724,
+  725,
+  726,
+  727,
+  728,
+  729
+ ],
+ "por_mundo": [
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37890296806787094,
+     "margen": 0.19387398985168847,
+     "continuidad_1000": 0.9017788813988176,
+     "recuperada": 0.951702453862661
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.42224499137213284,
+     "margen": 0.15215844392247152,
+     "continuidad_1000": 0.8768664463787516,
+     "recuperada": 0.951702453862661
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4260102576095015,
+     "margen": 0.17274084104823242,
+     "continuidad_1000": 0.8951544449726927,
+     "recuperada": 0.9463200989272279
+    },
+    "despertados_por_vida": 1.6666666666666667
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3483775191663254,
+     "margen": 0.2035115844511307,
+     "continuidad_1000": 0.9257277124401231,
+     "recuperada": 0.9498968513495929
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.0,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.446741806359493,
+     "margen": 0.25661112045939727,
+     "continuidad_1000": 0.9552569737941017,
+     "recuperada": 0.9618009543467805
+    },
+    "puentes": {
+     "puentes_final": 1.8333333333333333,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.125,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41933978641854314,
+     "margen": 0.18522840106571317,
+     "continuidad_1000": 0.9446343241228418,
+     "recuperada": 0.9487994005631534
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5100206772210767,
+     "margen": 0.2542230382268644,
+     "continuidad_1000": 0.9999716146325363,
+     "recuperada": 0.9999870538982139
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5102863931186297,
+     "margen": 0.25437212126096814,
+     "continuidad_1000": 0.9999861436760434,
+     "recuperada": 0.9999870538982139
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5189226765701143,
+     "margen": 0.15266207393069453,
+     "continuidad_1000": 0.8883092274906299,
+     "recuperada": 0.9153184342258682
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 3.0,
+     "recall_final": 0.3333333333333333,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.833333333333333,
+     "recall_nacidos": 0.375
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5271763447344625,
+     "margen": 0.13868572876354832,
+     "continuidad_1000": 0.8631767810565596,
+     "recuperada": 0.9153184342258682
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.48611344495878206,
+     "margen": 0.10832360040811795,
+     "continuidad_1000": 0.8207031309124967,
+     "recuperada": 0.8770799689836397
+    },
+    "despertados_por_vida": 3.6666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4749841702112534,
+     "margen": 0.26349708604078653,
+     "continuidad_1000": 0.9467660645691963,
+     "recuperada": 0.9150449719580859
+    },
+    "puentes": {
+     "puentes_final": 3.5,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5491606581818549,
+     "margen": 0.19501381676195537,
+     "continuidad_1000": 0.9420381526047211,
+     "recuperada": 0.9260754949486308
+    },
+    "puentes": {
+     "puentes_final": 3.1666666666666665,
+     "espurios_final": 2.5,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 9.0,
+     "espurios_nacidos": 6.5,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4883066520554057,
+     "margen": 0.21649109197855868,
+     "continuidad_1000": 0.9356489021283281,
+     "recuperada": 0.9206810533452189
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 6.333333333333333,
+     "recall_nacidos": 0.4166666666666667
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5194465774685368,
+     "margen": 0.3106141041750389,
+     "continuidad_1000": 1.0,
+     "recuperada": 0.999977865943825
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5181256712205078,
+     "margen": 0.3112969938760506,
+     "continuidad_1000": 0.999977865943825,
+     "recuperada": 0.999977865943825
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4487269863741283,
+     "margen": 0.1794536428380756,
+     "continuidad_1000": 0.9666750294468999,
+     "recuperada": 0.9644313001641859
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 0.16666666666666666,
+     "recall_final": 0.9583333333333334,
+     "puentes_nacidos": 4.166666666666667,
+     "espurios_nacidos": 0.3333333333333333,
+     "recall_nacidos": 0.9583333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.45106467403117656,
+     "margen": 0.13827360131218955,
+     "continuidad_1000": 0.9246976459632955,
+     "recuperada": 0.9644313001641859
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43227559927028086,
+     "margen": 0.1421071039941175,
+     "continuidad_1000": 0.9084127881203726,
+     "recuperada": 0.9558412417063981
+    },
+    "despertados_por_vida": 1.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4703504732205871,
+     "margen": 0.16209053153092695,
+     "continuidad_1000": 0.9675361120279931,
+     "recuperada": 0.9657755683304409
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 0.16666666666666666,
+     "recall_final": 1.0,
+     "puentes_nacidos": 4.166666666666667,
+     "espurios_nacidos": 0.16666666666666666,
+     "recall_nacidos": 1.0
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5200810034615599,
+     "margen": 0.21418553677522645,
+     "continuidad_1000": 0.9634595395583433,
+     "recuperada": 0.9631897803035795
+    },
+    "puentes": {
+     "puentes_final": 2.5,
+     "espurios_final": 0.5,
+     "recall_final": 0.5,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 0.8333333333333334,
+     "recall_nacidos": 0.9583333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4692687548833872,
+     "margen": 0.18169533648868177,
+     "continuidad_1000": 0.9615875489272031,
+     "recuperada": 0.9421658438604258
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 0.5,
+     "recall_final": 0.875,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 0.8333333333333334,
+     "recall_nacidos": 0.9583333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6075477897825305,
+     "margen": 0.18121984274325068,
+     "continuidad_1000": 0.9999694549865586,
+     "recuperada": 0.999999989926014
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6075724068401893,
+     "margen": 0.18120818323264498,
+     "continuidad_1000": 0.9999694622381661,
+     "recuperada": 0.999999989926014
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4410123637062135,
+     "margen": 0.21911501770876715,
+     "continuidad_1000": 0.9363636405387871,
+     "recuperada": 0.9195577375734497
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48778967914090654,
+     "margen": 0.2296055239006772,
+     "continuidad_1000": 0.894872918334026,
+     "recuperada": 0.9195577375734497
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.52118830915613,
+     "margen": 0.2107630655668574,
+     "continuidad_1000": 0.8771778299223939,
+     "recuperada": 0.9040917564189289
+    },
+    "despertados_por_vida": 1.1666666666666667
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46069625375653966,
+     "margen": 0.24945097246116457,
+     "continuidad_1000": 0.9449744693008716,
+     "recuperada": 0.9435882887378594
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5366469411085647,
+     "margen": 0.19399784885160146,
+     "continuidad_1000": 0.9419699542474564,
+     "recuperada": 0.9223868896795571
+    },
+    "puentes": {
+     "puentes_final": 2.0,
+     "espurios_final": 1.0,
+     "recall_final": 0.25,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 1.8333333333333333,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.38234892821514005,
+     "margen": 0.25576764702869387,
+     "continuidad_1000": 0.9093000255758495,
+     "recuperada": 0.9235016583909873
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5916923993676206,
+     "margen": 0.2504379520940222,
+     "continuidad_1000": 0.9999518511569853,
+     "recuperada": 0.9999858906711075
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5910605660157524,
+     "margen": 0.2503714530881484,
+     "continuidad_1000": 0.9999657636296724,
+     "recuperada": 0.9999858906711075
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37460117256077863,
+     "margen": 0.3026431394274413,
+     "continuidad_1000": 0.9556073648056693,
+     "recuperada": 0.9235659162699325
+    },
+    "puentes": {
+     "puentes_final": 5.0,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.43442845918335465,
+     "margen": 0.218839013852949,
+     "continuidad_1000": 0.873265978929138,
+     "recuperada": 0.9235659162699325
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.44683673528021317,
+     "margen": 0.22485871550679995,
+     "continuidad_1000": 0.8860685002567571,
+     "recuperada": 0.9164983131979437
+    },
+    "despertados_por_vida": 1.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9333333333333333
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.40305320707183745,
+     "margen": 0.19091815947554105,
+     "continuidad_1000": 0.968350652186125,
+     "recuperada": 0.916264369895382
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.875,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.875
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.532723015266576,
+     "margen": 0.1547229124004292,
+     "continuidad_1000": 0.9431887909687814,
+     "recuperada": 0.8766481254772739
+    },
+    "puentes": {
+     "puentes_final": 3.0,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 7.833333333333333,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41909771298106874,
+     "margen": 0.22421578869523862,
+     "continuidad_1000": 0.9556966898562048,
+     "recuperada": 0.8500056241241495
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.5,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 7.333333333333333,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6629447461049829,
+     "margen": 0.20778026307517028,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6629447461049829,
+     "margen": 0.20778026307517028,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3798599977547029,
+     "margen": 0.3124908852948614,
+     "continuidad_1000": 0.9399648207236875,
+     "recuperada": 0.9066020819972552
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.166666666666667,
+     "espurios_nacidos": 1.3333333333333333,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4162139331467636,
+     "margen": 0.2626584922342036,
+     "continuidad_1000": 0.8927764439832858,
+     "recuperada": 0.9066020819972552
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4428230188689977,
+     "margen": 0.23828893120821912,
+     "continuidad_1000": 0.8864336368789502,
+     "recuperada": 0.9010948710693855
+    },
+    "despertados_por_vida": 1.3333333333333333
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3979814210904963,
+     "margen": 0.2716094314213002,
+     "continuidad_1000": 0.8919281545930887,
+     "recuperada": 0.9090811707708749
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.5,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.5,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46579516548688654,
+     "margen": 0.20485170702788502,
+     "continuidad_1000": 0.9094674536585731,
+     "recuperada": 0.9288641477794259
+    },
+    "puentes": {
+     "puentes_final": 2.5,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.3333333333333333,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3713282746128598,
+     "margen": 0.31543204143023457,
+     "continuidad_1000": 0.9390009510091698,
+     "recuperada": 0.8912329624771975
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 1.0,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49028769861450655,
+     "margen": 0.2781302653356222,
+     "continuidad_1000": 1.0,
+     "recuperada": 0.9999961179275246
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4901349916123029,
+     "margen": 0.27810286139456836,
+     "continuidad_1000": 0.9999961179275246,
+     "recuperada": 0.9999961179275246
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3292494635243884,
+     "margen": 0.32169752660619594,
+     "continuidad_1000": 0.9647232051893108,
+     "recuperada": 0.8393002930455561
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 0.8333333333333334,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 1.5,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.46080994274022147,
+     "margen": 0.17940862165900126,
+     "continuidad_1000": 0.7896484803609781,
+     "recuperada": 0.8393002930455561
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4339368174512569,
+     "margen": 0.12695366411324419,
+     "continuidad_1000": 0.7851140885149465,
+     "recuperada": 0.8254320674698549
+    },
+    "despertados_por_vida": 2.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2275879602821191,
+     "margen": 0.456288345439173,
+     "continuidad_1000": 0.9515089244276504,
+     "recuperada": 0.9182357760275858
+    },
+    "puentes": {
+     "puentes_final": 5.333333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.9166666666666666,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.9166666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4861738143954123,
+     "margen": 0.2464988359950311,
+     "continuidad_1000": 0.9041892708678542,
+     "recuperada": 0.9180967327144168
+    },
+    "puentes": {
+     "puentes_final": 2.6666666666666665,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.25,
+     "puentes_nacidos": 7.333333333333333,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.9583333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32723736470301923,
+     "margen": 0.3049813670208728,
+     "continuidad_1000": 0.9489239815834943,
+     "recuperada": 0.8730165246795815
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.75,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5361049741790124,
+     "margen": 0.3173326780826588,
+     "continuidad_1000": 0.9999824629082554,
+     "recuperada": 0.9999999379381609
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5361186251314393,
+     "margen": 0.3173367335856274,
+     "continuidad_1000": 0.9999827671703367,
+     "recuperada": 0.9999999379381609
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33994277484595997,
+     "margen": 0.20015808186634,
+     "continuidad_1000": 0.9627202638314429,
+     "recuperada": 0.8488191779664641
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3943409966072984,
+     "margen": 0.11085656871603984,
+     "continuidad_1000": 0.8450084095128073,
+     "recuperada": 0.8488191779664641
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3372267457231025,
+     "margen": 0.07748874926657459,
+     "continuidad_1000": 0.8226808437764362,
+     "recuperada": 0.8281364503378829
+    },
+    "despertados_por_vida": 3.1666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.34440627035291427,
+     "margen": 0.1343723825400196,
+     "continuidad_1000": 0.9238572811160314,
+     "recuperada": 0.7874100984924525
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4503827552273592,
+     "margen": 0.24896305676930464,
+     "continuidad_1000": 0.9478870116773327,
+     "recuperada": 0.9229771184102663
+    },
+    "puentes": {
+     "puentes_final": 1.6666666666666667,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 6.666666666666667,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36698432055404184,
+     "margen": 0.21363505528184287,
+     "continuidad_1000": 0.9166317401393101,
+     "recuperada": 0.8541789723789476
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 7.5,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.5
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6637438526101646,
+     "margen": 0.18676511665565973,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6637438526101646,
+     "margen": 0.18676511665565973,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37637090216520125,
+     "margen": 0.3070812571176413,
+     "continuidad_1000": 0.9097848630005748,
+     "recuperada": 0.8984323848299138
+    },
+    "puentes": {
+     "puentes_final": 5.5,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 6.833333333333333,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.3889802845858412,
+     "margen": 0.1591665053099013,
+     "continuidad_1000": 0.8169604362851824,
+     "recuperada": 0.8984323848299138
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.35318726086922353,
+     "margen": 0.19386662681330646,
+     "continuidad_1000": 0.7757054036659938,
+     "recuperada": 0.8778353178970263
+    },
+    "despertados_por_vida": 2.3333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48418135165796294,
+     "margen": 0.20569208823531512,
+     "continuidad_1000": 0.9519268328952967,
+     "recuperada": 0.9394726528753076
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 1.5,
+     "recall_final": 0.7916666666666666,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.47513521354835236,
+     "margen": 0.17321813252864593,
+     "continuidad_1000": 0.9156150820533794,
+     "recuperada": 0.8637931412446749
+    },
+    "puentes": {
+     "puentes_final": 2.0,
+     "espurios_final": 1.0,
+     "recall_final": 0.25,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4251198059501647,
+     "margen": 0.2576262092940343,
+     "continuidad_1000": 0.9219488768225141,
+     "recuperada": 0.9293522111697244
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 2.0,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 7.166666666666667,
+     "espurios_nacidos": 4.333333333333333,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5462364505399684,
+     "margen": 0.26849537989989153,
+     "continuidad_1000": 0.9999871715134011,
+     "recuperada": 0.9999832811557594
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5461455060464385,
+     "margen": 0.2682992821241002,
+     "continuidad_1000": 0.9999929506629508,
+     "recuperada": 0.9999832811557594
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.454624460214366,
+     "margen": 0.20507697600004948,
+     "continuidad_1000": 0.9260986320137962,
+     "recuperada": 0.913275857403844
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4813789903728392,
+     "margen": 0.13039527769810308,
+     "continuidad_1000": 0.8246052628459769,
+     "recuperada": 0.913275857403844
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.45097859858989164,
+     "margen": 0.12041575824174865,
+     "continuidad_1000": 0.8036369514914904,
+     "recuperada": 0.874654416040515
+    },
+    "despertados_por_vida": 2.3333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9333333333333333
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.41279818015371067,
+     "margen": 0.26113107395676366,
+     "continuidad_1000": 0.9275471467332513,
+     "recuperada": 0.9461751800286008
+    },
+    "puentes": {
+     "puentes_final": 6.666666666666667,
+     "espurios_final": 3.8333333333333335,
+     "recall_final": 0.625,
+     "puentes_nacidos": 7.666666666666667,
+     "espurios_nacidos": 4.833333333333333,
+     "recall_nacidos": 0.625
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.587097933807447,
+     "margen": 0.1927364956209774,
+     "continuidad_1000": 0.9520654316284519,
+     "recuperada": 0.9440138350799027
+    },
+    "puentes": {
+     "puentes_final": 2.1666666666666665,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 6.833333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.40738718907037963,
+     "margen": 0.22535015112761214,
+     "continuidad_1000": 0.9209357713826022,
+     "recuperada": 0.9296262290687419
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 7.333333333333333,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5552429440456813,
+     "margen": 0.3203654954745455,
+     "continuidad_1000": 0.9999845440689484,
+     "recuperada": 0.999991467855185
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.554522920514009,
+     "margen": 0.32032126949845086,
+     "continuidad_1000": 0.9999930667725497,
+     "recuperada": 0.999991467855185
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.38207037489741263,
+     "margen": 0.2808889765014703,
+     "continuidad_1000": 0.9284389855833673,
+     "recuperada": 0.9326827062010062
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.333333333333333,
+     "espurios_nacidos": 1.5,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.37446614889843005,
+     "margen": 0.2377388175668904,
+     "continuidad_1000": 0.8975711992456153,
+     "recuperada": 0.9326827062010062
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.39656333161786456,
+     "margen": 0.22741448903846861,
+     "continuidad_1000": 0.8920386050174117,
+     "recuperada": 0.9311933677248222
+    },
+    "despertados_por_vida": 0.8333333333333334
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.7666666666666667
+    },
+    "constitucion": {
+     "aciertos": 0.9333333333333333
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4031569063352835,
+     "margen": 0.26243279916563167,
+     "continuidad_1000": 0.9271358427394479,
+     "recuperada": 0.9595649958045112
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 1.8333333333333333,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4632613406359975,
+     "margen": 0.22612670760769812,
+     "continuidad_1000": 0.9565704856247846,
+     "recuperada": 0.9457656916190937
+    },
+    "puentes": {
+     "puentes_final": 1.8333333333333333,
+     "espurios_final": 0.8333333333333334,
+     "recall_final": 0.25,
+     "puentes_nacidos": 4.333333333333333,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33551062928293923,
+     "margen": 0.3054137794934581,
+     "continuidad_1000": 0.9386903699717467,
+     "recuperada": 0.9399788568516901
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.5,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5456634440441782,
+     "margen": 0.22860744023870136,
+     "continuidad_1000": 0.9999563344038981,
+     "recuperada": 0.9999949465339476
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5449399117463029,
+     "margen": 0.22875920215904924,
+     "continuidad_1000": 0.9999518097642172,
+     "recuperada": 0.9999949465339476
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3448897536565779,
+     "margen": 0.36175552523637117,
+     "continuidad_1000": 0.9466168284278105,
+     "recuperada": 0.8716382845997513
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48321768374619206,
+     "margen": 0.21871572859006363,
+     "continuidad_1000": 0.8595180545784911,
+     "recuperada": 0.8716382845997513
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.47402407975884026,
+     "margen": 0.18832174674051236,
+     "continuidad_1000": 0.8482359060535364,
+     "recuperada": 0.8541128982366629
+    },
+    "despertados_por_vida": 1.1666666666666667
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8333333333333334
+    },
+    "constitucion": {
+     "aciertos": 0.9
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.39401309913273164,
+     "margen": 0.29116875365153083,
+     "continuidad_1000": 0.9571613535750793,
+     "recuperada": 0.8628457382367948
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.7916666666666666,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.27582726569526866,
+     "margen": 0.35891824956596413,
+     "continuidad_1000": 0.9347363440327628,
+     "recuperada": 0.9129650278771902
+    },
+    "puentes": {
+     "puentes_final": 2.5,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.2916666666666667,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34190747240339897,
+     "margen": 0.3671994156383595,
+     "continuidad_1000": 0.9512654684306829,
+     "recuperada": 0.9056426027525855
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6052219832700876,
+     "margen": 0.2364874656258377,
+     "continuidad_1000": 0.9999882804902098,
+     "recuperada": 0.9999989564938335
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6050036756072633,
+     "margen": 0.2367118751038569,
+     "continuidad_1000": 0.9999875670882057,
+     "recuperada": 0.9999989564938335
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3109480038156564,
+     "margen": 0.3830084983935544,
+     "continuidad_1000": 0.9688656479061352,
+     "recuperada": 0.8868160694664015
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 0.6666666666666666,
+     "recall_final": 0.7916666666666666,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 1.5,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3289027394523632,
+     "margen": 0.28712445471704995,
+     "continuidad_1000": 0.8867720689498738,
+     "recuperada": 0.8868160694664015
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.326797674060373,
+     "margen": 0.28421599471737463,
+     "continuidad_1000": 0.8851686287718498,
+     "recuperada": 0.8837784214708192
+    },
+    "despertados_por_vida": 1.0
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9333333333333333
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3099112997587543,
+     "margen": 0.37179714075239373,
+     "continuidad_1000": 0.9770340027562187,
+     "recuperada": 0.8994633850750974
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 0.6666666666666666,
+     "recall_final": 0.7916666666666666,
+     "puentes_nacidos": 4.5,
+     "espurios_nacidos": 1.1666666666666667,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4231673165392315,
+     "margen": 0.3525190285337206,
+     "continuidad_1000": 0.9744425467750243,
+     "recuperada": 0.9793529388871377
+    },
+    "puentes": {
+     "puentes_final": 0.6666666666666666,
+     "espurios_final": 0.3333333333333333,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 4.333333333333333,
+     "espurios_nacidos": 0.8333333333333334,
+     "recall_nacidos": 0.875
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3009139922324127,
+     "margen": 0.3718721329708194,
+     "continuidad_1000": 0.9766326084078504,
+     "recuperada": 0.9152049049561439
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 0.6666666666666666,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4645720598174949,
+     "margen": 0.2839890675394617,
+     "continuidad_1000": 0.9999341798322977,
+     "recuperada": 0.9999999916900641
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46458330226906125,
+     "margen": 0.2840015721388219,
+     "continuidad_1000": 0.9999342930055364,
+     "recuperada": 0.9999999916900641
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41711952973771366,
+     "margen": 0.19831126775229757,
+     "continuidad_1000": 0.9507144649428451,
+     "recuperada": 0.9091120128212323
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.42737783911099075,
+     "margen": 0.14888353817751682,
+     "continuidad_1000": 0.9077041003912005,
+     "recuperada": 0.9091120128212323
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.4170918633800214,
+     "margen": 0.16194665399930988,
+     "continuidad_1000": 0.8971666440928588,
+     "recuperada": 0.8954816276472073
+    },
+    "despertados_por_vida": 3.1666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9333333333333333
+    },
+    "constitucion": {
+     "aciertos": 0.9333333333333333
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3348059774265414,
+     "margen": 0.3468314524263669,
+     "continuidad_1000": 0.9542219113129419,
+     "recuperada": 0.86915962278252
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.625
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43973951989306087,
+     "margen": 0.21409436590424366,
+     "continuidad_1000": 0.935843725454128,
+     "recuperada": 0.9318790131414829
+    },
+    "puentes": {
+     "puentes_final": 3.1666666666666665,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 8.166666666666666,
+     "espurios_nacidos": 5.5,
+     "recall_nacidos": 0.625
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32212934842514657,
+     "margen": 0.3452346946271992,
+     "continuidad_1000": 0.9642266369474236,
+     "recuperada": 0.9135257322608145
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5612525242502744,
+     "margen": 0.2541417269711122,
+     "continuidad_1000": 0.9999574816116324,
+     "recuperada": 0.9999902455611779
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5613114996567349,
+     "margen": 0.2536687226081138,
+     "continuidad_1000": 0.999979173995058,
+     "recuperada": 0.9999902455611779
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4689294388925883,
+     "margen": 0.18366716302450872,
+     "continuidad_1000": 0.9661927410665795,
+     "recuperada": 0.8899934407343256
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.5,
+     "recall_final": 0.75,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41875914869228276,
+     "margen": 0.15194680292895027,
+     "continuidad_1000": 0.8777017847252347,
+     "recuperada": 0.8899934407343256
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.507971947554107,
+     "margen": 0.09941335508829306,
+     "continuidad_1000": 0.8600053461322238,
+     "recuperada": 0.8687605562499517
+    },
+    "despertados_por_vida": 2.3333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8
+    },
+    "constitucion": {
+     "aciertos": 0.9
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.49019351977501946,
+     "margen": 0.12992130579278394,
+     "continuidad_1000": 0.9482444137004933,
+     "recuperada": 0.8879245369870395
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.875
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5304054321008053,
+     "margen": 0.09828736932995379,
+     "continuidad_1000": 0.927422756331388,
+     "recuperada": 0.9363815430671961
+    },
+    "puentes": {
+     "puentes_final": 1.1666666666666667,
+     "espurios_final": 1.0,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 7.5,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.48723102620374265,
+     "margen": 0.1526179179133838,
+     "continuidad_1000": 0.9637894643711027,
+     "recuperada": 0.8423240446083105
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.625,
+     "puentes_nacidos": 8.666666666666666,
+     "espurios_nacidos": 5.166666666666667,
+     "recall_nacidos": 0.875
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.653926779701337,
+     "margen": 0.1568323024982271,
+     "continuidad_1000": 0.9999861816394596,
+     "recuperada": 0.999999976059648
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.65394081060715,
+     "margen": 0.15681957797645488,
+     "continuidad_1000": 0.9999861656055309,
+     "recuperada": 0.999999976059648
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5983872835879143,
+     "margen": 0.14007753271255968,
+     "continuidad_1000": 0.9403536359831292,
+     "recuperada": 0.9124380579629404
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.75,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 1.8333333333333333,
+     "recall_nacidos": 0.75
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5342100525259575,
+     "margen": 0.09265618800189036,
+     "continuidad_1000": 0.8799106910928544,
+     "recuperada": 0.9124380579629404
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5368232555791539,
+     "margen": 0.06875873285725777,
+     "continuidad_1000": 0.859999638195487,
+     "recuperada": 0.9085284344199586
+    },
+    "despertados_por_vida": 2.1666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.6346078777814508,
+     "margen": 0.12811969170869933,
+     "continuidad_1000": 0.9427453385022191,
+     "recuperada": 0.9095589726802835
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 0.5,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 4.166666666666667,
+     "espurios_nacidos": 0.8333333333333334,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6678373608561006,
+     "margen": 0.10530819038594032,
+     "continuidad_1000": 0.9616335816445476,
+     "recuperada": 0.9472429624017877
+    },
+    "puentes": {
+     "puentes_final": 1.1666666666666667,
+     "espurios_final": 1.0,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 6.666666666666667,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5638415163705595,
+     "margen": 0.1806487036919898,
+     "continuidad_1000": 0.9517144816531458,
+     "recuperada": 0.9273612526315144
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.75,
+     "puentes_nacidos": 7.666666666666667,
+     "espurios_nacidos": 4.666666666666667,
+     "recall_nacidos": 0.75
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5495080052566768,
+     "margen": 0.2561961790695911,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5495080052566768,
+     "margen": 0.2561961790695911,
+     "continuidad_1000": 1.0,
+     "recuperada": 1.0
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5404945424479564,
+     "margen": 0.12221777323004022,
+     "continuidad_1000": 0.9245224885845693,
+     "recuperada": 0.8912286031956959
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5035635216590059,
+     "margen": 0.17687132358678007,
+     "continuidad_1000": 0.8431381468862692,
+     "recuperada": 0.8912286031956959
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4812957742691829,
+     "margen": 0.22551932102038363,
+     "continuidad_1000": 0.8426794674096345,
+     "recuperada": 0.8583410237539387
+    },
+    "despertados_por_vida": 1.3333333333333333
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8333333333333334
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4614443876031261,
+     "margen": 0.26415136409021395,
+     "continuidad_1000": 0.9385324654073618,
+     "recuperada": 0.9174528426566627
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5911331140228507,
+     "margen": 0.09608936181059075,
+     "continuidad_1000": 0.9241990009903414,
+     "recuperada": 0.8687841768616043
+    },
+    "puentes": {
+     "puentes_final": 3.3333333333333335,
+     "espurios_final": 1.5,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4187267894705486,
+     "margen": 0.1886796325710128,
+     "continuidad_1000": 0.926922357746878,
+     "recuperada": 0.9249575001685574
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.375,
+     "puentes_nacidos": 7.0,
+     "espurios_nacidos": 4.333333333333333,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6438761772234336,
+     "margen": 0.19563007082450465,
+     "continuidad_1000": 0.9999774652391323,
+     "recuperada": 0.9999956353039239
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.643506676143693,
+     "margen": 0.19601139816037216,
+     "continuidad_1000": 0.9999731016217037,
+     "recuperada": 0.9999956353039239
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4201688544023117,
+     "margen": 0.24103716198130865,
+     "continuidad_1000": 0.8958765921112556,
+     "recuperada": 0.9538235937793679
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.375,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.4166666666666667
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4383826873364833,
+     "margen": 0.23228067906020913,
+     "continuidad_1000": 0.890518497621938,
+     "recuperada": 0.9538235937793679
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43623793704647207,
+     "margen": 0.229226401467978,
+     "continuidad_1000": 0.8858886363976807,
+     "recuperada": 0.9415127624560339
+    },
+    "despertados_por_vida": 3.0
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9333333333333333
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4354305253511705,
+     "margen": 0.2566434061648488,
+     "continuidad_1000": 0.9145700226294534,
+     "recuperada": 0.9666154675667111
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 2.0,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.5
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5308193834038571,
+     "margen": 0.1819294560334248,
+     "continuidad_1000": 0.9109433916120396,
+     "recuperada": 0.9129817218001138
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.125,
+     "puentes_nacidos": 7.166666666666667,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4213372520353353,
+     "margen": 0.2897966741251239,
+     "continuidad_1000": 0.9136119938553278,
+     "recuperada": 0.9184824426078269
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.2916666666666667,
+     "puentes_nacidos": 9.5,
+     "espurios_nacidos": 7.5,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5377540978998121,
+     "margen": 0.2750036263023794,
+     "continuidad_1000": 0.9999715082654982,
+     "recuperada": 0.9999840423255688
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5375161114797523,
+     "margen": 0.27540932670813695,
+     "continuidad_1000": 0.9999702310393753,
+     "recuperada": 0.9999840423255688
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3488489484705314,
+     "margen": 0.22440357145184267,
+     "continuidad_1000": 0.8940583053146475,
+     "recuperada": 0.8773962854666806
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4240412856911832,
+     "margen": 0.22451860944765012,
+     "continuidad_1000": 0.8078193129680064,
+     "recuperada": 0.8773962854666806
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.399942822552705,
+     "margen": 0.18657205556193368,
+     "continuidad_1000": 0.755545699066384,
+     "recuperada": 0.8612899820409896
+    },
+    "despertados_por_vida": 2.1666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36489547557539653,
+     "margen": 0.27460247408428345,
+     "continuidad_1000": 0.8967422579823059,
+     "recuperada": 0.9175450768358044
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4499304661138482,
+     "margen": 0.15451128741442408,
+     "continuidad_1000": 0.8778245257879118,
+     "recuperada": 0.9583783956890292
+    },
+    "puentes": {
+     "puentes_final": 2.0,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20495387010022073,
+     "margen": 0.2976790799914271,
+     "continuidad_1000": 0.9449704786141427,
+     "recuperada": 0.8091632485761805
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 7.666666666666667,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5282848210548124,
+     "margen": 0.24112116225318536,
+     "continuidad_1000": 0.999943998007203,
+     "recuperada": 0.9999665025627742
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.530441110776933,
+     "margen": 0.23965528004799352,
+     "continuidad_1000": 0.9999741992106309,
+     "recuperada": 0.9999665025627742
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.21456816399355494,
+     "margen": 0.4365865666806257,
+     "continuidad_1000": 0.9693572837804957,
+     "recuperada": 0.8883172307129593
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3437251276362477,
+     "margen": 0.2993829816198006,
+     "continuidad_1000": 0.8612406162249956,
+     "recuperada": 0.8883172307129593
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3687830187986253,
+     "margen": 0.2813924413330707,
+     "continuidad_1000": 0.8386777865133727,
+     "recuperada": 0.8609491797693877
+    },
+    "despertados_por_vida": 2.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2241418293874187,
+     "margen": 0.3025632484953004,
+     "continuidad_1000": 0.9646585368591817,
+     "recuperada": 0.9288814156840072
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3574914975209982,
+     "margen": 0.35420164951608624,
+     "continuidad_1000": 0.9553875901235832,
+     "recuperada": 0.9174453158281088
+    },
+    "puentes": {
+     "puentes_final": 1.1666666666666667,
+     "espurios_final": 0.8333333333333334,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2268248036970027,
+     "margen": 0.4028251456988683,
+     "continuidad_1000": 0.9704280286976301,
+     "recuperada": 0.8904262262014644
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 8.0,
+     "espurios_nacidos": 5.666666666666667,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5051562154330269,
+     "margen": 0.324132168085822,
+     "continuidad_1000": 0.9999797513971612,
+     "recuperada": 0.9999842442284184
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.505904350142838,
+     "margen": 0.32379849272132655,
+     "continuidad_1000": 0.999995501872188,
+     "recuperada": 0.9999842442284184
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.404402150891739,
+     "margen": 0.3215521780731878,
+     "continuidad_1000": 0.969597640980416,
+     "recuperada": 0.9560197477336522
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 1.3333333333333333,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4530944722235927,
+     "margen": 0.2786757478711712,
+     "continuidad_1000": 0.9309303859547408,
+     "recuperada": 0.9560197477336522
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4334679866176776,
+     "margen": 0.27184485710044903,
+     "continuidad_1000": 0.9260608429699836,
+     "recuperada": 0.9453616881434544
+    },
+    "despertados_por_vida": 0.6666666666666666
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3873426223878692,
+     "margen": 0.32674015994115047,
+     "continuidad_1000": 0.9572537905014634,
+     "recuperada": 0.9584581733468167
+    },
+    "puentes": {
+     "puentes_final": 5.166666666666667,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.875,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.875
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5784542652525085,
+     "margen": 0.2023170747188606,
+     "continuidad_1000": 0.9576701086170077,
+     "recuperada": 0.9744328035268751
+    },
+    "puentes": {
+     "puentes_final": 1.8333333333333333,
+     "espurios_final": 0.6666666666666666,
+     "recall_final": 0.2916666666666667,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.875
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4620453498680727,
+     "margen": 0.2922146011792217,
+     "continuidad_1000": 0.9725163153830033,
+     "recuperada": 0.9715313966695036
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.75,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6273060331761369,
+     "margen": 0.2632972412668952,
+     "continuidad_1000": 0.9999956172172141,
+     "recuperada": 0.999984439027903
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6278543994948398,
+     "margen": 0.26319422939981374,
+     "continuidad_1000": 0.9999822415023312,
+     "recuperada": 0.999984439027903
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4506423697130254,
+     "margen": 0.28180340370812346,
+     "continuidad_1000": 0.9619045774765049,
+     "recuperada": 0.9383362488761274
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5305353827518062,
+     "margen": 0.19082487407467152,
+     "continuidad_1000": 0.8991400914336988,
+     "recuperada": 0.9383362488761274
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5314242028973827,
+     "margen": 0.18552666617416025,
+     "continuidad_1000": 0.894135593009476,
+     "recuperada": 0.9387762708239364
+    },
+    "despertados_por_vida": 2.0
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.40711258905148356,
+     "margen": 0.3266001890889493,
+     "continuidad_1000": 0.9723737054840984,
+     "recuperada": 0.9414923095664247
+    },
+    "puentes": {
+     "puentes_final": 5.166666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.75,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.47434284720291414,
+     "margen": 0.2811162417307711,
+     "continuidad_1000": 0.9495479498442657,
+     "recuperada": 0.8916317773309118
+    },
+    "puentes": {
+     "puentes_final": 2.1666666666666665,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.9583333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41969473535948404,
+     "margen": 0.34726228395927977,
+     "continuidad_1000": 0.9632008641854365,
+     "recuperada": 0.9329774258631337
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.875
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4951347258116478,
+     "margen": 0.2964251695083719,
+     "continuidad_1000": 0.9999856616691335,
+     "recuperada": 0.9999999999357311
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49513446218937635,
+     "margen": 0.2964253867678258,
+     "continuidad_1000": 0.9999856633411758,
+     "recuperada": 0.9999999999357311
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.28429396362924153,
+     "margen": 0.25893296691428486,
+     "continuidad_1000": 0.9385066038468795,
+     "recuperada": 0.9107880284508821
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.5
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.33280712292933007,
+     "margen": 0.15249923737658455,
+     "continuidad_1000": 0.8778812458058706,
+     "recuperada": 0.9107880284508821
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3425723871921023,
+     "margen": 0.15924156587731728,
+     "continuidad_1000": 0.8814563032795572,
+     "recuperada": 0.889968077687031
+    },
+    "despertados_por_vida": 3.8333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 1.0
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.33157251559883133,
+     "margen": 0.20766020919506567,
+     "continuidad_1000": 0.9632726965889086,
+     "recuperada": 0.9065377062511907
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.833333333333333,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3905859125963376,
+     "margen": 0.313028240796389,
+     "continuidad_1000": 0.9743226557397247,
+     "recuperada": 0.9227122106403951
+    },
+    "puentes": {
+     "puentes_final": 1.5,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2922599539036114,
+     "margen": 0.253675523282997,
+     "continuidad_1000": 0.9696575047482696,
+     "recuperada": 0.8932106561257261
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.625,
+     "puentes_nacidos": 8.666666666666666,
+     "espurios_nacidos": 6.166666666666667,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6200409133460258,
+     "margen": 0.22463244384994027,
+     "continuidad_1000": 0.9999937102312256,
+     "recuperada": 0.9999999999302247
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.62004119091009,
+     "margen": 0.22463183542382445,
+     "continuidad_1000": 0.9999936938821309,
+     "recuperada": 0.9999999999302247
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.7491770936369293,
+     "margen": 0.06877322032832107,
+     "continuidad_1000": 0.9460586209505438,
+     "recuperada": 0.9492101613867874
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.333333333333333,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.7185000493918449,
+     "margen": 0.07460369008065047,
+     "continuidad_1000": 0.93978054194489,
+     "recuperada": 0.9492101613867874
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.691423121762654,
+     "margen": 0.09918295822249462,
+     "continuidad_1000": 0.9273424824341148,
+     "recuperada": 0.9366086784712334
+    },
+    "despertados_por_vida": 3.8333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6726244950998371,
+     "margen": 0.06435643728410063,
+     "continuidad_1000": 0.9488105330084814,
+     "recuperada": 0.9690386224373628
+    },
+    "puentes": {
+     "puentes_final": 3.3333333333333335,
+     "espurios_final": 0.8333333333333334,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.6695390552339148,
+     "margen": 0.06275031341133318,
+     "continuidad_1000": 0.929038397485478,
+     "recuperada": 0.9638308604429687
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.6098221659226767,
+     "margen": 0.10867000640871083,
+     "continuidad_1000": 0.9613704977182121,
+     "recuperada": 0.9692353938719837
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 6.166666666666667,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5187550225998411,
+     "margen": 0.3145353171600881,
+     "continuidad_1000": 0.9999850248418394,
+     "recuperada": 0.9999678465372343
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5187757009905608,
+     "margen": 0.3147364042068005,
+     "continuidad_1000": 0.9999528639917307,
+     "recuperada": 0.9999678465372343
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29292579511195377,
+     "margen": 0.39816641322693136,
+     "continuidad_1000": 0.968459267339065,
+     "recuperada": 0.9111464233262486
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.0,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.625
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3826355245169247,
+     "margen": 0.3330704296208027,
+     "continuidad_1000": 0.8926530226803852,
+     "recuperada": 0.9111464233262486
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3482671398806705,
+     "margen": 0.3449783310973827,
+     "continuidad_1000": 0.8857436718435472,
+     "recuperada": 0.882322972864377
+    },
+    "despertados_por_vida": 2.3333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3219267477024229,
+     "margen": 0.33638873425633814,
+     "continuidad_1000": 0.9488476019284066,
+     "recuperada": 0.8957575261641221
+    },
+    "puentes": {
+     "puentes_final": 5.333333333333333,
+     "espurios_final": 2.5,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4102731760329981,
+     "margen": 0.389322543626959,
+     "continuidad_1000": 0.9772253443441384,
+     "recuperada": 0.9537690263520279
+    },
+    "puentes": {
+     "puentes_final": 2.0,
+     "espurios_final": 1.5,
+     "recall_final": 0.125,
+     "puentes_nacidos": 7.5,
+     "espurios_nacidos": 4.666666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.27373278545877994,
+     "margen": 0.42695665469718286,
+     "continuidad_1000": 0.9706431945246923,
+     "recuperada": 0.9251993206935504
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.666666666666667,
+     "espurios_nacidos": 4.0,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5164831921510135,
+     "margen": 0.2849235643072077,
+     "continuidad_1000": 0.999952264760657,
+     "recuperada": 0.999987292362464
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5158190162598664,
+     "margen": 0.2851650794887786,
+     "continuidad_1000": 0.9999625267828982,
+     "recuperada": 0.999987292362464
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31190932193998844,
+     "margen": 0.30101331102443946,
+     "continuidad_1000": 0.9741248498437193,
+     "recuperada": 0.9098406847730556
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.0,
+     "recall_final": 0.8333333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 1.3333333333333333,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3648926259257325,
+     "margen": 0.18497416399234137,
+     "continuidad_1000": 0.8958649067665294,
+     "recuperada": 0.9098406847730556
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3647451626984845,
+     "margen": 0.1854950317565575,
+     "continuidad_1000": 0.8961489963657853,
+     "recuperada": 0.9092384802092214
+    },
+    "despertados_por_vida": 0.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.25402978648021496,
+     "margen": 0.3414504470492066,
+     "continuidad_1000": 0.9782998746424139,
+     "recuperada": 0.8903839649010079
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.0,
+     "recall_final": 0.875,
+     "puentes_nacidos": 5.0,
+     "espurios_nacidos": 1.5,
+     "recall_nacidos": 0.875
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4743253860444497,
+     "margen": 0.2417809026423744,
+     "continuidad_1000": 0.9664046977505297,
+     "recuperada": 0.9593089149731
+    },
+    "puentes": {
+     "puentes_final": 1.6666666666666667,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.125,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.875
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31177428762469833,
+     "margen": 0.3057194852528597,
+     "continuidad_1000": 0.9680898304356772,
+     "recuperada": 0.9186865149635349
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 0.8333333333333334,
+     "recall_final": 0.7916666666666666,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 1.5,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5058792436797285,
+     "margen": 0.28225815268638815,
+     "continuidad_1000": 0.9999126998936253,
+     "recuperada": 0.999991613347811
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5059491222571226,
+     "margen": 0.28176089470198123,
+     "continuidad_1000": 0.9999136038659353,
+     "recuperada": 0.999991613347811
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2772301886320146,
+     "margen": 0.30472682237639365,
+     "continuidad_1000": 0.9574652111097123,
+     "recuperada": 0.8791770336361872
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.5
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3441947670676362,
+     "margen": 0.23269069336326206,
+     "continuidad_1000": 0.827722282052786,
+     "recuperada": 0.8791770336361872
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.375529170698125,
+     "margen": 0.25241235980302107,
+     "continuidad_1000": 0.8453817158676652,
+     "recuperada": 0.8921511522936877
+    },
+    "despertados_por_vida": 3.5
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 0.9666666666666667
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3425485341313209,
+     "margen": 0.24299858312262523,
+     "continuidad_1000": 0.9321876091121598,
+     "recuperada": 0.8905381307883798
+    },
+    "puentes": {
+     "puentes_final": 3.5,
+     "espurios_final": 2.0,
+     "recall_final": 0.375,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.375
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3186772638763526,
+     "margen": 0.28951805417318965,
+     "continuidad_1000": 0.8544561244378065,
+     "recuperada": 0.916881119719501
+    },
+    "puentes": {
+     "puentes_final": 2.1666666666666665,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.20833333333333334,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 6.5,
+     "recall_nacidos": 0.5
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2565745360757005,
+     "margen": 0.33840391389897034,
+     "continuidad_1000": 0.931407940509228,
+     "recuperada": 0.8912479661302002
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 9.0,
+     "espurios_nacidos": 7.0,
+     "recall_nacidos": 0.5
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6443068516213327,
+     "margen": 0.16726317375707947,
+     "continuidad_1000": 0.9999765525737345,
+     "recuperada": 0.9999699376441401
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6448433876653688,
+     "margen": 0.1669925827544937,
+     "continuidad_1000": 0.9999933850704057,
+     "recuperada": 0.9999699376441401
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.24057402245109813,
+     "margen": 0.3701173335065917,
+     "continuidad_1000": 0.9527358734767869,
+     "recuperada": 0.9167411965976483
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2832483510697921,
+     "margen": 0.30997316691408244,
+     "continuidad_1000": 0.8839710618407134,
+     "recuperada": 0.9167411965976483
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2504988888197827,
+     "margen": 0.36068741656406056,
+     "continuidad_1000": 0.9183171455084288,
+     "recuperada": 0.9366921624060613
+    },
+    "despertados_por_vida": 1.8333333333333333
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.7333333333333333
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.288670469935602,
+     "margen": 0.3301983151297834,
+     "continuidad_1000": 0.9583394996622618,
+     "recuperada": 0.9361229472598215
+    },
+    "puentes": {
+     "puentes_final": 5.0,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 7.333333333333333,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32002425053983885,
+     "margen": 0.4149059694028727,
+     "continuidad_1000": 0.938983578378651,
+     "recuperada": 0.9440057978829516
+    },
+    "puentes": {
+     "puentes_final": 1.5,
+     "espurios_final": 0.16666666666666666,
+     "recall_final": 0.3333333333333333,
+     "puentes_nacidos": 4.333333333333333,
+     "espurios_nacidos": 1.6666666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.24322231799377592,
+     "margen": 0.3910873343597396,
+     "continuidad_1000": 0.9566156882080032,
+     "recuperada": 0.928889998899837
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.552828844445728,
+     "margen": 0.24773031639847556,
+     "continuidad_1000": 0.9999647391499588,
+     "recuperada": 0.9999998295441198
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5528406702806556,
+     "margen": 0.2477703776500827,
+     "continuidad_1000": 0.9999642742495013,
+     "recuperada": 0.9999998295441198
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5324439411668388,
+     "margen": 0.13020009646306238,
+     "continuidad_1000": 0.9415107462895111,
+     "recuperada": 0.892534885950289
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.48085027053399443,
+     "margen": 0.07992205606956398,
+     "continuidad_1000": 0.8697766099530404,
+     "recuperada": 0.892534885950289
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4712991326104609,
+     "margen": 0.11052856421609493,
+     "continuidad_1000": 0.855682232413828,
+     "recuperada": 0.8843972944368957
+    },
+    "despertados_por_vida": 2.3333333333333335
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.8666666666666667
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49771591144194566,
+     "margen": 0.16673020360522925,
+     "continuidad_1000": 0.9197776388308218,
+     "recuperada": 0.9341029451603616
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.75,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.75
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.493195865062491,
+     "margen": 0.15529310516707917,
+     "continuidad_1000": 0.90666061429238,
+     "recuperada": 0.9708326807728874
+    },
+    "puentes": {
+     "puentes_final": 1.8333333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 9.5,
+     "espurios_nacidos": 6.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4759806758689331,
+     "margen": 0.11693319763472569,
+     "continuidad_1000": 0.864738225570647,
+     "recuperada": 0.8983386329946668
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 8.333333333333334,
+     "espurios_nacidos": 5.166666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5518231255643047,
+     "margen": 0.30426173470294926,
+     "continuidad_1000": 0.9999687578441021,
+     "recuperada": 0.9999999996922954
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5518203923637184,
+     "margen": 0.3042632398728841,
+     "continuidad_1000": 0.9999687792623178,
+     "recuperada": 0.9999999996922954
+    }
+   }
+  },
+  {
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2796903107563165,
+     "margen": 0.3976021191444324,
+     "continuidad_1000": 0.9824158829469987,
+     "recuperada": 0.9543497287502597
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.5,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.75
+    }
+   },
+   "lesion_sola": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31206594620264894,
+     "margen": 0.3207932581837691,
+     "continuidad_1000": 0.9465034638400116,
+     "recuperada": 0.9543497287502597
+    }
+   },
+   "despertar": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.28679950868606163,
+     "margen": 0.3186180716016709,
+     "continuidad_1000": 0.9466630302502939,
+     "recuperada": 0.9534476037592775
+    },
+    "despertados_por_vida": 2.6666666666666665
+   },
+   "autorreconocimiento": {
+    "estructural": {
+     "aciertos": 0.9
+    },
+    "constitucion": {
+     "aciertos": 1.0
+    }
+   },
+   "sorpresa": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2634850133606563,
+     "margen": 0.3165171884899681,
+     "continuidad_1000": 0.981968405473952,
+     "recuperada": 0.9382063608525532
+    },
+    "puentes": {
+     "puentes_final": 7.833333333333333,
+     "espurios_final": 4.166666666666667,
+     "recall_final": 0.875,
+     "puentes_nacidos": 9.333333333333334,
+     "espurios_nacidos": 5.166666666666667,
+     "recall_nacidos": 0.875
+    }
+   },
+   "testigo_retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4176295606780501,
+     "margen": 0.35038534313046193,
+     "continuidad_1000": 0.975955554960178,
+     "recuperada": 0.960129600708477
+    },
+    "puentes": {
+     "puentes_final": 2.5,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.2916666666666667,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.8333333333333334
+    }
+   },
+   "sueno": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2772211230750413,
+     "margen": 0.40414743241428086,
+     "continuidad_1000": 0.9870082138557459,
+     "recuperada": 0.9576788664196433
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5813041800694355,
+     "margen": 0.2715028023457518,
+     "continuidad_1000": 0.9999936379355331,
+     "recuperada": 0.9999999999400137
+    }
+   },
+   "constitucion_lesionada": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5813043533406052,
+     "margen": 0.27150207935600346,
+     "continuidad_1000": 0.999993639147554,
+     "recuperada": 0.9999999999400137
+    }
+   }
+  }
+ ],
+ "decision": {
+  "2_testigo_retencion": {
+   "pasa": false,
+   "B_puentes": {
+    "pasa": false,
+    "diferencia_espurios": -0.41111111111111115,
+    "ic95": [
+     -0.6555555555555553,
+     -0.1833333333333333
+    ],
+    "caida_recall": 0.4361111111111111
+   },
+   "C1": {
+    "pasa": false,
+    "diferencia_margen": -0.02537107810206344,
+    "ic95": [
+     -0.059585467417241855,
+     0.00972736320313836
+    ],
+    "aciertos": 0.95
+   },
+   "C2": {
+    "pasa": true,
+    "continuidad_1000": 0.9388135545095222,
+    "recuperada": 0.9332185933169117
+   }
+  },
+  "4_sueno": {
+   "pasa": false,
+   "B_puentes": {
+    "pasa": false,
+    "diferencia_espurios": -0.1055555555555555,
+    "ic95": [
+     -0.24444444444444444,
+     0.02777777777777783
+    ],
+    "caida_recall": 0.02777777777777779
+   },
+   "C1": {
+    "pasa": false,
+    "diferencia_margen": 0.019437514602213293,
+    "ic95": [
+     -0.012755301156932075,
+     0.05057777474867991
+    ],
+    "aciertos": 0.9555555555555556
+   },
+   "C2": {
+    "pasa": true,
+    "continuidad_1000": 0.9467269658460786,
+    "recuperada": 0.9112207821435
+   }
+  },
+  "1_sorpresa": {
+   "pasa": false,
+   "B_puentes": {
+    "pasa": true,
+    "diferencia_espurios": -0.04444444444444443,
+    "ic95": [
+     -0.3499999999999999,
+     0.2833333333333334
+    ],
+    "caida_recall": -0.07500000000000007,
+    "regla": "no inferior: IC alto < 1 puente"
+   },
+   "C1": {
+    "pasa": false,
+    "diferencia_margen": 6.994992972990574e-05,
+    "ic95": [
+     -0.028750401012734236,
+     0.02682144592122881
+    ],
+    "aciertos": 0.95
+   },
+   "C2": {
+    "pasa": true,
+    "continuidad_1000": 0.9460766950329099,
+    "recuperada": 0.9190198556501219
+   }
+  },
+  "3_despertar": {
+   "pasa": false,
+   "vuelve_distincion": {
+    "pasa": false,
+    "diferencia_margen": -0.0030363382735925375,
+    "ic95": [
+     -0.012234989921137118,
+     0.0065403474532375735
+    ]
+   },
+   "C1_vs_constitucion_lesionada": {
+    "pasa": false,
+    "diferencia_margen": -0.06087413145675283,
+    "ic95": [
+     -0.09155347097780377,
+     -0.02952226964267581
+    ],
+    "aciertos": 0.8888888888888888
+   },
+   "C2": {
+    "pasa": false,
+    "recuperada": 0.8979965712304583
+   }
+  },
+  "5_autorreconocimiento": {
+   "pasa": true,
+   "aciertos": 0.892222222222222,
+   "ic95_sobre_azar": [
+    0.37,
+    0.4133333333333334
+   ],
+   "secundario_vs_constitucion": {
+    "aciertos_constitucion": 0.9777777777777777,
+    "diferencia": -0.08555555555555555,
+    "ic95": [
+     -0.10666666666666666,
+     -0.06555555555555555
+    ]
+   }
+  }
+ }
+}
