@@ -52,6 +52,9 @@ class Params:
     w_max: float = 1.5
     w_min: float = 0.05
     slow_factor: float = 10.0     # the slow weight changes this many times more slowly
+    bridge_budget: int | None = None  # at most this many active bridges (None = no limit)
+    purpose_sim: float = 0.7      # how close a parent must be to a purpose theme
+    witness: bool = False         # a contradiction counts only if the outside world shows it
     min_age: int = 300
     kappa: float = 0.5           # how much the self colours what the agent says (loop)
     # switches for ablations
@@ -89,8 +92,13 @@ class Event:
 
 
 class StructuralSelf:
-    def __init__(self, dim: int, out_dim: int, params: Params | None = None, seed: int = 0):
+    def __init__(self, dim: int, out_dim: int, params: Params | None = None, seed: int = 0,
+                 purpose: np.ndarray | None = None):
+        """`purpose`: optional rows of theme vectors the agent is for. When given, only
+        contradictions that touch one of them may give birth to a bridge."""
         self.p = params or Params()
+        self.purpose = None if purpose is None else np.atleast_2d(purpose)
+        self._x_ext = np.zeros(dim)
         self.dim, self.out_dim = dim, out_dim
         self.rng = np.random.default_rng(seed)
         self.nuclei: list[Nucleus] = []
@@ -188,10 +196,13 @@ class StructuralSelf:
             v += a * self.nuclei[k].w * self.nuclei[k].proto
         return unit(unit(v) + self.p.kappa * self.self_vector())
 
-    def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0) -> float:
-        """One experience. `own` = share of the input that the agent generated itself.
+    def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0,
+             x_ext: np.ndarray | None = None) -> float:
+        """One experience. `own` = share of the input that the agent generated itself;
+        `x_ext` = the part that came from outside (the witness looks only at it).
         Returns the prediction error made BEFORE learning."""
         p = self.p
+        self._x_ext = x if x_ext is None else x_ext
         roots = [n for n in self.active() if n.kind == "root"]
         best = max((float(x @ n.proto) for n in roots), default=-1.0)
         if best < p.theta_new:
@@ -268,6 +279,10 @@ class StructuralSelf:
         p = self.p
         on = [k for k, a in raw.items() if a >= p.co_min_act
               and (p.higher_order or self.nuclei[k].kind == "root")]
+        if p.witness:   # both themes must be present in what came from outside
+            raw_ext, _ = self.activations(self._x_ext)
+            on = [k for k in on if raw_ext.get(k, 0.0) >= p.co_min_act]
+        n_bridges = sum(n.kind == "bridge" for n in self.active())
         for ii in range(len(on)):
             for jj in range(ii + 1, len(on)):
                 i, j = on[ii], on[jj]
@@ -277,6 +292,9 @@ class StructuralSelf:
                 if self.bridge_of(i, j) is not None:
                     continue
                 if float(a.proto @ b.proto) >= p.distinct:
+                    continue
+                if self.purpose is not None and not (
+                        self._on_purpose(a) or self._on_purpose(b)):
                     continue
                 key = (min(i, j), max(i, j))
                 rec = self.co.setdefault(key, [0.0, 0.0, 0.0])
@@ -293,12 +311,17 @@ class StructuralSelf:
                     continue
                 if any(self.inhibited_until.get(k, -1) > self.t for k in key):
                     continue
+                if p.bridge_budget is not None and n_bridges >= p.bridge_budget:
+                    continue
                 mean = rec[1] / rec[0]
                 if mean >= (p.tension_min if p.contradiction else p.co_only_min):
                     self._new_bridge(a, b, (a.pred + b.pred) / 2,
                                      rec[2] / rec[0])
                     del self.co[key]
                     return   # one birth per step
+
+    def _on_purpose(self, n: Nucleus) -> bool:
+        return bool(np.max(self.purpose @ n.proto) >= self.p.purpose_sim)
 
     # ---------- the self, read from structure ----------
     def self_vector(self, mode: str = "peso") -> np.ndarray:

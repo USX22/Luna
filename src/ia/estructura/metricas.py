@@ -32,7 +32,7 @@ def run(agent, episodes: list[Episode], beta: float = 0.0, every: int = 50,
             x, own = unit((1 - beta) * ep.x + beta * said), beta
         else:
             x, own = ep.x, 0.0
-        tr.errors.append(agent.step(x, ep.y, own))
+        tr.errors.append(agent.step(x, ep.y, own, x_ext=ep.x))
         said = agent.say(x)
         recent.append(ep.x)
         if len(recent) > window:

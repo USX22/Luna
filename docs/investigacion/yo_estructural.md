@@ -412,3 +412,54 @@ que sale de una estructura con dos velocidades, cumple a la vez las dos condicio
 Usx puso (distinguirse y mantenerse) frente a una constitución exacta, en dos réplicas
 prerregistradas con mundos nuevos (E7d y E7e). Falta lo más importante para Luna: E7b,
 con un modelo de lenguaje, en la PC.
+
+## 15. E7f: curva de lesión, propósito y testigo (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17, a pedido de Usx. El yo combinado de
+referencia es el de E7e (núcleo lento + borde distintivo, `combinado_lento`); el de E7d
+(`combinado`) se informa al lado sin que decida. No cambia ningún parámetro del agente.
+
+### Parte 1: curva de lesión
+
+Semillas **400 a 429**, 6 vidas por mundo, sin bucle. En T−800 se hacen copias del agente
+con el **10, 25, 40 y 50 %** de los núcleos activos destruidos (archivados y sin poder
+despertar; en la constitución, la misma fracción de recuerdos). Cada copia vive los mismos
+800 pasos finales que el original. Por fracción:
+
+- **C1:** margen de autorreconocimiento de los yoes lesionados y ya recuperados (frente a
+  los yoes de T−1500 de las 6 vidas) mayor que el de la constitución lesionada igual, con
+  IC 95 % por bootstrap entero por encima de 0, y aciertos ≥ 0.95.
+- **C2:** coseno entre el yo lesionado recuperado y el del gemelo intacto ≥ 0.90. (La
+  continuidad a 1000 pasos no depende de la lesión y ya se midió en E7e.)
+
+Se informa el **punto de quiebre**: la primera fracción en la que falla C1 o C2. Espero,
+sin que cuente, que pase en 10 y 25 % y no sé qué pasa en 40 y 50 %.
+
+### Parte 2: propósito como filtro y testigo
+
+Semillas **500 a 529**, 6 vidas por mundo, **con el bucle encendido** (β = 0.3), que es
+donde aparecieron los puentes falsos. Todas las condiciones tienen el mismo **presupuesto
+fijo de puentes activos: 4**, igual al número de contradicciones plantadas, para que
+ninguna gane solo por crear menos puentes.
+
+- **presupuesto** (referencia): el agente de E7e con el tope de 4 puentes.
+- **propósito:** cada agente tiene un propósito de 6 temas al azar de los 12 (el mismo
+  para las 6 vidas de un mundo; es un dato que se le da, no una descripción de sí mismo).
+  Solo puede nacer un puente si al menos uno de los dos núcleos padre está cerca de un
+  tema del propósito (coseno ≥ 0.7).
+- **testigo:** la coactivación que cuenta para un puente tiene que verse en la entrada
+  externa sola, sin la parte que el agente se generó a sí mismo. Sin bucle no cambia
+  nada (hay una prueba que lo verifica).
+- Se informan sin que decidan: propósito y testigo juntos, y el agente sin presupuesto.
+
+Criterios:
+
+- **T1, testigo:** menos puentes espurios (los que no unen una contradicción plantada)
+  que la referencia: diferencia pareada por mundo con IC 95 % entero por debajo de 0. Y
+  el recall de contradicciones plantadas no baja más de 0.10.
+- **T2, propósito:** menos puentes espurios que la referencia (IC 95 % entero por debajo
+  de 0), y el recall de las contradicciones que tocan el propósito no baja más de 0.10.
+  Que baje el recall de las que no lo tocan es lo esperado: el filtro está hecho para eso.
+
+También se informan, sin que decidan, el yo (aciertos, margen y recuperación tras una
+lesión del 25 %) de cada condición frente a la constitución, con el bucle encendido.

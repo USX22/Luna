@@ -190,3 +190,37 @@ def test_slow_weight_follows_use_more_slowly():
     assert np.allclose(a.self_vector("peso"), b.self_vector("peso"))
     for mode in ("peso_lento", "distintivo_lento", "combinado_lento", "distintivo_dos_ritmos"):
         assert np.isclose(np.linalg.norm(a.self_vector(mode)), 1.0)
+
+
+def _bridge_life(seed=0, T=3000):
+    world = World.make(seed=seed)
+    emphasis = np.ones(world.cfg.n_concepts) / world.cfg.n_concepts
+    return world, stream(world, emphasis, Schedule(T=T), seed)
+
+
+def test_bridge_budget_caps_active_bridges():
+    world, life = _bridge_life()
+    agent = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(bridge_budget=1), seed=0)
+    M.run(agent, life)
+    assert agent.counts()["puentes"] <= 1
+
+
+def test_witness_changes_nothing_without_the_loop():
+    world, life = _bridge_life()
+    a = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(), seed=0)
+    b = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(witness=True), seed=0)
+    M.run(a, life)
+    M.run(b, life)
+    assert [e.kind for e in a.events] == [e.kind for e in b.events]
+
+
+def test_purpose_filters_which_contradictions_give_bridges():
+    world, life = _bridge_life()
+    i, j = world.bridges[0]
+    agent = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(), seed=0,
+                           purpose=world.protos[[i]])
+    M.run(agent, life)
+    for n in agent.nuclei:
+        if n.kind == "bridge":
+            pa = {M.concept_of(world, agent.nuclei[k].proto) for k in n.parents}
+            assert i in pa

@@ -64,7 +64,8 @@ class ConstitutionSelf:
         X, _, _ = self._recall(x)
         return unit(unit(X.mean(axis=0)) + self.p.kappa * self.self_vector())
 
-    def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0) -> float:
+    def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0,
+             x_ext: np.ndarray | None = None) -> float:
         err = float(np.linalg.norm(y - self.predict(x)))
         self.X = np.vstack([self.X, x])
         self.Y = np.vstack([self.Y, y])
