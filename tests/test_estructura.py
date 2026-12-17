@@ -224,3 +224,39 @@ def test_purpose_filters_which_contradictions_give_bridges():
         if n.kind == "bridge":
             pa = {M.concept_of(world, agent.nuclei[k].proto) for k in n.parents}
             assert i in pa
+
+
+def _stake_life(seed=0, T=3000):
+    world, life = _bridge_life(seed, T)
+    survival = {0, 1, 2, 3}
+    return world, life, (lambda ep: 1.0 if set(ep.concepts) & survival else 0.0), survival
+
+
+def test_need_grows_only_where_something_is_at_stake():
+    world, life, stake, survival = _stake_life()
+    agent = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(), seed=0)
+    M.run(agent, life, stake=stake)
+    roots = [n for n in agent.active() if n.kind == "root"]
+    at_stake = [n.need for n in roots if M.concept_of(world, n.proto) in survival]
+    safe = [n.need for n in roots if M.concept_of(world, n.proto) not in survival]
+    assert np.mean(at_stake) > np.mean(safe)
+    assert np.mean(at_stake) > 2 * np.mean(safe)   # safe themes share pairs with survival
+
+
+def test_retention_lets_go_of_bridges_the_agent_does_not_need():
+    world, life, stake, _ = _stake_life()
+    agent = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(retention=True), seed=0)
+    M.run(agent, life, stake=stake)
+    for n in agent.active():
+        if n.kind == "bridge" and agent.t - n.born > agent.p.min_age:
+            assert agent.is_needed(n)
+    assert all(agent.nuclei[k].archived for k in agent.released)
+
+
+def test_reading_by_need_changes_the_self_not_the_structure():
+    world, life, stake, _ = _stake_life()
+    agent = StructuralSelf(world.cfg.dim, world.cfg.out_dim, Params(), seed=0)
+    M.run(agent, life, stake=stake)
+    plain, by_need = agent.self_vector("combinado_lento"), agent.self_vector("combinado_lento", True)
+    assert np.isclose(np.linalg.norm(by_need), 1.0)
+    assert not np.allclose(plain, by_need)

@@ -20,9 +20,10 @@ class Trace:
 
 
 def run(agent, episodes: list[Episode], beta: float = 0.0, every: int = 50,
-        window: int = 500, trace: Trace | None = None) -> Trace:
+        window: int = 500, trace: Trace | None = None, stake=None) -> Trace:
     """Feed a life to an agent. With beta > 0 a share of each input is what the agent said
-    on the previous step (its own context): structure -> context -> structure."""
+    on the previous step (its own context): structure -> context -> structure.
+    `stake(episode)`, if given, is what getting that episode wrong costs the agent."""
     tr = trace or Trace(every)
     said = None
     recent: list[np.ndarray] = []
@@ -32,7 +33,8 @@ def run(agent, episodes: list[Episode], beta: float = 0.0, every: int = 50,
             x, own = unit((1 - beta) * ep.x + beta * said), beta
         else:
             x, own = ep.x, 0.0
-        tr.errors.append(agent.step(x, ep.y, own, x_ext=ep.x))
+        tr.errors.append(agent.step(x, ep.y, own, x_ext=ep.x,
+                                    stake=stake(ep) if stake else 0.0))
         said = agent.say(x)
         recent.append(ep.x)
         if len(recent) > window:

@@ -515,3 +515,47 @@ demás**. La lectura de E7d (sin núcleo lento) da casi lo mismo.
 - Con el bucle encendido, ninguna condición le gana a la constitución en lo distintivo
   (margen 0.23 a 0.24 frente a 0.25) y los aciertos bajan de 0.95. El bucle sigue siendo
   el punto débil del yo estructural.
+
+## 17. E7g: propósito como necesidad de seguir existiendo (prerregistro)
+
+Escrito y subido **antes** de correrlo, el 2026-12-17, a pedido de Usx. El propósito ya no
+es un filtro de entrada ni una lista de temas dada: es la necesidad propia de seguir
+existiendo, que obliga a una frontera entre lo que el agente necesita y lo que no.
+
+**El mundo:** en cada mundo, 4 de los 12 temas son **de supervivencia** (elegidos al azar
+con la semilla + 97). Cuando una experiencia toca uno de ellos, equivocarse le cuesta al
+agente (`stake = 1`); en las demás, no (`stake = 0`). El agente **no recibe la lista**.
+
+**La necesidad, aprendida:** cada núcleo lleva una "necesidad" que sigue, con ritmo
+0.01, su activación × lo que estaba en juego × su error de predicción. Un núcleo es
+**necesario** si él o uno de sus padres tiene al menos la necesidad media de las raíces
+del agente. Todo sale de los propios errores del agente.
+
+**Condiciones** (bucle encendido, β = 0.3; tope de 4 puentes activos en todas):
+
+- **referencia:** el agente de E7f con tope, sin propósito.
+- **retención:** todo puente puede nacer, pero un puente que no es necesario no consolida
+  su peso lento y, pasados 300 pasos de su nacimiento, se suelta (se archiva y no vuelve
+  a despertar), lo que libera lugar en el tope.
+- **peso al leer el yo:** la misma estructura que la referencia; el yo combinado (núcleo
+  lento + borde) se lee multiplicando cada peso por 1 + necesidad / necesidad media.
+
+**Diseño:** semillas nuevas **600 a 629**, 6 vidas por mundo, mismas marcas de tiempo que
+E7c a E7f, lesión del 25 % en T−800. Una corrida de humo con la semilla 903, descartada.
+
+**Criterios** (los fijó Usx; los umbrales son los de siempre). Una condición pasa solo si
+cumple los tres:
+
+- **B, puentes:** menos puentes espurios **al final de la vida** (los que la estructura
+  conserva) que la referencia, diferencia pareada por mundo con IC 95 % entero por debajo
+  de 0; y el recall al final (contradicciones plantadas con un puente activo) no baja más
+  de 0.10. Se cuentan los del final, y no todos los nacidos como en E7f, porque la
+  retención actúa después del nacimiento; los nacidos se informan al lado.
+- **C1:** margen de autorreconocimiento mayor que el de la constitución (IC 95 % entero
+  por encima de 0) y aciertos ≥ 0.95.
+- **C2:** continuidad a 1000 pasos ≥ 0.80 y yo tras la lesión, 800 pasos después, ≥ 0.90.
+
+**Aviso fijado de antemano:** "peso al leer el yo" no cambia la estructura, así que sus
+puentes son idénticos a los de la referencia y **B no puede pasar por construcción**. Esa
+condición, tal como la definió Usx, no puede pasar la prueba completa; se informa igual,
+con C1 y C2 por separado.

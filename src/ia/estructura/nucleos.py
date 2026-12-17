@@ -55,6 +55,8 @@ class Params:
     bridge_budget: int | None = None  # at most this many active bridges (None = no limit)
     purpose_sim: float = 0.7      # how close a parent must be to a purpose theme
     witness: bool = False         # a contradiction counts only if the outside world shows it
+    need_rate: float = 0.01       # how fast a nucleus' 'need' follows its costly errors
+    retention: bool = False       # only bridges tied to the agent's need stay and consolidate
     min_age: int = 300
     kappa: float = 0.5           # how much the self colours what the agent says (loop)
     # switches for ablations
@@ -77,6 +79,7 @@ class Nucleus:
     parents: tuple[int, ...] = ()
     w: float = 0.5
     w_slow: float = 0.5           # same rule as w, slow_factor times slower
+    need: float = 0.0             # how much it is involved where errors cost the agent
     archived: bool = False
     own_share: float = 0.0        # share of self-generated context in the evidence for its birth
     uses: int = 0
@@ -98,6 +101,7 @@ class StructuralSelf:
         contradictions that touch one of them may give birth to a bridge."""
         self.p = params or Params()
         self.purpose = None if purpose is None else np.atleast_2d(purpose)
+        self.released: set[int] = set()   # bridges let go by retention: they do not wake
         self._x_ext = np.zeros(dim)
         self.dim, self.out_dim = dim, out_dim
         self.rng = np.random.default_rng(seed)
@@ -197,9 +201,12 @@ class StructuralSelf:
         return unit(unit(v) + self.p.kappa * self.self_vector())
 
     def step(self, x: np.ndarray, y: np.ndarray, own: float = 0.0,
-             x_ext: np.ndarray | None = None) -> float:
+             x_ext: np.ndarray | None = None, stake: float = 0.0) -> float:
         """One experience. `own` = share of the input that the agent generated itself;
-        `x_ext` = the part that came from outside (the witness looks only at it).
+        `x_ext` = the part that came from outside (the witness looks only at it);
+        `stake` = how much getting this wrong costs the agent (0 = nothing at stake). The
+        world gives the cost, never a list of what matters: each nucleus' need is learned
+        from its own errors where something was at stake.
         Returns the prediction error made BEFORE learning."""
         p = self.p
         self._x_ext = x if x_ext is None else x_ext
@@ -215,7 +222,7 @@ class StructuralSelf:
                 self._new_root(x, y, own)
         # sleeping bridges wake when both parents are awake again
         for n in self.nuclei:
-            if n.archived and n.kind == "bridge" and all(
+            if n.archived and n.kind == "bridge" and n.id not in self.released and all(
                     not self.nuclei[k].archived for k in n.parents):
                 raw, _ = self.activations(x)
                 if all(raw.get(k, 0) >= p.co_min_act for k in n.parents):
@@ -227,6 +234,8 @@ class StructuralSelf:
         y_hat = (sum(a * self.nuclei[k].pred for k, a in eff.items()) / tot
                  if tot > 1e-9 else np.zeros(self.out_dim))
         err = float(np.linalg.norm(y - y_hat))
+        for n in self.active():
+            n.need += p.need_rate * (raw.get(n.id, 0.0) * stake * err - n.need)
 
         # local learning. A root learns its shape and what follows it only from inputs
         # that are clearly about it alone (ART resonance); a bridge learns from the
@@ -254,7 +263,14 @@ class StructuralSelf:
             # slow weight: same equilibrium, slow_factor times slower; it lives in the
             # nucleus (a lesion destroys it too) and is kept, frozen, while archived
             slow_decay = 1.0 - (1.0 - p.decay) / p.slow_factor
-            n.w_slow = min(p.w_max, n.w_slow * slow_decay + p.gain / p.slow_factor * r)
+            needed = not (p.retention and n.kind == "bridge") or self.is_needed(n)
+            if needed:   # under retention, only needed bridges consolidate
+                n.w_slow = min(p.w_max, n.w_slow * slow_decay + p.gain / p.slow_factor * r)
+            elif self.t - n.born > p.min_age:   # and the rest are let go (archived)
+                n.archived = True
+                self.released.add(n.id)
+                self.events.append(Event(self.t, "release", n.id))
+                continue
             if p.pruning and n.w < p.w_min and self.t - n.born > p.min_age:
                 n.archived = True
                 self.events.append(Event(self.t, "archive", n.id))
@@ -320,11 +336,23 @@ class StructuralSelf:
                     del self.co[key]
                     return   # one birth per step
 
+    def mean_need(self) -> float:
+        roots = [n.need for n in self.active() if n.kind == "root"]
+        return float(np.mean(roots)) if roots else 0.0
+
+    def is_needed(self, n: Nucleus) -> bool:
+        """Tied to what the agent needs to keep going: the nucleus, or one of its parents,
+        carries at least the average need of the agent's roots."""
+        m = self.mean_need()
+        if m <= 0:
+            return True
+        return max([n.need] + [self.nuclei[k].need for k in n.parents]) >= m
+
     def _on_purpose(self, n: Nucleus) -> bool:
         return bool(np.max(self.purpose @ n.proto) >= self.p.purpose_sim)
 
     # ---------- the self, read from structure ----------
-    def self_vector(self, mode: str = "peso") -> np.ndarray:
+    def self_vector(self, mode: str = "peso", by_need: bool = False) -> np.ndarray:
         """The self read from the structure.
 
         - "peso": every active nucleus weighted by its use (what the agent IS made of).
@@ -337,13 +365,17 @@ class StructuralSelf:
         - "combinado_lento": the stable core read from the slow weights, the edge from
           the fast ones: unit(unit(peso_lento) + unit(distintivo)).
         - "distintivo_dos_ritmos": unit(unit(distintivo_lento) + unit(distintivo)).
+
+        With `by_need`, every weight is first multiplied by 1 + need / mean need: the
+        structure keeps everything, but what the agent needs to keep going weighs more
+        when the self is read.
         """
         pairs = {"combinado": ("peso", "distintivo"),
                  "combinado_lento": ("peso_lento", "distintivo"),
                  "distintivo_dos_ritmos": ("distintivo_lento", "distintivo")}
         if mode in pairs:
             a, b = pairs[mode]
-            return unit(self.self_vector(a) + self.self_vector(b))
+            return unit(self.self_vector(a, by_need) + self.self_vector(b, by_need))
         act = self.active()
         if mode in ("peso", "distintivo"):
             base = [n.w for n in act]
@@ -351,6 +383,10 @@ class StructuralSelf:
             base = [n.w_slow for n in act]
         else:
             raise ValueError(f"modo desconocido: {mode}")
+        if by_need:
+            m = self.mean_need()
+            if m > 0:
+                base = [w * (1.0 + n.need / m) for w, n in zip(base, act)]
         if mode.startswith("distintivo"):
             mean = float(np.mean(base)) if act else 0.0
             ws = [w - mean for w in base]
