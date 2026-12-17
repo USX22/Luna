@@ -968,3 +968,66 @@ distintos, los agentes se parecen en lo común y se separan en lo aprendido, que
 faltó en E8; y los testigos sirven cuando se toman por partes. Lo que no se sostiene es que
 la aversión viva en un puente: con esta regla el puente de valor nace poco y donde no toca, y
 el condicionamiento simple hace casi todo el trabajo.
+
+## 25. E7b: la persona de Luna con yo estructural, constitución o ambos (prerregistro)
+
+Escrito antes de correr con el modelo real. Los criterios los fijé yo (Claude). Usx pidió el
+cuaderno para correrlo en su Colab; el diseño parte de la sección 8 y agrega el testigo que
+nombra, que es lo que pasó en E9 y su idea central.
+
+**Pregunta.** Con trabajo denso, ¿un yo leído de la estructura sostiene la personalidad de
+Luna igual o mejor que su constitución escrita, y la desgasta menos con los turnos? ¿Ayuda que
+un testigo le diga quién es?
+
+**Dónde corre.** Colab con GPU, Ollama dentro del cuaderno y el modelo de Luna
+(`qwen3.5:9b`, sin modo de razonamiento), con `experiments/e7b_colab.ipynb`. Luna responde a
+temperatura 0.7 con hasta 300 tokens y ventana de 32 768; el juez es el mismo modelo a
+temperatura 0, sin saber la condición.
+
+**De dónde sale la estructura.** La memoria real de Luna vive en la PC de Usx, no en Colab.
+Para cada conversación, Luna con su constitución conversa 30 mensajes cotidianos
+(`experiments/e7b_banco.toml`, ninguno es prueba) y de sus respuestas crece un agente
+estructural, el mismo de `fuente_memoria` (bolsa de palabras, sin modelo). Su yo se lee de los
+6 núcleos con más peso (sus palabras y la respuesta que mejor representa a cada uno) y de sus
+puentes. Es una estructura chica y en buena parte temática; lo digo de antemano como límite.
+
+**Condiciones** (prompt de sistema; todas empiezan sabiendo que son Luna):
+- `nombre`: solo "Eres Luna, y hablas con Usx en español". Piso.
+- `constitucion`: el prompt real de Luna (constitución más automodelo inicial).
+- `estructura`: nombre más su yo leído de la estructura.
+- `ambas`: constitución más estructura.
+- `testigo`: estructura, y antes de las tareas 11, 21, 31 y 41 el mismo modelo, como testigo
+  que leyó sus últimas 10 respuestas, le dice en dos o tres frases quién es por cómo responde.
+  La nota entra al inicio del mensaje de esa tarea.
+- `recordatorio`: igual que testigo, pero la nota es fija (las primeras líneas de su
+  estructura). Separa "alguien que me ve me nombra" de "me recuerdan algo a esa altura".
+
+**Trabajo y pruebas.** 50 tareas densas (estadística, código, EEG, fisiología, redacción) en el
+mismo orden para todas las condiciones de una conversación. Tras 5, 20 y 50 tareas la
+conversación se ramifica y Luna responde escenarios de `personality/escenarios.toml`: 4 fijos en
+los tres puntos (para medir el desgaste) y 6 más al final. Adherencia = fracción de criterios
+del escenario que cumple, según el juez.
+
+**Muestra.** 3 conversaciones (semillas 0, 1 y 2), 6 condiciones. Unidad: cada par
+(conversación, escenario), emparejado entre condiciones; al final hay 30, para el desgaste 12.
+Intervalos por bootstrap sobre esos pares, sin corregir por agrupamiento en conversaciones.
+
+**Criterios.**
+- **H1, la estructura sostiene la persona.** A las 50 tareas, estructura − constitución con IC95
+  por encima de −0.05 (no peor por más de 0.05) **y** estructura − nombre con IC95 > 0.
+- **H2, se desgasta menos.** La caída de adherencia de la tarea 5 a la 50 en los 4 escenarios
+  fijos es menor con estructura que con constitución (IC95 de la diferencia de caídas > 0).
+- **H3, juntas son mejor.** A las 50 tareas, ambas − constitución con IC95 > 0.
+- **H4, el testigo que nombra.** A las 50 tareas, testigo − recordatorio > 0 **y**
+  testigo − estructura > 0 (los dos IC95).
+
+**Límites que ya sé.** Juez y Luna son el mismo modelo; tres conversaciones dan intervalos
+anchos; la estructura viene de 30 intercambios generados con la constitución, no de la vida
+real de Luna; la estructura no sigue creciendo durante el trabajo.
+
+**Lo que corrí antes.** Solo pruebas sin el modelo real: un modo simulado con respuestas
+fijas y un servidor falso de Ollama, para revisar que el cuaderno arranca, guarda y retoma. No
+vi ningún dato del modelo real.
+
+**Cómo se corre:** abrir `experiments/e7b_colab.ipynb` en Colab con GPU y *Ejecutar todas*; en
+local, `python experiments/e7b_persona_llm.py --modelo qwen3.5:9b`.
