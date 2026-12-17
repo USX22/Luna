@@ -9,6 +9,8 @@ it on CPU, without a language model:
   from co-activation + unresolved contradiction, lateral inhibition, pruning that archives).
 - `control`: the constitution agent (Luna today: fixed constitution + self-model updated by
   reflection + flat episodic memory). This is the control group.
+- `accion` (E8): acting and conditioning, a common base of rewards, and self nuclei
+  born by the bridge rule that predict the agent's own responses and enter its choices.
 - `metricas`: measures that separate "structural self" from "self by instructions".
 - `fuente_memoria`: runs the structural agent on Luna's real memory (local only).
 """

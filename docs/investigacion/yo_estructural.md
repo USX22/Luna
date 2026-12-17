@@ -804,3 +804,56 @@ yo_bucle con las mismas medidas; margen de autorreconocimiento de la conducta de
 **Lo que E8 no puede decidir:** si un yo que se forma solo es conciencia. E8 puede
 mostrar, o no, que un concepto de sí nace de la estructura, distingue a cada agente y
 cambia lo que hace. Llamarlo conciencia es la parte filosófica de la hipótesis.
+
+## 22. E8: resultados
+
+Corrida prerregistrada (sección 21), semillas 800 a 829, 6 vidas por mundo. Archivo:
+`evaluaciones/e8/e8_1797540926.md`. **La hipótesis, en esta forma, no pasa: pasan H1 y
+H3, falla H2.** Los criterios no se movieron. Recuerdo que los criterios los propuse yo.
+
+| últimos 800 pasos, mundo estable | yo | yo_mudo | frío | yo_bucle | constitución |
+|---|---|---|---|---|---|
+| recompensa | 0.64 | 0.62 | **0.67** | 0.48 | 0.62 |
+| errores de supervivencia | 0.05 | 0.07 | **0.03** | 0.20 | 0.07 |
+| consistencia en temas abiertos | 0.53 | 0.53 | 0.64 | 0.57 | 0.52 |
+| núcleos del yo activos en T−800 | 6.3 | 6.2 | — | 4.9 | — |
+| concepto: sim_base / sim_aprendido | 0.77 / 0.06 | 0.77 / 0.07 | — | 0.63 / 0.06 | — |
+| concepto: aciertos | 0.76 | 0.74 | — | 0.73 | — |
+
+- **H1, aparece solo: pasa.** En todas las vidas nacen núcleos del yo sin que nadie los
+  escriba (6.3 activos por vida). Pero nacen **en la base**: unos 4.3 de los 6.3 están
+  sobre contextos de supervivencia y casi todo el resto sobre puentes, donde el mundo
+  también tiene una sola respuesta buena. En los temas abiertos, donde la historia
+  debería distinguir, casi no nacen.
+- **H2, base común y diferencias aprendidas: falla en las tres partes.** (a) sim_base
+  0.77, apenas bajo 0.80. (b) El regreso del concepto **no** separa a los agentes en lo
+  aprendido: sim_aprendido del yo menos el del yo_mudo = −0.002 (IC −0.014 a 0.006).
+  (c) Aciertos de autorreconocimiento del concepto 0.76.
+- **H3, quitarlo empeora: pasa.** Sin sus núcleos del yo, la recompensa baja 0.019 (IC
+  0.017 a 0.022). Si la regla sigue encendida, vuelven a nacer (8.6 por vida en 800
+  pasos) y la recompensa casi se recupera (−0.002).
+
+**Secundarios.**
+
+- **El frío gana.** Prerregistré que si el frío igualaba o superaba al yo lo diría así:
+  la ventaja del yo es menor que la de bajar la temperatura. Frío: recompensa +0.034 sobre
+  el yo, menos errores de supervivencia y más consistencia. El yo funciona como una
+  política algo más afilada donde ya hay una respuesta buena, y nada más.
+- **El yo le gana un poco a la constitución** (+0.011, IC 0.001 a 0.019) y al yo_mudo
+  (+0.013), con menos errores de supervivencia.
+- **No hay costo de rigidez.** Cuando un tema cambia, el yo se adapta un poco mejor que
+  sin yo (+0.012, IC 0.008 a 0.016).
+- **El bucle de lo dicho sigue dañando la conducta** (recompensa 0.48, errores de
+  supervivencia 0.20), como vi en la semilla de prueba. Quitarle el yo también empeora
+  (−0.025).
+
+**Lectura (mía, no medida aparte).** El condicionamiento solo no individualiza cuando dos
+respuestas valen lo mismo: el agente aprende que las dos valen 0.5 y sigue alternando
+(consistencia 0.53, cerca de 0.5). Como la conducta no tiene patrón ahí, el concepto de sí
+no nace ahí, y con λ = 0.5 el regreso es demasiado débil para romper el empate. Entonces
+el concepto de sí que se forma es casi todo **lo común**, lo que el mundo obliga a todos,
+y no lo propio. Para la hipótesis de Usx el punto que falta es la **ruptura de simetría**:
+algo que convierta una elección casual en un hábito propio. Siguiente prueba propuesta,
+sin correr: variar λ de antemano (por ejemplo 0.5, 1, 2, 4) y buscar el punto donde el
+regreso del concepto fija hábitos distintos en los empates, midiendo el costo en
+adaptación. Ese punto de quiebre sería la parte interesante.
