@@ -319,3 +319,35 @@ peso y distintiva, la variante sin tope de peso y la continuidad a 3000 pasos.
 métricas. Si queda entre ellas, pasar C1 y C2 a la vez no está garantizado, porque la
 parte por peso es casi igual entre agentes y puede bajar el margen por debajo del de la
 constitución.
+
+## 12. E7d: resultados
+
+Corrido el 2026-12-17, 30 mundos nuevos × 6 vidas, 7 minutos en CPU. Datos en
+`evaluaciones/e7/e7d_1797471823.{json,md}`. Nada se cambió entre el prerregistro y la
+corrida.
+
+| | estructural, peso | estructural, distintivo | **estructural, combinado** | constitución |
+|---|---|---|---|---|
+| se reconoce a sí misma | 1.00 | 0.99 | 0.99 | 1.00 |
+| margen de autorreconocimiento | 0.04 | 0.41 | **0.29** | 0.22 |
+| parecido entre agentes distintos | 0.91 | 0.20 | 0.44 | 0.60 |
+| continuidad 1000 pasos | 1.00 | 0.96 | **0.98** | 1.00 |
+| continuidad 3000 pasos (no decide) | 0.90 | 0.49 | 0.64 | 1.00 |
+| yo justo después de la lesión | 0.91 | 0.80 | 0.84 | 1.00 |
+| yo 800 pasos después de la lesión | 0.99 | 0.90 | **0.95** | 1.00 |
+
+**Decisión prerregistrada: la hipótesis pasa.**
+
+- **C1 pasa:** margen 0.29 frente a 0.22 de la constitución; diferencia 0.06, IC 95 % de
+  0.04 a 0.09; 99 % de aciertos.
+- **C2 pasa:** continuidad a 1000 pasos 0.98; tras la lesión vuelve a 0.95.
+
+Un yo leído solo de la estructura, con un núcleo estable y un borde distintivo, se
+distingue de otras vidas mejor que una constitución exacta y se rehace solo después de
+perder una cuarta parte de su memoria. Límites: la ventaja en distinción es modesta; a
+3000 pasos el yo combinado ya se movió bastante (0.64), mientras la constitución no se
+mueve nunca; y es un mundo sintético sin lenguaje.
+
+Usx pidió después que la parte estable también nazca de la estructura pero más lenta
+(sección 13). En E7d la parte estable ya sale de la estructura (los pesos de los núcleos),
+pero a la misma velocidad que el resto.
