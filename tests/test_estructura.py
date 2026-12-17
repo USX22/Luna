@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 
 from ia.estructura import metricas as M
 from ia.estructura.control import ConstitutionSelf, ControlParams
@@ -139,3 +140,23 @@ def test_real_memory_adapter_on_a_toy_database(tmp_path):
     assert d["conteo"]["raices"] >= 2
     words = {w for n in d["nucleos"] for w in n["palabras"]}
     assert {"neuronas", "radiohead"} & words
+
+
+def test_distinctive_self_cancels_what_is_shared():
+    """With equal weights the distinctive self is empty; raising one nucleus makes it
+    point to that nucleus."""
+    agent = StructuralSelf(8, 2, Params(), seed=0)
+    eye = np.eye(8)
+    for i in range(3):
+        agent.step(eye[i], np.zeros(2))
+    act = agent.active()
+    assert len(act) == 3
+    for n in act:
+        n.w = 1.0
+    assert np.allclose(agent.self_vector("distintivo"), 0.0)
+    act[1].w = 1.5
+    d = agent.self_vector("distintivo")
+    assert d @ act[1].proto > 0.8
+    assert agent.self_vector("peso") @ act[1].proto < d @ act[1].proto
+    with pytest.raises(ValueError):
+        agent.self_vector("otro")

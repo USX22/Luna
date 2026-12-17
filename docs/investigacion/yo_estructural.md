@@ -255,3 +255,40 @@ finales que el original.
 Se informan también, sin que cuenten para la decisión: la lectura por peso, la variante
 sin tope de peso y la continuidad a 3000 pasos. La constitución tiene continuidad 1.0 por
 construcción y describe exactamente la biografía, así que C1 es una prueba difícil.
+
+## 10. E7c: resultados
+
+Corrido el 2026-12-17, 30 mundos × 6 vidas, 8 minutos en CPU. Datos en
+`evaluaciones/e7/e7c_1797466737.{json,md}`. Nada se cambió entre el prerregistro y la
+corrida.
+
+| | estructural, peso | estructural, distintivo | constitución |
+|---|---|---|---|
+| se reconoce a sí misma | 1.00 | 0.99 | 1.00 |
+| margen de autorreconocimiento | 0.05 | **0.40** | 0.26 |
+| parecido entre agentes distintos | 0.90 | 0.21 | 0.57 |
+| continuidad 1000 pasos | 1.00 | 0.96 | 1.00 |
+| continuidad 3000 pasos (no decide) | 0.90 | 0.50 | 1.00 |
+| yo justo después de la lesión | 0.91 | 0.82 | 1.00 |
+| yo 800 pasos después de la lesión | 0.99 | **0.88** | 1.00 |
+
+**Decisión prerregistrada: la hipótesis no pasa, por poco.**
+
+- **C1, distintivo: pasa.** El margen del yo distintivo supera al de la constitución por
+  0.14 (IC 95 % de 0.10 a 0.18), con 99 % de aciertos. Una estructura sin ninguna
+  descripción de sí misma distingue su vida de las demás mejor que una constitución que
+  describe esa vida con exactitud.
+- **C2, se mantiene: no pasa.** La continuidad a 1000 pasos cumple (0.96), pero tras una
+  lesión del 25 % el yo distintivo vuelve a 0.88, por debajo del 0.90 fijado.
+
+Lo que esto enseña, más allá del sí o no: **la misma estructura da dos yoes, y cada uno
+tiene una de las dos propiedades.** Leído por peso, el yo es estable y resistente pero
+casi igual al de cualquier otro agente. Leído por lo distintivo, es propio pero cambia
+mucho con el tiempo (0.50 a 3000 pasos) y se recupera peor del daño. Lo que hace única a
+una vida es justamente lo que más se mueve. Sin tope de peso (variante que no decide), el
+yo distintivo se recupera a 0.94 y se mantiene más (0.69 a 3000), con el mismo margen;
+eso sugiere que el tope de peso, que se puso para evitar obsesiones, es parte del costo.
+
+Siguiente paso posible, a prerregistrar aparte: un yo que combine las dos lecturas (un
+núcleo estable más un borde distintivo) y un mecanismo de consolidación que proteja lo
+distintivo del daño.
