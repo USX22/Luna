@@ -1,7 +1,7 @@
 """Revisa, antes de correr E7b, que Ollama use la GPU y estima cuánto tardará.
 
     python experiments/e7b_colab_check.py --modelo qwen3.5:9b
-Usa las mismas opciones que la corrida (ventana 32k, 300 tokens, sin razonamiento) y desglosa
+Usa las mismas opciones que la corrida (ventana 8k, 300 tokens, sin razonamiento) y desglosa
 en qué se va el tiempo de cada llamada: carga del modelo, lectura del prompt, generación y
 lo que queda fuera de esas tres.
 """
@@ -17,7 +17,7 @@ import urllib.request
 CALLS_PER_CONV = 30 + 6 * (50 + 2 * (4 * 3 + 6))
 PROMPT_TOKENS_PER_CONV = 4_000_000   # upper bound: every call rereads its whole conversation
 OUT_TOKENS_PER_CALL = 200
-MAX_HOURS = 10.0
+MAX_HOURS_PER_CONV = 1.5   # v2 measured about 1 h per conversation on an L4
 FILLER = ("Luna conversa con Usx sobre su trabajo, sus dudas y lo que aprendió en el día. "
           "Repasan una lista de tareas, comparan dos opciones y deciden con calma. ")
 
@@ -65,7 +65,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--modelo", default="qwen3.5:9b")
     ap.add_argument("--host", default="http://127.0.0.1:11434")
-    ap.add_argument("--contexto", type=int, default=32768)
+    ap.add_argument("--contexto", type=int, default=8192)
     ap.add_argument("--conversaciones", type=int, default=3)
     a = ap.parse_args()
     if not ollama_up(a.host):
@@ -89,10 +89,11 @@ def main() -> None:
     show("prompt largo", long)
     if statistics.median(d["dentro_sin_explicar"] + d["fuera_de_ollama"] for d in short) > 3:
         # does the lost time depend on the window? (reloads the model once, then compares)
-        chat(a.host, a.modelo, "Hola", 8192)
-        show("respuesta corta con ventana 8192", parts(chat(
+        alt = 32768 if a.contexto != 32768 else 8192
+        chat(a.host, a.modelo, "Hola", alt)
+        show(f"respuesta corta con ventana {alt}", parts(chat(
             a.host, a.modelo, "Explica en un párrafo qué es la variabilidad de la "
-            "frecuencia cardiaca.", 8192)))
+            "frecuencia cardiaca.", alt)))
     try:
         ps = subprocess.run(["ollama", "ps"], capture_output=True, text=True).stdout
     except FileNotFoundError:
@@ -112,7 +113,8 @@ def main() -> None:
     print(f"genera {gen_tps:.1f} tokens/s; lee {prompt_tps:.0f} tokens/s{' (supuesto)' if assumed else ''}; "
           f"tiempo extra por llamada {extra:.1f} s; razonamiento: "
           f"{'SÍ (' + str(thinking) + ' caracteres)' if thinking else 'no'}")
-    print(f"unas {calls} llamadas: del orden de {hours:.1f} horas (cálculo aproximado)")
+    print(f"unas {calls} llamadas: del orden de {hours:.1f} horas (cálculo aproximado); "
+          f"se puede partir en varias sesiones, retoma desde Drive")
 
     problems = []
     if ps and "100% GPU" not in ps:
@@ -129,8 +131,8 @@ def main() -> None:
         problems.append("Ollama pierde tiempo dentro de cada llamada sin leer ni generar")
     if not assumed and prompt_tps < 300:
         problems.append("lee el prompt muy lento")
-    if hours > MAX_HOURS:
-        problems.append(f"tardaría más de {MAX_HOURS:.0f} horas")
+    if hours > MAX_HOURS_PER_CONV * a.conversaciones:
+        problems.append(f"tardaría más de {MAX_HOURS_PER_CONV * a.conversaciones:.0f} horas")
     if problems:
         print("\nOJO: " + "; ".join(problems) + ". No corras la celda 7; manda esta salida a Claude.")
     else:

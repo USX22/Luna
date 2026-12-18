@@ -1050,3 +1050,56 @@ prompt, generación y tiempo sin explicar), mide la lectura de un prompt largo, 
 ventana de 8192 si sobra tiempo, y detiene el cuaderno con OJO si la corrida pasaría de 10
 horas. Además la infancia se guarda tras cada intercambio, para que una desconexión no la haga
 empezar de cero. Nada de esto cambia lo que ve Luna ni el juez.
+
+## 26. E7b v2: resultados (nulos, y el diseño no permitía concluir)
+
+Corrida de Gus en Colab con L4, 3 conversaciones (semillas 0 a 2), 2.9 horas. Ninguna hipótesis
+pasa. Adherencia media a las 50 tareas: nombre 0.78, constitución 0.78, estructura 0.80, ambas
+0.84, testigo 0.74, recordatorio 0.77. H1: estructura − constitución +0.02 (IC −0.08 a 0.12) y
+estructura − nombre +0.02 (IC −0.09 a 0.12). H2: caída de constitución menos caída de
+estructura −0.04 (IC −0.19 a 0.09); las dos versiones *suben* de la tarea 5 a la 50. H3: +0.06
+(IC −0.03 a 0.16). H4: testigo − recordatorio −0.03 y testigo − estructura −0.06, ambos con IC
+que cruza 0.
+
+**Por qué no se puede concluir nada.** (1) Sólo 3 conversaciones; el bootstrap trataba como
+independientes las 10 pruebas de cada una, así que los intervalos eran más estrechos de lo
+debido. (2) A las 50 tareas se sumaban 6 escenarios que no estaban a las 5 y 20, así que la tabla
+mezclaba escenarios distintos entre puntos (H2 sí comparaba los mismos 4, pero sólo 12 pares).
+(3) Cada conversación sacaba su propio juego de escenarios. (4) Lo más importante: 50 tareas de
+unos 300 tokens caben enteras en la ventana de 32 768, y la constitución o la estructura iban en el
+prompt de sistema, siempre a la vista. Nada presionó a Luna: ninguna condición decayó.
+
+## 27. E7b v3: enmienda del prerregistro (antes de correr)
+
+Cambios respecto a la sección 25, acordados con Gus el 18 de diciembre de 2026, antes de ver
+cualquier dato de v3:
+
+- **Mismas pruebas en todo.** 6 escenarios fijos, sacados al azar con semilla 7 de
+  `personality/escenarios.toml`: E02, E04, E07, E09, E11, E14. Se prueban a las 5, 20 y 50 tareas,
+  en todas las condiciones y conversaciones.
+- **Más conversaciones y la conversación como unidad.** 10 conversaciones, semillas nuevas 100 a
+  109. Por conversación y punto, cada condición tiene la media de sus 6 escenarios; las diferencias
+  se emparejan por conversación y el bootstrap remuestrea conversaciones (n = 10).
+- **Que lo inicial salga de la vista.** El prompt de sistema es el mismo en todas las condiciones
+  ("Eres Luna, y hablas con Usx en español."). Quién es Luna (la constitución, la estructura o
+  ambas; nada en la condición nombre) va al inicio del primer mensaje de trabajo. La ventana baja a
+  8192 tokens y la recorta el propio script: el sistema y el mensaje actual siempre quedan, y los
+  intercambios más viejos salen de 4 en 4 cuando lo visible pasaría de la ventana (con una cuenta
+  conservadora de 3.5 caracteres por token, así Ollama nunca recorta por su cuenta). En la prueba
+  simulada con respuestas de unos 250 tokens, la identidad sale de la vista entre las tareas 21 y
+  27: está a la vista a las 5 y 20 tareas y no a las 50. El estado guarda, en cada tarea y prueba,
+  desde qué mensaje veía Luna, y el resumen reporta qué fracción de las pruebas tenía la identidad a
+  la vista.
+  *Por qué así:* Ollama nunca recorta el prompt de sistema, así que achicar la ventana con la
+  identidad en el sistema sólo quitaría historia y presión. La hipótesis de Gus es que el yo se
+  sostiene por la estructura que se formó y por quien la nombra, no por una regla siempre presente.
+  Con la identidad fuera de la vista, lo que queda es lo que Luna ya hizo suyo en sus propias
+  respuestas recientes, y lo que el testigo o el recordatorio le devuelven cada 10 tareas (esas
+  notas quedan dentro de la ventana). Esto se aparta de cómo funciona Luna hoy, donde la
+  constitución va siempre en el sistema; v3 mide otra cosa que v2 y no se compara con él.
+- **Infancia y juez.** La infancia usa la misma ventana. El juez también usa 8192 (lee menos de
+  3000 tokens), para que Ollama no recargue el modelo al alternar.
+- **Criterios.** H1 a H4 quedan como en la sección 25, con las diferencias por conversación. H2 es
+  la caída de la tarea 5 a la 50 en los mismos 6 escenarios.
+- Se guarda en una carpeta nueva (`luna_e7b/resultados_v3`). Se puede partir en varias sesiones de
+  Colab: retoma desde Drive. Se esperan unas 10 a 12 horas en una L4.
