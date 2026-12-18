@@ -1033,7 +1033,7 @@ vi ningún dato del modelo real.
 local, `python experiments/e7b_persona_llm.py --modelo qwen3.5:9b`.
 
 **Desviación operativa (18 dic 2026, antes de tener resultados).** En la primera corrida de
-Usx en Colab con L4, la prueba rápida tardó 42 s por respuesta (unas 28 horas en total), señal
+Gus en Colab con L4, la prueba rápida tardó 42 s por respuesta (unas 28 horas en total), señal
 de que el modelo no corría entero en la GPU. Cambios, ninguno en condiciones, prompts,
 criterios ni modo de razonamiento: (1) Ollama se arranca con `pciutils` y `lshw` instalados, un
 solo turno en paralelo, un solo modelo cargado y atención flash (`e7b_colab_ollama.sh`);
