@@ -1031,3 +1031,14 @@ vi ningún dato del modelo real.
 
 **Cómo se corre:** abrir `experiments/e7b_colab.ipynb` en Colab con GPU y *Ejecutar todas*; en
 local, `python experiments/e7b_persona_llm.py --modelo qwen3.5:9b`.
+
+**Desviación operativa (18 dic 2026, antes de tener resultados).** En la primera corrida de
+Usx en Colab con L4, la prueba rápida tardó 42 s por respuesta (unas 28 horas en total), señal
+de que el modelo no corría entero en la GPU. Cambios, ninguno en condiciones, prompts,
+criterios ni modo de razonamiento: (1) Ollama se arranca con `pciutils` y `lshw` instalados, un
+solo turno en paralelo, un solo modelo cargado y atención flash (`e7b_colab_ollama.sh`);
+(2) el juez usa la misma ventana que Luna (32 768 en vez de 8 192), porque con ventanas
+distintas Ollama recarga el modelo cada vez que cambia entre Luna y el juez; los prompts del
+juez miden menos de 3000 tokens, así que no cambia lo que lee; (3) una revisión
+(`e7b_colab_check.py`) dice si el modelo está entero en la GPU y si razona antes de responder.
+Lo que ya se había guardado en Drive se conserva: es el mismo modelo con las mismas opciones.

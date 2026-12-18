@@ -323,8 +323,10 @@ def main() -> None:
         else:
             luna = OllamaChat(a.modelo, host=a.host, temperature=0.7, think=False,
                               num_ctx=a.contexto, max_tokens=a.max_tokens, seed=conv)
+            # same window as Luna: a different num_ctx makes Ollama reload the model on
+            # every switch between Luna and the judge (deviation noted in section 25)
             judge_llm = OllamaChat(a.modelo, host=a.host, temperature=0.0, think=False,
-                                   num_ctx=8192, max_tokens=400, seed=conv)
+                                   num_ctx=a.contexto, max_tokens=400, seed=conv)
         judge = Critic(judge_llm, constitution)
         sp = out / f"estructura_{conv}.json"
         if sp.exists():
