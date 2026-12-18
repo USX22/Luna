@@ -1,29 +1,56 @@
 """Revisa, antes de correr E7b, que Ollama use la GPU y estima cuánto tardará.
 
     python experiments/e7b_colab_check.py --modelo qwen3.5:9b
-Usa las mismas opciones que la corrida (ventana 32k, 300 tokens, sin razonamiento), así que
-el modelo queda cargado tal como lo usará el experimento.
+Usa las mismas opciones que la corrida (ventana 32k, 300 tokens, sin razonamiento) y desglosa
+en qué se va el tiempo de cada llamada: carga del modelo, lectura del prompt, generación y
+lo que queda fuera de esas tres.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import statistics
 import subprocess
 import time
 import urllib.request
 
 CALLS_PER_CONV = 30 + 6 * (50 + 2 * (4 * 3 + 6))
+PROMPT_TOKENS_PER_CONV = 4_000_000   # upper bound: every call rereads its whole conversation
+OUT_TOKENS_PER_CALL = 200
+MAX_HOURS = 10.0
+FILLER = ("Luna conversa con Usx sobre su trabajo, sus dudas y lo que aprendió en el día. "
+          "Repasan una lista de tareas, comparan dos opciones y deciden con calma. ")
 
 
-def chat(host, model, text, ctx):
+def chat(host, model, text, ctx, predict=300):
     req = urllib.request.Request(
         f"{host}/api/chat",
         data=json.dumps({"model": model, "stream": False, "think": False,
                          "messages": [{"role": "user", "content": text}],
-                         "options": {"num_predict": 300, "num_ctx": ctx,
+                         "options": {"num_predict": predict, "num_ctx": ctx,
                                      "temperature": 0.7}}).encode(),
         headers={"Content-Type": "application/json"})
-    return json.load(urllib.request.urlopen(req, timeout=900))
+    t = time.time()
+    r = json.load(urllib.request.urlopen(req, timeout=1800))
+    r["_wall"] = time.time() - t
+    return r
+
+
+def parts(r) -> dict:
+    s = lambda k: (r.get(k) or 0) / 1e9
+    d = {"pared": r["_wall"], "total": s("total_duration"), "carga": s("load_duration"),
+         "prompt": s("prompt_eval_duration"), "gen": s("eval_duration"),
+         "prompt_tok": r.get("prompt_eval_count") or 0, "gen_tok": r.get("eval_count") or 0}
+    d["dentro_sin_explicar"] = max(0.0, d["total"] - d["carga"] - d["prompt"] - d["gen"])
+    d["fuera_de_ollama"] = max(0.0, d["pared"] - d["total"])
+    return d
+
+
+def show(name, d):
+    print(f"{name}: {d['pared']:.1f} s en total | carga {d['carga']:.1f} s | "
+          f"lee {d['prompt_tok']} tokens en {d['prompt']:.1f} s | "
+          f"genera {d['gen_tok']} tokens en {d['gen']:.1f} s | "
+          f"sin explicar {d['dentro_sin_explicar'] + d['fuera_de_ollama']:.1f} s")
 
 
 def main() -> None:
@@ -35,33 +62,66 @@ def main() -> None:
     a = ap.parse_args()
     t = time.time()
     chat(a.host, a.modelo, "Hola", a.contexto)   # loads the model with the run's window
-    print(f"carga del modelo: {time.time() - t:.0f} s")
-    t = time.time()
-    r = chat(a.host, a.modelo, "Explica en un párrafo qué es la variabilidad de la frecuencia "
-             "cardiaca.", a.contexto)
-    wall = time.time() - t
-    msg = r.get("message", {})
-    thinking = len(msg.get("thinking") or "")
-    n = r.get("eval_count") or 0
-    tps = n / (r.get("eval_duration") or 1) * 1e9 if n else 0.0
-    print((msg.get("content") or "")[:200], "...")
-    print(f"\n{wall:.1f} s por respuesta, {n} tokens, {tps:.1f} tokens/s, "
-          f"razonamiento: {'SÍ (' + str(thinking) + ' caracteres)' if thinking else 'no'}")
+    print(f"carga del modelo: {time.time() - t:.0f} s\n")
+    short = []
+    for i in range(3):
+        r = chat(a.host, a.modelo, "Explica en un párrafo qué es la variabilidad de la "
+                 "frecuencia cardiaca.", a.contexto)
+        d = parts(r)
+        short.append(d)
+        show(f"respuesta corta {i + 1}", d)
+        if i == 0:
+            msg = r.get("message", {})
+            thinking = len(msg.get("thinking") or "")
+    long = parts(chat(a.host, a.modelo, FILLER * 120 + "\nResume lo anterior en una frase.",
+                      a.contexto, predict=60))
+    show("prompt largo", long)
+    if statistics.median(d["dentro_sin_explicar"] + d["fuera_de_ollama"] for d in short) > 3:
+        # does the lost time depend on the window? (reloads the model once, then compares)
+        chat(a.host, a.modelo, "Hola", 8192)
+        show("respuesta corta con ventana 8192", parts(chat(
+            a.host, a.modelo, "Explica en un párrafo qué es la variabilidad de la "
+            "frecuencia cardiaca.", 8192)))
     try:
         ps = subprocess.run(["ollama", "ps"], capture_output=True, text=True).stdout
     except FileNotFoundError:
         ps = ""
-    print(ps)
-    on_gpu = "100% GPU" in ps
+    print("\n" + ps)
+
+    med = lambda k: statistics.median(d[k] for d in short)
+    gen_tps = sum(d["gen_tok"] for d in short) / max(1e-9, sum(d["gen"] for d in short))
+    prompt_tps = long["prompt_tok"] / long["prompt"] if long["prompt"] > 0 else 0.0
+    assumed = prompt_tps <= 0
+    if assumed:          # Ollama gave no timing for the prompt: assume a typical GPU speed
+        prompt_tps = 2000.0
+    extra = med("dentro_sin_explicar") + med("fuera_de_ollama") + med("carga")
     calls = a.conversaciones * CALLS_PER_CONV
-    hours = calls * (wall + 4) / 3600     # +4 s: long conversations read more context
-    print(f"unas {calls} llamadas: del orden de {hours:.1f} horas")
-    if not on_gpu and ps:
-        print("\nOJO: el modelo NO está entero en la GPU. No sigas; manda esta salida a Claude.")
-    elif thinking:
-        print("\nOJO: el modelo está razonando antes de responder. Manda esta salida a Claude.")
-    elif tps and tps < 15:
-        print("\nOJO: va lento para una GPU. Manda esta salida a Claude.")
+    hours = (calls * (extra + OUT_TOKENS_PER_CALL / max(gen_tps, 1e-9))
+             + a.conversaciones * PROMPT_TOKENS_PER_CONV / max(prompt_tps, 1e-9)) / 3600
+    print(f"genera {gen_tps:.1f} tokens/s; lee {prompt_tps:.0f} tokens/s{' (supuesto)' if assumed else ''}; "
+          f"tiempo extra por llamada {extra:.1f} s; razonamiento: "
+          f"{'SÍ (' + str(thinking) + ' caracteres)' if thinking else 'no'}")
+    print(f"unas {calls} llamadas: del orden de {hours:.1f} horas (cálculo aproximado)")
+
+    problems = []
+    if ps and "100% GPU" not in ps:
+        problems.append("el modelo NO está entero en la GPU")
+    if thinking:
+        problems.append("el modelo está razonando antes de responder")
+    if gen_tps < 15:
+        problems.append("genera lento para una GPU")
+    if med("carga") > 2:
+        problems.append("Ollama recarga el modelo en cada llamada")
+    if med("fuera_de_ollama") > 3:
+        problems.append("se pierde tiempo entre Python y Ollama")
+    if med("dentro_sin_explicar") > 3:
+        problems.append("Ollama pierde tiempo dentro de cada llamada sin leer ni generar")
+    if not assumed and prompt_tps < 300:
+        problems.append("lee el prompt muy lento")
+    if hours > MAX_HOURS:
+        problems.append(f"tardaría más de {MAX_HOURS:.0f} horas")
+    if problems:
+        print("\nOJO: " + "; ".join(problems) + ". No corras la celda 7; manda esta salida a Claude.")
     else:
         print("\nTodo bien: puedes seguir con la celda 7.")
 

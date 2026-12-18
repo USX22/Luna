@@ -1042,3 +1042,11 @@ distintas Ollama recarga el modelo cada vez que cambia entre Luna y el juez; los
 juez miden menos de 3000 tokens, así que no cambia lo que lee; (3) una revisión
 (`e7b_colab_check.py`) dice si el modelo está entero en la GPU y si razona antes de responder.
 Lo que ya se había guardado en Drive se conserva: es el mismo modelo con las mismas opciones.
+
+**Segunda nota operativa (18 dic 2026, aún sin resultados).** Con el arreglo anterior el
+modelo quedó entero en la GPU (38 tokens/s), pero cada respuesta corta seguía tardando 43 s, y
+generar sólo explica unos 5 s. La revisión ahora desglosa cada llamada (carga, lectura del
+prompt, generación y tiempo sin explicar), mide la lectura de un prompt largo, compara con una
+ventana de 8192 si sobra tiempo, y detiene el cuaderno con OJO si la corrida pasaría de 10
+horas. Además la infancia se guarda tras cada intercambio, para que una desconexión no la haga
+empezar de cero. Nada de esto cambia lo que ve Luna ni el juez.

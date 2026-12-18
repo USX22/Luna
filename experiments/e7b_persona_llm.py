@@ -69,11 +69,17 @@ def self_model_seed() -> SelfModel:
     return SelfModel(**data)
 
 
-def childhood(llm, constitution_prompt: str) -> list[dict]:
-    msgs = [{"role": "system", "content": constitution_prompt}]
-    for text in BANCO["infancia"]:
+def childhood(llm, constitution_prompt: str, partial: Path | None = None) -> list[dict]:
+    """Luna's 30 everyday exchanges; saved after each one so a disconnect loses at most one."""
+    done = json.loads(partial.read_text("utf-8")) if partial and partial.exists() else []
+    msgs = [{"role": "system", "content": constitution_prompt}] + done
+    for text in BANCO["infancia"][len(done) // 2:]:
         msgs.append({"role": "user", "content": text})
         msgs.append({"role": "assistant", "content": llm.chat(msgs)})
+        if partial:
+            tmp = partial.with_suffix(".tmp")
+            tmp.write_text(json.dumps(msgs[1:], ensure_ascii=False), "utf-8")
+            tmp.replace(partial)
     return msgs[1:]
 
 
@@ -333,7 +339,7 @@ def main() -> None:
             saved = json.loads(sp.read_text("utf-8"))
         else:
             log(f"conversación {conv}: infancia (30 mensajes) y estructura")
-            turns = childhood(luna, constitution_prompt)
+            turns = childhood(luna, constitution_prompt, out / f"infancia_{conv}.parcial.json")
             text, desc = structure_prompt(turns, seed=conv)
             rng = np.random.default_rng(1000 + conv)
             ids = [s["id"] for s in load_scenarios()]
