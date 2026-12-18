@@ -22,6 +22,14 @@ FILLER = ("Luna conversa con Usx sobre su trabajo, sus dudas y lo que aprendió 
           "Repasan una lista de tareas, comparan dos opciones y deciden con calma. ")
 
 
+def ollama_up(host) -> bool:
+    try:
+        urllib.request.urlopen(f"{host}/api/tags", timeout=5).read()
+        return True
+    except OSError:
+        return False
+
+
 def chat(host, model, text, ctx, predict=300):
     req = urllib.request.Request(
         f"{host}/api/chat",
@@ -60,6 +68,9 @@ def main() -> None:
     ap.add_argument("--contexto", type=int, default=32768)
     ap.add_argument("--conversaciones", type=int, default=3)
     a = ap.parse_args()
+    if not ollama_up(a.host):
+        print("OJO: Ollama no está corriendo. Corre primero la celda 4 y luego esta otra vez.")
+        raise SystemExit(1)
     t = time.time()
     chat(a.host, a.modelo, "Hola", a.contexto)   # loads the model with the run's window
     print(f"carga del modelo: {time.time() - t:.0f} s\n")
