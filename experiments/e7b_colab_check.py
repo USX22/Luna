@@ -84,6 +84,10 @@ def main() -> None:
         if i == 0:
             msg = r.get("message", {})
             thinking = len(msg.get("thinking") or "")
+    # the first long prompt after a cold start also warms the GPU's large-batch kernels
+    # (seen 18 Dec: 344 tokens/s cold against 2790 warm), so measure the second one
+    chat(a.host, a.modelo, FILLER * 119 + "\nResume lo anterior en una frase.", a.contexto,
+         predict=5)
     long = parts(chat(a.host, a.modelo, FILLER * 120 + "\nResume lo anterior en una frase.",
                       a.contexto, predict=60))
     show("prompt largo", long)
@@ -100,6 +104,7 @@ def main() -> None:
         ps = ""
     print("\n" + ps)
 
+    short = short[1:] if len(short) > 1 else short   # the first one pays the cold start
     med = lambda k: statistics.median(d[k] for d in short)
     gen_tps = sum(d["gen_tok"] for d in short) / max(1e-9, sum(d["gen"] for d in short))
     prompt_tps = long["prompt_tok"] / long["prompt"] if long["prompt"] > 0 else 0.0
