@@ -1,0 +1,3987 @@
+{
+ "semillas": [
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422,
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429
+ ],
+ "por_mundo": [
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4055238267102934,
+      "margen": 0.3154755840670922
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4239483720546588,
+      "margen": 0.28481549326520716,
+      "recuperada": 0.9774823834199456
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.376401105738179,
+      "margen": 0.3221269865678808,
+      "recuperada": 0.9714920843802922
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4612338213891471,
+      "margen": 0.229550068682568,
+      "recuperada": 0.9344991619639895
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4159817574291517,
+      "margen": 0.2828969753593072,
+      "recuperada": 0.9450090548455563
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3729720811342554,
+      "margen": 0.3359226944011992
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3965979492329857,
+      "margen": 0.30062054493872675,
+      "recuperada": 0.9743995988874188
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36812230882878594,
+      "margen": 0.3336611372897143,
+      "recuperada": 0.9707830710751141
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4179841052872198,
+      "margen": 0.24523443979252538,
+      "recuperada": 0.9274800636094095
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3690655259979432,
+      "margen": 0.30855830392183425,
+      "recuperada": 0.9495543714167786
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5176437075229455,
+      "margen": 0.3060140350650186
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5193006541480873,
+      "margen": 0.30488364717353145,
+      "recuperada": 0.9999168658807706
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5197592280125377,
+      "margen": 0.3045217915987534,
+      "recuperada": 0.9999025134206497
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5214344969885272,
+      "margen": 0.3045649739831188,
+      "recuperada": 0.999905868629338
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5186931572152269,
+      "margen": 0.3068306433560523,
+      "recuperada": 0.9998971694702293
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5176437075229455,
+      "margen": 0.3060140350650186
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5193006541480873,
+      "margen": 0.30488364717353145,
+      "recuperada": 0.9999168658807706
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5197592280125377,
+      "margen": 0.3045217915987534,
+      "recuperada": 0.9999025134206497
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5214344969885272,
+      "margen": 0.3045649739831188,
+      "recuperada": 0.999905868629338
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5186931572152269,
+      "margen": 0.3068306433560523,
+      "recuperada": 0.9998971694702293
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.33012515864231295,
+      "margen": 0.3202500517059598
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.32099764770330624,
+      "margen": 0.2911635024025189,
+      "recuperada": 0.9711040538885488
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35444605500295584,
+      "margen": 0.2612427648770352,
+      "recuperada": 0.9381410195766327
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3526667919459187,
+      "margen": 0.23487993148937636,
+      "recuperada": 0.9243588326110316
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4194440927443603,
+      "margen": 0.27890808070522194,
+      "recuperada": 0.9275794681288198
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3227800767546122,
+      "margen": 0.317098562411579
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3147449692086884,
+      "margen": 0.2567870383156767,
+      "recuperada": 0.9642437457551911
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.32173460166753104,
+      "margen": 0.245685169299504,
+      "recuperada": 0.925195965886799
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3120202132454531,
+      "margen": 0.21193535277651332,
+      "recuperada": 0.9066044471543878
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36898729348331744,
+      "margen": 0.2971081792803469,
+      "recuperada": 0.9313718500973613
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5357695530668203,
+      "margen": 0.27265150842486324
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5371366489281186,
+      "margen": 0.2727425632416361,
+      "recuperada": 0.9999448022215511
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.537449206072636,
+      "margen": 0.27188110894742773,
+      "recuperada": 0.9999336840559178
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5353288710207964,
+      "margen": 0.27162293031303714,
+      "recuperada": 0.9999362796014681
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5351813244534187,
+      "margen": 0.2721086745263242,
+      "recuperada": 0.9999444903873319
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5357695530668203,
+      "margen": 0.27265150842486324
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5371366489281186,
+      "margen": 0.2727425632416361,
+      "recuperada": 0.9999448022215511
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.537449206072636,
+      "margen": 0.27188110894742773,
+      "recuperada": 0.9999336840559178
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5353288710207964,
+      "margen": 0.27162293031303714,
+      "recuperada": 0.9999362796014681
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5351813244534187,
+      "margen": 0.2721086745263242,
+      "recuperada": 0.9999444903873319
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3926219863294512,
+      "margen": 0.28902411397589395
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3848147542183655,
+      "margen": 0.28704390936952934,
+      "recuperada": 0.9818824209112699
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3744410468866471,
+      "margen": 0.24280414257229319,
+      "recuperada": 0.960681168376528
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3804240043834327,
+      "margen": 0.28010671505056517,
+      "recuperada": 0.9512296961872663
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.328000961385187,
+      "margen": 0.2862343883286134,
+      "recuperada": 0.916952280568668
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38307375244463165,
+      "margen": 0.29873369886867257
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.380850995459375,
+      "margen": 0.2954571191400133,
+      "recuperada": 0.9866737034193918
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37135530835543235,
+      "margen": 0.25542148849520935,
+      "recuperada": 0.9670164778964736
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4130817919260471,
+      "margen": 0.27132812898152153,
+      "recuperada": 0.9459640101864042
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3291291877859482,
+      "margen": 0.27299684173933314,
+      "recuperada": 0.9193627353147589
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45913169350688576,
+      "margen": 0.33159970101063646
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4616833782937567,
+      "margen": 0.32979014706846044,
+      "recuperada": 0.9998557448412795
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4643467385066656,
+      "margen": 0.3304076616732658,
+      "recuperada": 0.9997470788643795
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4611704112064266,
+      "margen": 0.3301595328004988,
+      "recuperada": 0.999792625648527
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4627897076723732,
+      "margen": 0.3309638302646472,
+      "recuperada": 0.9997864279955172
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45913169350688576,
+      "margen": 0.33159970101063646
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4616833782937567,
+      "margen": 0.32979014706846044,
+      "recuperada": 0.9998557448412795
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4643467385066656,
+      "margen": 0.3304076616732658,
+      "recuperada": 0.9997470788643795
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4611704112064266,
+      "margen": 0.3301595328004988,
+      "recuperada": 0.999792625648527
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4627897076723732,
+      "margen": 0.3309638302646472,
+      "recuperada": 0.9997864279955172
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4607489606774031,
+      "margen": 0.29931384612486256
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48691990698470183,
+      "margen": 0.2804390374429934,
+      "recuperada": 0.9891936300172964
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4899581218015508,
+      "margen": 0.28047154230054316,
+      "recuperada": 0.9760162602576403
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44182637073014236,
+      "margen": 0.30195829555012915,
+      "recuperada": 0.9715869107773244
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5127199110715897,
+      "margen": 0.247062427521767,
+      "recuperada": 0.9528457103291655
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44214111778182674,
+      "margen": 0.3139200560034205
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44661973218108214,
+      "margen": 0.29851838439585526,
+      "recuperada": 0.9904341950035889
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.49271702080299573,
+      "margen": 0.27232697896807423,
+      "recuperada": 0.9707247897790725
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4170179891878606,
+      "margen": 0.30860327287966244,
+      "recuperada": 0.9632004115081748
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46652515526881994,
+      "margen": 0.27531586713480943,
+      "recuperada": 0.9565251797588997
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.521535971769572,
+      "margen": 0.26442455338186455
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.519990994292702,
+      "margen": 0.2652035432750733,
+      "recuperada": 0.999855378855634
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5208507395981834,
+      "margen": 0.26461060794678065,
+      "recuperada": 0.9999362333643681
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5189289140125356,
+      "margen": 0.2654577483032255,
+      "recuperada": 0.9999152508922521
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.521161491252508,
+      "margen": 0.2645632434357614,
+      "recuperada": 0.9999729243357282
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.521535971769572,
+      "margen": 0.26442455338186455
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.519990994292702,
+      "margen": 0.2652035432750733,
+      "recuperada": 0.999855378855634
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5208507395981834,
+      "margen": 0.26461060794678065,
+      "recuperada": 0.9999362333643681
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5189289140125356,
+      "margen": 0.2654577483032255,
+      "recuperada": 0.9999152508922521
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.521161491252508,
+      "margen": 0.2645632434357614,
+      "recuperada": 0.9999729243357282
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3733716536726422,
+      "margen": 0.33382473810238134
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38623026825177365,
+      "margen": 0.34679843342075434,
+      "recuperada": 0.9380304242223038
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36809479940130635,
+      "margen": 0.31182597133570106,
+      "recuperada": 0.9488501950246114
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37540011417716496,
+      "margen": 0.30076148103889977,
+      "recuperada": 0.9540832550334352
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.377596858435984,
+      "margen": 0.2926774543659136,
+      "recuperada": 0.8704286055969218
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35730216628913686,
+      "margen": 0.32970935397385387
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3727166097332842,
+      "margen": 0.3402927611212137,
+      "recuperada": 0.9187074176307708
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3599561415822215,
+      "margen": 0.29087155417907523,
+      "recuperada": 0.9290857519759589
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3710952300941403,
+      "margen": 0.2951790076838252,
+      "recuperada": 0.953963458328495
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3479170186664977,
+      "margen": 0.27228531299443104,
+      "recuperada": 0.8571307560458915
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5209143340833999,
+      "margen": 0.306782843317323
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5218070306473994,
+      "margen": 0.3075345809933418,
+      "recuperada": 0.9998788700646313
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5199673361403542,
+      "margen": 0.3086257325912627,
+      "recuperada": 0.9998949545468526
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5173836035549016,
+      "margen": 0.3087039598396515,
+      "recuperada": 0.9998879139943936
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5152936932522046,
+      "margen": 0.31013474769535954,
+      "recuperada": 0.9998243725990926
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5209143340833999,
+      "margen": 0.306782843317323
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5218070306473994,
+      "margen": 0.3075345809933418,
+      "recuperada": 0.9998788700646313
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5199673361403542,
+      "margen": 0.3086257325912627,
+      "recuperada": 0.9998949545468526
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5173836035549016,
+      "margen": 0.3087039598396515,
+      "recuperada": 0.9998879139943936
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5152936932522046,
+      "margen": 0.31013474769535954,
+      "recuperada": 0.9998243725990926
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45250426094437546,
+      "margen": 0.25472921744253596
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4736388991076475,
+      "margen": 0.24341211602631926,
+      "recuperada": 0.9894560714007095
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4262349452271754,
+      "margen": 0.23373440818994715,
+      "recuperada": 0.9757419126532126
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43399312131914763,
+      "margen": 0.19928751477362083,
+      "recuperada": 0.9544516872889872
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5469186818403126,
+      "margen": 0.18096178531173338,
+      "recuperada": 0.9191577870761126
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43408677863358963,
+      "margen": 0.24870891515648216
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4782786512689291,
+      "margen": 0.23040417727421983,
+      "recuperada": 0.9854937926232442
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.420454250605781,
+      "margen": 0.2272468973116275,
+      "recuperada": 0.9734139736191874
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44797099591324663,
+      "margen": 0.2029473116517372,
+      "recuperada": 0.943407543133536
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5155827479493059,
+      "margen": 0.17731723285622794,
+      "recuperada": 0.9097402067191568
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47085558054192506,
+      "margen": 0.364841803770743
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.469049950651798,
+      "margen": 0.36519053838285753,
+      "recuperada": 0.9999388094204757
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4712730292901253,
+      "margen": 0.36487461123541937,
+      "recuperada": 0.999769038704286
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4701743477303636,
+      "margen": 0.3653182593302449,
+      "recuperada": 0.9998257282670228
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4663674006145385,
+      "margen": 0.3661810588006315,
+      "recuperada": 0.9998986809693151
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47085558054192506,
+      "margen": 0.364841803770743
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.469049950651798,
+      "margen": 0.36519053838285753,
+      "recuperada": 0.9999388094204757
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4712730292901253,
+      "margen": 0.36487461123541937,
+      "recuperada": 0.999769038704286
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4701743477303636,
+      "margen": 0.3653182593302449,
+      "recuperada": 0.9998257282670228
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4663674006145385,
+      "margen": 0.3661810588006315,
+      "recuperada": 0.9998986809693151
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38096493033032364,
+      "margen": 0.3106684025793232
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3851609718822409,
+      "margen": 0.28500883210033207,
+      "recuperada": 0.969301435078988
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3846125397413415,
+      "margen": 0.3048560229201303,
+      "recuperada": 0.9637254576728113
+     },
+     "40%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.39681170160548596,
+      "margen": 0.27272069896216017,
+      "recuperada": 0.8955115761087779
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43069731401860845,
+      "margen": 0.258930209419957,
+      "recuperada": 0.8945746849172997
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38183412704406694,
+      "margen": 0.3086164595022472
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3657305472929402,
+      "margen": 0.27996141893747717,
+      "recuperada": 0.967249619111044
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36361763197628416,
+      "margen": 0.30816517499047397,
+      "recuperada": 0.9624710413695062
+     },
+     "40%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.3418472203548063,
+      "margen": 0.2647511080940746,
+      "recuperada": 0.8735726693995866
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39165722165026096,
+      "margen": 0.24220241984009375,
+      "recuperada": 0.8763102301767488
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5815194741598108,
+      "margen": 0.28868481165529225
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5827000814194314,
+      "margen": 0.28952536496552156,
+      "recuperada": 0.9998971811052839
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5836660258157951,
+      "margen": 0.28658486043162124,
+      "recuperada": 0.9999357416098443
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5821789758453003,
+      "margen": 0.2896938399971815,
+      "recuperada": 0.9998805956996994
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5823746210850732,
+      "margen": 0.2889555259314382,
+      "recuperada": 0.9999085088785832
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5815194741598108,
+      "margen": 0.28868481165529225
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5827000814194314,
+      "margen": 0.28952536496552156,
+      "recuperada": 0.9998971811052839
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5836660258157951,
+      "margen": 0.28658486043162124,
+      "recuperada": 0.9999357416098443
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5821789758453003,
+      "margen": 0.2896938399971815,
+      "recuperada": 0.9998805956996994
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5823746210850732,
+      "margen": 0.2889555259314382,
+      "recuperada": 0.9999085088785832
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.55420608193213,
+      "margen": 0.21806612386600932
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5780499770670389,
+      "margen": 0.18394359970478202,
+      "recuperada": 0.9664275349902208
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5657491620083024,
+      "margen": 0.13778365726091485,
+      "recuperada": 0.9148879228323613
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.566987507978991,
+      "margen": 0.1499226393736273,
+      "recuperada": 0.8744710768021643
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.607379638928753,
+      "margen": 0.12478675515091436,
+      "recuperada": 0.8868605712669192
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5347248453263842,
+      "margen": 0.2207506642066813
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.544030316889672,
+      "margen": 0.20104800194848124,
+      "recuperada": 0.9688874387554911
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5113205942915064,
+      "margen": 0.15983348687117263,
+      "recuperada": 0.9181392077370614
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5255669477984666,
+      "margen": 0.1541323219082457,
+      "recuperada": 0.863337218819117
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.5831669684196393,
+      "margen": 0.12014077979146616,
+      "recuperada": 0.88756537646345
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7163526513898021,
+      "margen": 0.15663485931516186
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7126765397167999,
+      "margen": 0.15897456033615123,
+      "recuperada": 0.9998986104462758
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7154089452150967,
+      "margen": 0.15743266961746818,
+      "recuperada": 0.9999172702146968
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7150930326940513,
+      "margen": 0.15773176482793447,
+      "recuperada": 0.999927268186413
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7130474008749375,
+      "margen": 0.15894246786722868,
+      "recuperada": 0.9998604710835203
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7163526513898021,
+      "margen": 0.15663485931516186
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7126765397167999,
+      "margen": 0.15897456033615123,
+      "recuperada": 0.9998986104462758
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7154089452150967,
+      "margen": 0.15743266961746818,
+      "recuperada": 0.9999172702146968
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7150930326940513,
+      "margen": 0.15773176482793447,
+      "recuperada": 0.999927268186413
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7130474008749375,
+      "margen": 0.15894246786722868,
+      "recuperada": 0.9998604710835203
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5752556665616656,
+      "margen": 0.19115915712916035
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5297893586051203,
+      "margen": 0.19091798609994223,
+      "recuperada": 0.9673072072815847
+     },
+     "25%": {
+      "aciertos": 0.6666666666666666,
+      "similitud_entre_agentes": 0.5821674156252,
+      "margen": 0.10570849947230981,
+      "recuperada": 0.9220202623877914
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6612822691130137,
+      "margen": 0.09867736065117878,
+      "recuperada": 0.9315889417689479
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.6572972996982885,
+      "margen": 0.07280841878850364,
+      "recuperada": 0.9161028462994748
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.539246011601729,
+      "margen": 0.2184625540913376
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48864070523207354,
+      "margen": 0.20823924507353428,
+      "recuperada": 0.9644626613091875
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5491969719416449,
+      "margen": 0.12669671667584112,
+      "recuperada": 0.9175343541952262
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6294110885768025,
+      "margen": 0.11193864704490818,
+      "recuperada": 0.9212274718142428
+     },
+     "50%": {
+      "aciertos": 0.6666666666666666,
+      "similitud_entre_agentes": 0.6045435166869269,
+      "margen": 0.06594391855140248,
+      "recuperada": 0.9046648747392493
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6510054517776614,
+      "margen": 0.16956128817328028
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.653565289751372,
+      "margen": 0.1683037969457403,
+      "recuperada": 0.9999207399138768
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.651574817020594,
+      "margen": 0.16881690873577204,
+      "recuperada": 0.9998993119666336
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6520584984561217,
+      "margen": 0.16881347203091854,
+      "recuperada": 0.9999429420351662
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6526993814074962,
+      "margen": 0.16869995568521365,
+      "recuperada": 0.9999153261268914
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6510054517776614,
+      "margen": 0.16956128817328028
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.653565289751372,
+      "margen": 0.1683037969457403,
+      "recuperada": 0.9999207399138768
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.651574817020594,
+      "margen": 0.16881690873577204,
+      "recuperada": 0.9998993119666336
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6520584984561217,
+      "margen": 0.16881347203091854,
+      "recuperada": 0.9999429420351662
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6526993814074962,
+      "margen": 0.16869995568521365,
+      "recuperada": 0.9999153261268914
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4698492900758462,
+      "margen": 0.2875603875032278
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40852137956117723,
+      "margen": 0.26883141658031723,
+      "recuperada": 0.9636921561739453
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4876815511320338,
+      "margen": 0.27063208124635013,
+      "recuperada": 0.9584032720106345
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4229287520170704,
+      "margen": 0.27612995963756554,
+      "recuperada": 0.9572172319774147
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5008624441070881,
+      "margen": 0.28689865116632335,
+      "recuperada": 0.9194326394132556
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4606170065129298,
+      "margen": 0.2904981794969725
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3949553019321669,
+      "margen": 0.2583535433746787,
+      "recuperada": 0.9607162676042525
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46722689241535015,
+      "margen": 0.2701848212005374,
+      "recuperada": 0.9624756023024198
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4072092565024686,
+      "margen": 0.27728824442342376,
+      "recuperada": 0.9521590057099639
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48876463005933485,
+      "margen": 0.26759624160549317,
+      "recuperada": 0.898353146691988
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5715721983934622,
+      "margen": 0.24446247089864911
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5712409469582053,
+      "margen": 0.24570018625757492,
+      "recuperada": 0.9999136591262335
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5697662278726197,
+      "margen": 0.24541655665688214,
+      "recuperada": 0.9999770286545074
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5704678921461628,
+      "margen": 0.24424447467949764,
+      "recuperada": 0.9999533270633045
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5717753666124333,
+      "margen": 0.24495670171295303,
+      "recuperada": 0.9999008542115077
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5715721983934622,
+      "margen": 0.24446247089864911
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5712409469582053,
+      "margen": 0.24570018625757492,
+      "recuperada": 0.9999136591262335
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5697662278726197,
+      "margen": 0.24541655665688214,
+      "recuperada": 0.9999770286545074
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5704678921461628,
+      "margen": 0.24424447467949764,
+      "recuperada": 0.9999533270633045
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5717753666124333,
+      "margen": 0.24495670171295303,
+      "recuperada": 0.9999008542115077
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39224424870877656,
+      "margen": 0.3326968636035184
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4012235940973099,
+      "margen": 0.32118892586952236,
+      "recuperada": 0.9829648608988139
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44814478724108553,
+      "margen": 0.2601818721519586,
+      "recuperada": 0.955270381709742
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4760459063811902,
+      "margen": 0.26231218540653245,
+      "recuperada": 0.9098982081839847
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45224460956915963,
+      "margen": 0.2520023477919732,
+      "recuperada": 0.9325931097403073
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.367729914632859,
+      "margen": 0.3320385489029261
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3815250619202987,
+      "margen": 0.31745608832957417,
+      "recuperada": 0.9784790357339523
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3986079229444823,
+      "margen": 0.27432640764067934,
+      "recuperada": 0.9481711721202887
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4742395092708466,
+      "margen": 0.244338865106595,
+      "recuperada": 0.9101484866598869
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4652020319878389,
+      "margen": 0.2584910765880126,
+      "recuperada": 0.9320824987813427
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6018674967639551,
+      "margen": 0.2845962875381996
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6013963539234067,
+      "margen": 0.28553428238545436,
+      "recuperada": 0.9999303861535419
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6051743255430665,
+      "margen": 0.28396454666145743,
+      "recuperada": 0.9999058363277658
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6009661850221323,
+      "margen": 0.28506892267219036,
+      "recuperada": 0.9999052481850007
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6030512599149892,
+      "margen": 0.2845643279061248,
+      "recuperada": 0.9999448207022469
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6018674967639551,
+      "margen": 0.2845962875381996
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6013963539234067,
+      "margen": 0.28553428238545436,
+      "recuperada": 0.9999303861535419
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6051743255430665,
+      "margen": 0.28396454666145743,
+      "recuperada": 0.9999058363277658
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6009661850221323,
+      "margen": 0.28506892267219036,
+      "recuperada": 0.9999052481850007
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6030512599149892,
+      "margen": 0.2845643279061248,
+      "recuperada": 0.9999448207022469
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4497501188234142,
+      "margen": 0.19357836973414347
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43371408421190677,
+      "margen": 0.19480809414723774,
+      "recuperada": 0.9811189816301932
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47719695647817656,
+      "margen": 0.1134579069406621,
+      "recuperada": 0.9548198036397108
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4978764746850513,
+      "margen": 0.15976152693406123,
+      "recuperada": 0.9747153245901633
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5034763188512225,
+      "margen": 0.1545294727332925,
+      "recuperada": 0.9530659997936343
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43898152320385253,
+      "margen": 0.19474666989604597
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4171685020114177,
+      "margen": 0.20046549621210044,
+      "recuperada": 0.9799762201777685
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46378338785865797,
+      "margen": 0.10947447003899535,
+      "recuperada": 0.9462722239244287
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4802151440678479,
+      "margen": 0.15398515758812334,
+      "recuperada": 0.9808580122796912
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5011874466925028,
+      "margen": 0.1470290782291561,
+      "recuperada": 0.9472751243293841
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6411930367343578,
+      "margen": 0.16974484916361665
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6413210156221465,
+      "margen": 0.16868975596436206,
+      "recuperada": 0.9999764408607734
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.640685322703831,
+      "margen": 0.16853504009572226,
+      "recuperada": 0.9998789526273323
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6415670054131921,
+      "margen": 0.1682984997114428,
+      "recuperada": 0.9999735190379114
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6413536905207906,
+      "margen": 0.1687004580192625,
+      "recuperada": 0.999977416707901
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6411930367343578,
+      "margen": 0.16974484916361665
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6413210156221465,
+      "margen": 0.16868975596436206,
+      "recuperada": 0.9999764408607734
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.640685322703831,
+      "margen": 0.16853504009572226,
+      "recuperada": 0.9998789526273323
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6415670054131921,
+      "margen": 0.1682984997114428,
+      "recuperada": 0.9999735190379114
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6413536905207906,
+      "margen": 0.1687004580192625,
+      "recuperada": 0.999977416707901
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6407553625862394,
+      "margen": 0.20485137924667599
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6330612995208419,
+      "margen": 0.18430203444305715,
+      "recuperada": 0.9870884885881709
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6627936049634253,
+      "margen": 0.17518799115286046,
+      "recuperada": 0.976052498142395
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6313862667008252,
+      "margen": 0.1754812251328812,
+      "recuperada": 0.9318278941279795
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6433686960551296,
+      "margen": 0.16301424884101356,
+      "recuperada": 0.9414351261284958
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6093335946947492,
+      "margen": 0.2263673854835211
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6009195063165245,
+      "margen": 0.21022830818900728,
+      "recuperada": 0.9831959513028394
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6209187030045054,
+      "margen": 0.1980889959789057,
+      "recuperada": 0.9657450392436479
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6078514227804814,
+      "margen": 0.1837910906045379,
+      "recuperada": 0.9299103967654653
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6076470729097562,
+      "margen": 0.18122836667849204,
+      "recuperada": 0.941961383001467
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6517115709130792,
+      "margen": 0.14565275716555137
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6533133243043127,
+      "margen": 0.14589612082135134,
+      "recuperada": 0.9999528384609215
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6526499969156844,
+      "margen": 0.14603690827608687,
+      "recuperada": 0.9999860264587072
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6486586914421396,
+      "margen": 0.1481916602937577,
+      "recuperada": 0.9999105922917625
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6501068293924647,
+      "margen": 0.14616160418574634,
+      "recuperada": 0.9999188116141653
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6517115709130792,
+      "margen": 0.14565275716555137
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6533133243043127,
+      "margen": 0.14589612082135134,
+      "recuperada": 0.9999528384609215
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6526499969156844,
+      "margen": 0.14603690827608687,
+      "recuperada": 0.9999860264587072
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6486586914421396,
+      "margen": 0.1481916602937577,
+      "recuperada": 0.9999105922917625
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6501068293924647,
+      "margen": 0.14616160418574634,
+      "recuperada": 0.9999188116141653
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.420784331251866,
+      "margen": 0.29003882390035884
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39738013159375707,
+      "margen": 0.20931252319912644,
+      "recuperada": 0.9628757240166603
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37401412652359267,
+      "margen": 0.24511876026010296,
+      "recuperada": 0.9450706527594982
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4412207198599087,
+      "margen": 0.2099658676056687,
+      "recuperada": 0.9513453034928956
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4436667361748237,
+      "margen": 0.23546809494868137,
+      "recuperada": 0.9194517807257699
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.42560819403238725,
+      "margen": 0.2752324546993202
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39062758227161976,
+      "margen": 0.20782450506291603,
+      "recuperada": 0.9608039159877945
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3686636155472659,
+      "margen": 0.23906273550089505,
+      "recuperada": 0.9398520969022607
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39452917003641313,
+      "margen": 0.21555314717036436,
+      "recuperada": 0.9544162545278895
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3925294722896642,
+      "margen": 0.2262772517765307,
+      "recuperada": 0.9145014173172242
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6167223742452226,
+      "margen": 0.2406128477808159
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6169444915531642,
+      "margen": 0.24118278503398494,
+      "recuperada": 0.9998610058757422
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6170835553797005,
+      "margen": 0.24141186695827346,
+      "recuperada": 0.9999089753942975
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6204306627231159,
+      "margen": 0.23972154206649784,
+      "recuperada": 0.9998639154856606
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6187920231279684,
+      "margen": 0.24023703315833492,
+      "recuperada": 0.9999223361068638
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6167223742452226,
+      "margen": 0.2406128477808159
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6169444915531642,
+      "margen": 0.24118278503398494,
+      "recuperada": 0.9998610058757422
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6170835553797005,
+      "margen": 0.24141186695827346,
+      "recuperada": 0.9999089753942975
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6204306627231159,
+      "margen": 0.23972154206649784,
+      "recuperada": 0.9998639154856606
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6187920231279684,
+      "margen": 0.24023703315833492,
+      "recuperada": 0.9999223361068638
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4182401049533434,
+      "margen": 0.2818416532675654
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4315088441620587,
+      "margen": 0.2764712407285738,
+      "recuperada": 0.9820741361669622
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4185755096671358,
+      "margen": 0.24411374467792032,
+      "recuperada": 0.9827139882879751
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4651539782760706,
+      "margen": 0.23269446690290363,
+      "recuperada": 0.9488403621664832
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4729657253382209,
+      "margen": 0.20831308881271862,
+      "recuperada": 0.9428951316998989
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40187376010177733,
+      "margen": 0.2960995307449222
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.42544484293369095,
+      "margen": 0.28669756367090343,
+      "recuperada": 0.9798196039777851
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38411030227934073,
+      "margen": 0.26590356144795296,
+      "recuperada": 0.9844773103995443
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4298659229142645,
+      "margen": 0.2445026323848587,
+      "recuperada": 0.9586050580571497
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47067430505159497,
+      "margen": 0.23108926379209915,
+      "recuperada": 0.9481117530113868
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5596872054613429,
+      "margen": 0.2654587950093405
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5593193376030975,
+      "margen": 0.26643583033509277,
+      "recuperada": 0.9999648439608663
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.562563357156559,
+      "margen": 0.2652928462318964,
+      "recuperada": 0.9998951728666124
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5614830090074989,
+      "margen": 0.2651693269711623,
+      "recuperada": 0.9999713804741696
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5595351303382892,
+      "margen": 0.26596292756680945,
+      "recuperada": 0.9999728540309851
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5596872054613429,
+      "margen": 0.2654587950093405
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5593193376030975,
+      "margen": 0.26643583033509277,
+      "recuperada": 0.9999648439608663
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.562563357156559,
+      "margen": 0.2652928462318964,
+      "recuperada": 0.9998951728666124
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5614830090074989,
+      "margen": 0.2651693269711623,
+      "recuperada": 0.9999713804741696
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5595351303382892,
+      "margen": 0.26596292756680945,
+      "recuperada": 0.9999728540309851
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4160206422225922,
+      "margen": 0.2681852995146487
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4301109987914599,
+      "margen": 0.23929182194835655,
+      "recuperada": 0.9845456418545696
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.44785119332614154,
+      "margen": 0.23485068529460684,
+      "recuperada": 0.9600929555003752
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47893931779279303,
+      "margen": 0.18471242603703378,
+      "recuperada": 0.925758340069689
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47960443042764356,
+      "margen": 0.23343506356688196,
+      "recuperada": 0.9494866392174304
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37338517150643863,
+      "margen": 0.28940018187134114
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38218876039470745,
+      "margen": 0.2588281303474061,
+      "recuperada": 0.9829054340443629
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3947985604371913,
+      "margen": 0.26065628945496777,
+      "recuperada": 0.9548170161466013
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.41484782164253775,
+      "margen": 0.2188097500809617,
+      "recuperada": 0.9275092091178271
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.43614720684065184,
+      "margen": 0.2513424131856254,
+      "recuperada": 0.9438492345282413
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5710314564791612,
+      "margen": 0.2455288349334591
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5715593670158603,
+      "margen": 0.24602289292287446,
+      "recuperada": 0.9999319974893442
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5707204640347244,
+      "margen": 0.2466778613613557,
+      "recuperada": 0.9999348507779593
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5707989095918149,
+      "margen": 0.2463653890855367,
+      "recuperada": 0.9999150068396356
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5717926770938873,
+      "margen": 0.24549292841161666,
+      "recuperada": 0.999898107564503
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5710314564791612,
+      "margen": 0.2455288349334591
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5715593670158603,
+      "margen": 0.24602289292287446,
+      "recuperada": 0.9999319974893442
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5707204640347244,
+      "margen": 0.2466778613613557,
+      "recuperada": 0.9999348507779593
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5707989095918149,
+      "margen": 0.2463653890855367,
+      "recuperada": 0.9999150068396356
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5717926770938873,
+      "margen": 0.24549292841161666,
+      "recuperada": 0.999898107564503
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5180552784437444,
+      "margen": 0.2240249571812943
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5134647871392344,
+      "margen": 0.17360317365258404,
+      "recuperada": 0.9626446351468706
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4856951846179868,
+      "margen": 0.23324085892084787,
+      "recuperada": 0.9496274046983153
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5216059066823618,
+      "margen": 0.15293782272537673,
+      "recuperada": 0.9277560773120634
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5283984116779712,
+      "margen": 0.17235508820944445,
+      "recuperada": 0.8881423869603807
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5072332737933729,
+      "margen": 0.22311667811933644
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5167945856647246,
+      "margen": 0.1704989561933584,
+      "recuperada": 0.963403118603923
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47662881655356676,
+      "margen": 0.23331464106359415,
+      "recuperada": 0.9563890296212233
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48625728851147626,
+      "margen": 0.1675328990724303,
+      "recuperada": 0.920390580213402
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4914310821772389,
+      "margen": 0.1495383820337763,
+      "recuperada": 0.8616029280386961
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6773978841145308,
+      "margen": 0.21780881716018782
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6788286468577487,
+      "margen": 0.2168735845542263,
+      "recuperada": 0.9999283678863248
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6749122100802231,
+      "margen": 0.21980064591753015,
+      "recuperada": 0.9999009389934254
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6770489194336471,
+      "margen": 0.21830986982208733,
+      "recuperada": 0.9998091103423395
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6788676698728925,
+      "margen": 0.217350847079174,
+      "recuperada": 0.9998263424361217
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6773978841145308,
+      "margen": 0.21780881716018782
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6788286468577487,
+      "margen": 0.2168735845542263,
+      "recuperada": 0.9999283678863248
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6749122100802231,
+      "margen": 0.21980064591753015,
+      "recuperada": 0.9999009389934254
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6770489194336471,
+      "margen": 0.21830986982208733,
+      "recuperada": 0.9998091103423395
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6788676698728925,
+      "margen": 0.217350847079174,
+      "recuperada": 0.9998263424361217
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35126584274371975,
+      "margen": 0.3529232281330182
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3451132749246847,
+      "margen": 0.3269789752866418,
+      "recuperada": 0.9715314851842023
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4126337439740355,
+      "margen": 0.32459509818255355,
+      "recuperada": 0.9525108824922638
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4155915978426226,
+      "margen": 0.27771827782092134,
+      "recuperada": 0.9317435673956139
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36938284564727014,
+      "margen": 0.28157593611896364,
+      "recuperada": 0.9160738077324478
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3392817186979943,
+      "margen": 0.3496395744927548
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3121268075052576,
+      "margen": 0.3208874638725134,
+      "recuperada": 0.9625633946407985
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.38705066425729023,
+      "margen": 0.33289636521864857,
+      "recuperada": 0.9478527790144514
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3914585140148547,
+      "margen": 0.30749987278694696,
+      "recuperada": 0.9324969761844262
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3297155344297981,
+      "margen": 0.30619161540324097,
+      "recuperada": 0.9014779810923973
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6301975437037407,
+      "margen": 0.1925274487046255
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6309000214024033,
+      "margen": 0.19152092674231277,
+      "recuperada": 0.9998595573782004
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6295578189862229,
+      "margen": 0.1915839555066833,
+      "recuperada": 0.9999344519709186
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.63264646476185,
+      "margen": 0.19193628288350992,
+      "recuperada": 0.9998747732454857
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6321073967036216,
+      "margen": 0.192678778871434,
+      "recuperada": 0.9999375361592172
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6301975437037407,
+      "margen": 0.1925274487046255
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6309000214024033,
+      "margen": 0.19152092674231277,
+      "recuperada": 0.9998595573782004
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6295578189862229,
+      "margen": 0.1915839555066833,
+      "recuperada": 0.9999344519709186
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.63264646476185,
+      "margen": 0.19193628288350992,
+      "recuperada": 0.9998747732454857
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6321073967036216,
+      "margen": 0.192678778871434,
+      "recuperada": 0.9999375361592172
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2756270716868135,
+      "margen": 0.35212356131476885
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2603831971403202,
+      "margen": 0.3348525661186275,
+      "recuperada": 0.9712140231907621
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.27015153903852346,
+      "margen": 0.29020466393013544,
+      "recuperada": 0.9336013470223419
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3278868072985749,
+      "margen": 0.3099369692947002,
+      "recuperada": 0.9370244148609858
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40017629993048504,
+      "margen": 0.2811067115290298,
+      "recuperada": 0.9026046787194598
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.24656907873193715,
+      "margen": 0.3458910873882757
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2428899117937244,
+      "margen": 0.33800062763121086,
+      "recuperada": 0.9777160396349559
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.26845456879012686,
+      "margen": 0.27060149889332696,
+      "recuperada": 0.9372962946137747
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.29797681669827153,
+      "margen": 0.29873533517855816,
+      "recuperada": 0.9328828711201539
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35133471324652094,
+      "margen": 0.2997384748404465,
+      "recuperada": 0.8984592794826022
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5766270295765483,
+      "margen": 0.26493356503893073
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5779318393485454,
+      "margen": 0.2649981229158818,
+      "recuperada": 0.9999385274543252
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5784408333061054,
+      "margen": 0.263327335957343,
+      "recuperada": 0.9999164704327638
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5777010788583866,
+      "margen": 0.2640154898900096,
+      "recuperada": 0.9999668768132347
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5775176589333969,
+      "margen": 0.2642260120752586,
+      "recuperada": 0.9999698618135279
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5766270295765483,
+      "margen": 0.26493356503893073
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5779318393485454,
+      "margen": 0.2649981229158818,
+      "recuperada": 0.9999385274543252
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5784408333061054,
+      "margen": 0.263327335957343,
+      "recuperada": 0.9999164704327638
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5777010788583866,
+      "margen": 0.2640154898900096,
+      "recuperada": 0.9999668768132347
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5775176589333969,
+      "margen": 0.2642260120752586,
+      "recuperada": 0.9999698618135279
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36150916346993966,
+      "margen": 0.2622148787686123
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35921655506125455,
+      "margen": 0.2129949641060979,
+      "recuperada": 0.9484488862931593
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39721108756771106,
+      "margen": 0.19656601994365053,
+      "recuperada": 0.9511599909808033
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.27833877642077726,
+      "margen": 0.24302531031670474,
+      "recuperada": 0.9107325239510686
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3944902527085069,
+      "margen": 0.2459146049867613,
+      "recuperada": 0.9021278886773274
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.34045217888741336,
+      "margen": 0.25940762704336207
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.31912355238534457,
+      "margen": 0.22521289171212033,
+      "recuperada": 0.9449431750703159
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35713658518052327,
+      "margen": 0.22393623248380423,
+      "recuperada": 0.9553872955387468
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2787723149534675,
+      "margen": 0.23661363235286825,
+      "recuperada": 0.8847479198336323
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3791685788965643,
+      "margen": 0.24533633081669462,
+      "recuperada": 0.8761835615299658
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46635531107067796,
+      "margen": 0.276139937966066
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46699542224776486,
+      "margen": 0.2758056346304014,
+      "recuperada": 0.9999931719301709
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4670813456280627,
+      "margen": 0.2754833775599929,
+      "recuperada": 0.999971697656715
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4664479631482716,
+      "margen": 0.2741973466909113,
+      "recuperada": 0.9999106039679463
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4703363375416273,
+      "margen": 0.2756792128521227,
+      "recuperada": 0.9998818113890136
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46635531107067796,
+      "margen": 0.276139937966066
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46699542224776486,
+      "margen": 0.2758056346304014,
+      "recuperada": 0.9999931719301709
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4670813456280627,
+      "margen": 0.2754833775599929,
+      "recuperada": 0.999971697656715
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4664479631482716,
+      "margen": 0.2741973466909113,
+      "recuperada": 0.9999106039679463
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4703363375416273,
+      "margen": 0.2756792128521227,
+      "recuperada": 0.9998818113890136
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5039614146792667,
+      "margen": 0.20726051409351898
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5126917629730833,
+      "margen": 0.15942581333291048,
+      "recuperada": 0.9539018830139607
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5502544889839065,
+      "margen": 0.1515506692127385,
+      "recuperada": 0.9602064901117383
+     },
+     "40%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.5403877414341662,
+      "margen": 0.15758523151941384,
+      "recuperada": 0.9468975706084626
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5414811012585198,
+      "margen": 0.13294632265030107,
+      "recuperada": 0.8849910485863094
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48139305365847496,
+      "margen": 0.21645129496545223
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.49856093960438114,
+      "margen": 0.1646726639843302,
+      "recuperada": 0.9436287487583881
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5302753401311903,
+      "margen": 0.16338388863700384,
+      "recuperada": 0.9576707829189162
+     },
+     "40%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.5098722453936116,
+      "margen": 0.17463161234924882,
+      "recuperada": 0.9468517292806459
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4993875757824204,
+      "margen": 0.1598248012309659,
+      "recuperada": 0.866779703986425
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6229001240684159,
+      "margen": 0.20306467887474
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6216082015375334,
+      "margen": 0.20357096066840383,
+      "recuperada": 0.999888248692868
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6233545170676345,
+      "margen": 0.20281097980516027,
+      "recuperada": 0.9999616118132276
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.623237279016615,
+      "margen": 0.2026901704206662,
+      "recuperada": 0.9999676601719489
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6204369710795796,
+      "margen": 0.2044189417698872,
+      "recuperada": 0.9999149610771133
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6229001240684159,
+      "margen": 0.20306467887474
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6216082015375334,
+      "margen": 0.20357096066840383,
+      "recuperada": 0.999888248692868
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6233545170676345,
+      "margen": 0.20281097980516027,
+      "recuperada": 0.9999616118132276
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.623237279016615,
+      "margen": 0.2026901704206662,
+      "recuperada": 0.9999676601719489
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6204369710795796,
+      "margen": 0.2044189417698872,
+      "recuperada": 0.9999149610771133
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4495816670373845,
+      "margen": 0.30225700753400336
+     },
+     "10%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.44490816571062697,
+      "margen": 0.2779553245856268,
+      "recuperada": 0.9727895500002518
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4223408294849719,
+      "margen": 0.27564395813546566,
+      "recuperada": 0.9668143193448273
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40079256423654314,
+      "margen": 0.25868984676775936,
+      "recuperada": 0.953764479379227
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.4098409997099591,
+      "margen": 0.2520837141358461,
+      "recuperada": 0.9029525214473675
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4323394221483291,
+      "margen": 0.2884668464447783
+     },
+     "10%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.42117578552655455,
+      "margen": 0.26991101027055064,
+      "recuperada": 0.9611440881403256
+     },
+     "25%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.3981286333480529,
+      "margen": 0.26336036639361265,
+      "recuperada": 0.955649205104035
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39045494478832904,
+      "margen": 0.24165793602996413,
+      "recuperada": 0.96012297215286
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39379031114114577,
+      "margen": 0.25205070132830765,
+      "recuperada": 0.89523151170072
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5092805879692668,
+      "margen": 0.3375908575067073
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5069732177058683,
+      "margen": 0.3383660887043232,
+      "recuperada": 0.999854941805529
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5084326669992681,
+      "margen": 0.33957095753796357,
+      "recuperada": 0.9998995313899003
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5084071458120472,
+      "margen": 0.33965687484991874,
+      "recuperada": 0.999872559218885
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5063057931097895,
+      "margen": 0.3386399068318415,
+      "recuperada": 0.999833088874421
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5092805879692668,
+      "margen": 0.3375908575067073
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5069732177058683,
+      "margen": 0.3383660887043232,
+      "recuperada": 0.999854941805529
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5084326669992681,
+      "margen": 0.33957095753796357,
+      "recuperada": 0.9998995313899003
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5084071458120472,
+      "margen": 0.33965687484991874,
+      "recuperada": 0.999872559218885
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5063057931097895,
+      "margen": 0.3386399068318415,
+      "recuperada": 0.999833088874421
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.34619985847265455,
+      "margen": 0.27176782262190896
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39446429945270467,
+      "margen": 0.23949709579655365,
+      "recuperada": 0.9837062354220625
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4178286099231449,
+      "margen": 0.21029841750500392,
+      "recuperada": 0.9601155686952536
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4888998976263453,
+      "margen": 0.18001034457552398,
+      "recuperada": 0.9351351112523828
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4430163265502146,
+      "margen": 0.2098808808702072,
+      "recuperada": 0.9387888896216455
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.32113081035102514,
+      "margen": 0.26947400422833095
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3589654955402483,
+      "margen": 0.23918184341621332,
+      "recuperada": 0.9811852591241591
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3823451818505176,
+      "margen": 0.21294604577453277,
+      "recuperada": 0.9530923222704383
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45229936611543997,
+      "margen": 0.19323997818100178,
+      "recuperada": 0.9297156209097155
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3763879116590741,
+      "margen": 0.22985363740776096,
+      "recuperada": 0.928171173572236
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6534533061641827,
+      "margen": 0.17512952100035642
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.651281489489491,
+      "margen": 0.1754801860476328,
+      "recuperada": 0.9999091596371225
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6505929482048896,
+      "margen": 0.17623058206735145,
+      "recuperada": 0.9999013939372068
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6500162812711264,
+      "margen": 0.17679914156360632,
+      "recuperada": 0.999929137095343
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.653046000460892,
+      "margen": 0.17471370205340353,
+      "recuperada": 0.999903655367565
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6534533061641827,
+      "margen": 0.17512952100035642
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.651281489489491,
+      "margen": 0.1754801860476328,
+      "recuperada": 0.9999091596371225
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6505929482048896,
+      "margen": 0.17623058206735145,
+      "recuperada": 0.9999013939372068
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6500162812711264,
+      "margen": 0.17679914156360632,
+      "recuperada": 0.999929137095343
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.653046000460892,
+      "margen": 0.17471370205340353,
+      "recuperada": 0.999903655367565
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5133502725023736,
+      "margen": 0.2436754670313769
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5400001627084079,
+      "margen": 0.23573288292104314,
+      "recuperada": 0.9821983267781734
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5680291323560238,
+      "margen": 0.20463778053322157,
+      "recuperada": 0.9620333074535075
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5066240867762538,
+      "margen": 0.21495743248004376,
+      "recuperada": 0.965774514515135
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6088426053601952,
+      "margen": 0.16737811417868267,
+      "recuperada": 0.9117931246667844
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4883169655872889,
+      "margen": 0.2528882875091694
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5107630273407835,
+      "margen": 0.2534453337846097,
+      "recuperada": 0.9760845325827113
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5558496650003829,
+      "margen": 0.2136834673821535,
+      "recuperada": 0.9553750857409109
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.46407662666488936,
+      "margen": 0.2327599760658828,
+      "recuperada": 0.9619419406649764
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5681146871507317,
+      "margen": 0.16884319597169709,
+      "recuperada": 0.891490142902942
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7214022772737636,
+      "margen": 0.15421898393132455
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7209763997159057,
+      "margen": 0.15476773161872376,
+      "recuperada": 0.99991518330309
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7210372808882803,
+      "margen": 0.15532751992963748,
+      "recuperada": 0.9999695046978401
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7213313810402994,
+      "margen": 0.1542189117359654,
+      "recuperada": 0.9999370816823742
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7220874700063187,
+      "margen": 0.15316109497787675,
+      "recuperada": 0.999908111514037
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7214022772737636,
+      "margen": 0.15421898393132455
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7209763997159057,
+      "margen": 0.15476773161872376,
+      "recuperada": 0.99991518330309
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7210372808882803,
+      "margen": 0.15532751992963748,
+      "recuperada": 0.9999695046978401
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7213313810402994,
+      "margen": 0.1542189117359654,
+      "recuperada": 0.9999370816823742
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.7220874700063187,
+      "margen": 0.15316109497787675,
+      "recuperada": 0.999908111514037
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.485018160103845,
+      "margen": 0.2197624719671634
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5070081459998137,
+      "margen": 0.18194835871314033,
+      "recuperada": 0.9832408401862475
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5296076815900786,
+      "margen": 0.19676359235978405,
+      "recuperada": 0.9876349151241303
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5113504126566298,
+      "margen": 0.17887803117797482,
+      "recuperada": 0.9711040658751952
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.480741532461641,
+      "margen": 0.21790167353732973,
+      "recuperada": 0.947924127281253
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45352087689742243,
+      "margen": 0.2399211041354757
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47071622007915487,
+      "margen": 0.20391461261345933,
+      "recuperada": 0.9833641831395005
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4881018350896119,
+      "margen": 0.2237706507465961,
+      "recuperada": 0.9873080265263114
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4619691961534974,
+      "margen": 0.21112579526608644,
+      "recuperada": 0.9700788337497749
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.47338910931216505,
+      "margen": 0.22414302680736964,
+      "recuperada": 0.9417519253301224
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5357320561301725,
+      "margen": 0.33148715199780515
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5340285224606643,
+      "margen": 0.3315659593697757,
+      "recuperada": 0.9999114298299877
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5312181270877185,
+      "margen": 0.3338415467954743,
+      "recuperada": 0.9999053202341593
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5339022471411903,
+      "margen": 0.33267251446589474,
+      "recuperada": 0.9999596821658353
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5343282919238195,
+      "margen": 0.3318455808478405,
+      "recuperada": 0.9999561884941094
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5357320561301725,
+      "margen": 0.33148715199780515
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5340285224606643,
+      "margen": 0.3315659593697757,
+      "recuperada": 0.9999114298299877
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5312181270877185,
+      "margen": 0.3338415467954743,
+      "recuperada": 0.9999053202341593
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5339022471411903,
+      "margen": 0.33267251446589474,
+      "recuperada": 0.9999596821658353
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5343282919238195,
+      "margen": 0.3318455808478405,
+      "recuperada": 0.9999561884941094
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3828804600989257,
+      "margen": 0.2468095149335865
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3530664775945556,
+      "margen": 0.25560258816502013,
+      "recuperada": 0.9853581554354607
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4215652826768477,
+      "margen": 0.23491261365600394,
+      "recuperada": 0.9639010442822529
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4497721798271048,
+      "margen": 0.16942914890136754,
+      "recuperada": 0.9131309871461278
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.3932337848007299,
+      "margen": 0.21343399424733553,
+      "recuperada": 0.9213647590542093
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.34841596005098247,
+      "margen": 0.25567824604207595
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.31805287759072287,
+      "margen": 0.2656193736022224,
+      "recuperada": 0.9876987202070308
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3791235742782069,
+      "margen": 0.22804188240501075,
+      "recuperada": 0.956931255843613
+     },
+     "40%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.43647828547828144,
+      "margen": 0.1642898770336073,
+      "recuperada": 0.9074025888399148
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.36073786409063885,
+      "margen": 0.2091517220287328,
+      "recuperada": 0.9165053343779622
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4240802220786835,
+      "margen": 0.29884904106659027
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.42382509143154273,
+      "margen": 0.2987050045696979,
+      "recuperada": 0.9998586314504245
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4236013404828293,
+      "margen": 0.2981997388858797,
+      "recuperada": 0.9998177851202329
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4245463272110944,
+      "margen": 0.3025478296313256,
+      "recuperada": 0.9997894384841506
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4220411489075589,
+      "margen": 0.29923878486738015,
+      "recuperada": 0.9997801151388818
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4240802220786835,
+      "margen": 0.29884904106659027
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.42382509143154273,
+      "margen": 0.2987050045696979,
+      "recuperada": 0.9998586314504245
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4236013404828293,
+      "margen": 0.2981997388858797,
+      "recuperada": 0.9998177851202329
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4245463272110944,
+      "margen": 0.3025478296313256,
+      "recuperada": 0.9997894384841506
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4220411489075589,
+      "margen": 0.29923878486738015,
+      "recuperada": 0.9997801151388818
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40695444020412425,
+      "margen": 0.3270867627038249
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.41057976484704584,
+      "margen": 0.3000241579943644,
+      "recuperada": 0.9883969074318549
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40814422099866116,
+      "margen": 0.2825947182076313,
+      "recuperada": 0.9571316130557338
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39385918121697855,
+      "margen": 0.2547081791235723,
+      "recuperada": 0.9195275067633667
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.4076423379541258,
+      "margen": 0.17926477917690767,
+      "recuperada": 0.8511723275333596
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3814139591194908,
+      "margen": 0.32986802126650666
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.404075519719386,
+      "margen": 0.30023207339859015,
+      "recuperada": 0.99031999202141
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3788166419954421,
+      "margen": 0.2787386182177572,
+      "recuperada": 0.9513960115091299
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36265166280864064,
+      "margen": 0.26574104784937863,
+      "recuperada": 0.9189868036205352
+     },
+     "50%": {
+      "aciertos": 0.8333333333333334,
+      "similitud_entre_agentes": 0.35800581078274557,
+      "margen": 0.18226697265096736,
+      "recuperada": 0.820286207973711
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48549240308415453,
+      "margen": 0.290154566011495
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4866603988379058,
+      "margen": 0.2905287230777925,
+      "recuperada": 0.9998585946039595
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48648464119577023,
+      "margen": 0.29010490596856736,
+      "recuperada": 0.9997403260726788
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48770952735115475,
+      "margen": 0.2894549182875834,
+      "recuperada": 0.9997696301316447
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4857482802590495,
+      "margen": 0.28901931608246084,
+      "recuperada": 0.99993169906297
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48549240308415453,
+      "margen": 0.290154566011495
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4866603988379058,
+      "margen": 0.2905287230777925,
+      "recuperada": 0.9998585946039595
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48648464119577023,
+      "margen": 0.29010490596856736,
+      "recuperada": 0.9997403260726788
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.48770952735115475,
+      "margen": 0.2894549182875834,
+      "recuperada": 0.9997696301316447
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4857482802590495,
+      "margen": 0.28901931608246084,
+      "recuperada": 0.99993169906297
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3890965607186316,
+      "margen": 0.3241745289449754
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.40588138184569383,
+      "margen": 0.27479027479133256,
+      "recuperada": 0.9600498123196782
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37222199409917955,
+      "margen": 0.2497088662489663,
+      "recuperada": 0.9272346963687522
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37424065641221005,
+      "margen": 0.2679753380931199,
+      "recuperada": 0.9324035973172831
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4271536438620388,
+      "margen": 0.20365238126745835,
+      "recuperada": 0.8915573247734007
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36769501863186294,
+      "margen": 0.3215266657293594
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.37568176598357483,
+      "margen": 0.2768324207108451,
+      "recuperada": 0.9581985899253391
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3506122871040211,
+      "margen": 0.2631435393853957,
+      "recuperada": 0.9291165530083542
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3507001033452743,
+      "margen": 0.2767382740067985,
+      "recuperada": 0.9363805255366331
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3914133953368867,
+      "margen": 0.22541525314397703,
+      "recuperada": 0.8871187783144358
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6391081025055898,
+      "margen": 0.2632959281939053
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6392368140588267,
+      "margen": 0.26290960663943136,
+      "recuperada": 0.9998683906008538
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6411431815697781,
+      "margen": 0.2609215567931535,
+      "recuperada": 0.9998790836272354
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6409668200822947,
+      "margen": 0.26246501507643377,
+      "recuperada": 0.9998836233702763
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6419158495228842,
+      "margen": 0.26097494592685533,
+      "recuperada": 0.9999077862762862
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6391081025055898,
+      "margen": 0.2632959281939053
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6392368140588267,
+      "margen": 0.26290960663943136,
+      "recuperada": 0.9998683906008538
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6411431815697781,
+      "margen": 0.2609215567931535,
+      "recuperada": 0.9998790836272354
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6409668200822947,
+      "margen": 0.26246501507643377,
+      "recuperada": 0.9998836233702763
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6419158495228842,
+      "margen": 0.26097494592685533,
+      "recuperada": 0.9999077862762862
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2754124421680374,
+      "margen": 0.3855522924125756
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2852735939235855,
+      "margen": 0.3639254070881264,
+      "recuperada": 0.9817205924612672
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.275181258219629,
+      "margen": 0.35752539644041065,
+      "recuperada": 0.9673487977958587
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.29345455697413375,
+      "margen": 0.39043045553352457,
+      "recuperada": 0.9603815922784967
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.32463803847462247,
+      "margen": 0.377705807398878,
+      "recuperada": 0.9456547960336218
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2678385030129059,
+      "margen": 0.37408206167156166
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2829464844977954,
+      "margen": 0.3571386308954074,
+      "recuperada": 0.9846380331214357
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2565773909534001,
+      "margen": 0.38028108752309925,
+      "recuperada": 0.9661267817428811
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.2693308916196614,
+      "margen": 0.4053945755690482,
+      "recuperada": 0.959895955605214
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.28776843525299434,
+      "margen": 0.3933749217944107,
+      "recuperada": 0.9345071018205572
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5418893614532286,
+      "margen": 0.2813339595534445
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5400709405897565,
+      "margen": 0.28147984983130536,
+      "recuperada": 0.9998355283221202
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5424516816578998,
+      "margen": 0.27998936558343096,
+      "recuperada": 0.9998135445324444
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5410728161500022,
+      "margen": 0.2802840985460128,
+      "recuperada": 0.999817443917807
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.542603060594837,
+      "margen": 0.2796267304578332,
+      "recuperada": 0.9998219987347836
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5418893614532286,
+      "margen": 0.2813339595534445
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5400709405897565,
+      "margen": 0.28147984983130536,
+      "recuperada": 0.9998355283221202
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5424516816578998,
+      "margen": 0.27998936558343096,
+      "recuperada": 0.9998135445324444
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.5410728161500022,
+      "margen": 0.2802840985460128,
+      "recuperada": 0.999817443917807
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.542603060594837,
+      "margen": 0.2796267304578332,
+      "recuperada": 0.9998219987347836
+     }
+    }
+   }
+  },
+  {
+   "estructural": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.35718359536491806,
+      "margen": 0.36340977927018764
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.36576358939564957,
+      "margen": 0.3478113328703074,
+      "recuperada": 0.9856410889237956
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3535340923536799,
+      "margen": 0.32095660850112634,
+      "recuperada": 0.9611392587620048
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.45072614384089865,
+      "margen": 0.2715902962710518,
+      "recuperada": 0.9555084838101432
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.428986660556668,
+      "margen": 0.27831342324293434,
+      "recuperada": 0.9452446767626714
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.33193680946551146,
+      "margen": 0.3626034215497624
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.3405193493841612,
+      "margen": 0.3451256363412914,
+      "recuperada": 0.9827681433782777
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.33438072654704154,
+      "margen": 0.31377266303698154,
+      "recuperada": 0.9586285481417486
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.39693960331489603,
+      "margen": 0.2867829536870738,
+      "recuperada": 0.9557499403096306
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.4002475976698223,
+      "margen": 0.28708411456360744,
+      "recuperada": 0.9415862017149185
+     }
+    }
+   },
+   "constitucion": {
+    "combinado_lento": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6276301127170717,
+      "margen": 0.23310284999667083
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6282732311200151,
+      "margen": 0.23496274473258247,
+      "recuperada": 0.9999013459012089
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6274376977523635,
+      "margen": 0.23284939439091268,
+      "recuperada": 0.9999520359788833
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6285745926691456,
+      "margen": 0.23253325040652228,
+      "recuperada": 0.9999636377286903
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6295578422248234,
+      "margen": 0.23081491139236987,
+      "recuperada": 0.9998372473662736
+     }
+    },
+    "combinado": {
+     "intacto": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6276301127170717,
+      "margen": 0.23310284999667083
+     },
+     "10%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6282732311200151,
+      "margen": 0.23496274473258247,
+      "recuperada": 0.9999013459012089
+     },
+     "25%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6274376977523635,
+      "margen": 0.23284939439091268,
+      "recuperada": 0.9999520359788833
+     },
+     "40%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6285745926691456,
+      "margen": 0.23253325040652228,
+      "recuperada": 0.9999636377286903
+     },
+     "50%": {
+      "aciertos": 1.0,
+      "similitud_entre_agentes": 0.6295578422248234,
+      "margen": 0.23081491139236987,
+      "recuperada": 0.9998372473662736
+     }
+    }
+   }
+  }
+ ],
+ "decision": {
+  "10%": {
+   "C1": false,
+   "diferencia_margen": 0.006324872065514894,
+   "ic95": [
+    -0.01594921406050748,
+    0.027866989576933204
+   ],
+   "aciertos": 0.9944444444444446,
+   "C2": true,
+   "recuperada": 0.9741795857442644,
+   "pasa": false
+  },
+  "25%": {
+   "C1": false,
+   "diferencia_margen": -0.01006123809065898,
+   "ic95": [
+    -0.03134769061193327,
+    0.010805020686262802
+   ],
+   "aciertos": 0.9888888888888888,
+   "C2": true,
+   "recuperada": 0.9568146490466664,
+   "pasa": false
+  },
+  "40%": {
+   "C1": false,
+   "diferencia_margen": -0.022803765444883894,
+   "ic95": [
+    -0.045573236070300435,
+    -0.0008927393869903867
+   ],
+   "aciertos": 0.9888888888888889,
+   "C2": true,
+   "recuperada": 0.9384089431872028,
+   "pasa": false
+  },
+  "50%": {
+   "C1": false,
+   "diferencia_margen": -0.026780133341544884,
+   "ic95": [
+    -0.0482534852126266,
+    -0.00601125668780831
+   ],
+   "aciertos": 0.9777777777777777,
+   "C2": true,
+   "recuperada": 0.9179421264532657,
+   "pasa": false
+  },
+  "punto_de_quiebre": "10%"
+ }
+}

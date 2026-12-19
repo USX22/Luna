@@ -1,0 +1,2723 @@
+{
+ "semillas": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229
+ ],
+ "por_mundo": [
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9268317321112688,
+     "margen": 0.036399295464194535,
+     "continuidad_1000": 0.9974909707486762,
+     "continuidad_3000": 0.8240734898363625,
+     "lesion_inmediata": 0.911812640878332,
+     "lesion_recuperada": 0.9880563667848334
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.39706810881760723,
+     "margen": 0.2893754420894004,
+     "continuidad_1000": 0.9870764661396795,
+     "continuidad_3000": 0.6582865419767525,
+     "lesion_inmediata": 0.8499516127848682,
+     "lesion_recuperada": 0.8883850030679289
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5165731831391747,
+     "margen": 0.24402793219015292,
+     "continuidad_1000": 0.9886331854690839,
+     "continuidad_3000": 0.6831636642568356,
+     "lesion_inmediata": 0.8615412905452174,
+     "lesion_recuperada": 0.9385197778675879
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7892561013268666,
+     "margen": 0.0823898554539678,
+     "continuidad_1000": 0.9967555912769243,
+     "continuidad_3000": 0.7744667953803787,
+     "lesion_inmediata": 0.8682980009959493,
+     "lesion_recuperada": 0.987745034523904
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.17599102823294127,
+     "margen": 0.3894547980454616,
+     "continuidad_1000": 0.9910909586214961,
+     "continuidad_3000": 0.6740234457276929,
+     "lesion_inmediata": 0.7489561986582772,
+     "lesion_recuperada": 0.948137422745383
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3098278918241622,
+     "margen": 0.28791813933367943,
+     "continuidad_1000": 0.9921470725901299,
+     "continuidad_3000": 0.6732890122646543,
+     "lesion_inmediata": 0.7671821863920102,
+     "lesion_recuperada": 0.9717499751080414
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785813709533173,
+     "margen": 0.2367061704200617,
+     "continuidad_1000": 0.9998324455608394,
+     "continuidad_3000": 0.9995275841587966,
+     "lesion_inmediata": 0.9998324455608394,
+     "lesion_recuperada": 0.9999552509481654
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785813709533173,
+     "margen": 0.2367061704200617,
+     "continuidad_1000": 0.9998324455608394,
+     "continuidad_3000": 0.9995275841587966,
+     "lesion_inmediata": 0.9998324455608394,
+     "lesion_recuperada": 0.9999552509481654
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785813709533173,
+     "margen": 0.2367061704200617,
+     "continuidad_1000": 0.9998324455608394,
+     "continuidad_3000": 0.9995275841587966,
+     "lesion_inmediata": 0.9998324455608394,
+     "lesion_recuperada": 0.9999552509481654
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8433064136594782,
+     "margen": 0.08543375941302582,
+     "continuidad_1000": 0.9964964627670388,
+     "continuidad_3000": 0.9030845113565521,
+     "lesion_inmediata": 0.860211078672818,
+     "lesion_recuperada": 0.9965730485986928
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.09791348638822824,
+     "margen": 0.5381110008233796,
+     "continuidad_1000": 0.9756283199715329,
+     "continuidad_3000": 0.5840026693112083,
+     "lesion_inmediata": 0.7964727260885943,
+     "lesion_recuperada": 0.921255990136944
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34973600640687913,
+     "margen": 0.40776690996519277,
+     "continuidad_1000": 0.9840366356441144,
+     "continuidad_3000": 0.7033075803876637,
+     "lesion_inmediata": 0.8113023919426298,
+     "lesion_recuperada": 0.9697805700451978
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7224784585127274,
+     "margen": 0.15533045485869812,
+     "continuidad_1000": 0.9955592958036226,
+     "continuidad_3000": 0.9115745148580245,
+     "lesion_inmediata": 0.892301725287949,
+     "lesion_recuperada": 0.9942442583562453
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.14336536949395992,
+     "margen": 0.4998783758867312,
+     "continuidad_1000": 0.9871099135026494,
+     "continuidad_3000": 0.7871868640626869,
+     "lesion_inmediata": 0.8820029596977127,
+     "lesion_recuperada": 0.9578625738632683
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2989017035721372,
+     "margen": 0.41542802075303104,
+     "continuidad_1000": 0.9899143663417803,
+     "continuidad_3000": 0.8356302467758433,
+     "lesion_inmediata": 0.8939790670860651,
+     "lesion_recuperada": 0.9802261656796151
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6202239605403329,
+     "margen": 0.2204766713817543,
+     "continuidad_1000": 0.9996373092214114,
+     "continuidad_3000": 0.9994427036836687,
+     "lesion_inmediata": 0.9996373092214114,
+     "lesion_recuperada": 0.9996825650147874
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6202239605403329,
+     "margen": 0.2204766713817543,
+     "continuidad_1000": 0.9996373092214114,
+     "continuidad_3000": 0.9994427036836687,
+     "lesion_inmediata": 0.9996373092214114,
+     "lesion_recuperada": 0.9996825650147874
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6202239605403329,
+     "margen": 0.2204766713817543,
+     "continuidad_1000": 0.9996373092214114,
+     "continuidad_3000": 0.9994427036836687,
+     "lesion_inmediata": 0.9996373092214114,
+     "lesion_recuperada": 0.9996825650147874
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.899572161663803,
+     "margen": 0.044771224640845354,
+     "continuidad_1000": 0.9958344837612643,
+     "continuidad_3000": 0.9486994673328532,
+     "lesion_inmediata": 0.9234263809001049,
+     "lesion_recuperada": 0.9871074619060568
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.02428878017165277,
+     "margen": 0.3557060178596833,
+     "continuidad_1000": 0.9643684987822536,
+     "continuidad_3000": 0.7208062378952714,
+     "lesion_inmediata": 0.8300755027917383,
+     "lesion_recuperada": 0.8993621382856034
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3660412997857326,
+     "margen": 0.24271213894811697,
+     "continuidad_1000": 0.9809836319441573,
+     "continuidad_3000": 0.8450696994680906,
+     "lesion_inmediata": 0.8975078146607203,
+     "lesion_recuperada": 0.9621697171838469
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8490739585026872,
+     "margen": 0.08055757802338921,
+     "continuidad_1000": 0.9968122968463847,
+     "continuidad_3000": 0.9698061333235607,
+     "lesion_inmediata": 0.921843336500115,
+     "lesion_recuperada": 0.9749998854710228
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.23039302987962568,
+     "margen": 0.36203982557350917,
+     "continuidad_1000": 0.983870078122964,
+     "continuidad_3000": 0.8934730638938037,
+     "lesion_inmediata": 0.867055907470383,
+     "lesion_recuperada": 0.9486398748511133
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4777650003489288,
+     "margen": 0.25753840066853567,
+     "continuidad_1000": 0.990939494941617,
+     "continuidad_3000": 0.9520675765404115,
+     "lesion_inmediata": 0.9000691350522164,
+     "lesion_recuperada": 0.9638047093428438
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.479892787783312,
+     "margen": 0.31151535844761125,
+     "continuidad_1000": 0.9998526694569255,
+     "continuidad_3000": 0.9997745232674898,
+     "lesion_inmediata": 0.9998526694569255,
+     "lesion_recuperada": 0.9999181297238633
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.479892787783312,
+     "margen": 0.31151535844761125,
+     "continuidad_1000": 0.9998526694569255,
+     "continuidad_3000": 0.9997745232674898,
+     "lesion_inmediata": 0.9998526694569255,
+     "lesion_recuperada": 0.9999181297238633
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.479892787783312,
+     "margen": 0.31151535844761125,
+     "continuidad_1000": 0.9998526694569255,
+     "continuidad_3000": 0.9997745232674898,
+     "lesion_inmediata": 0.9998526694569255,
+     "lesion_recuperada": 0.9999181297238633
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9477450320417267,
+     "margen": 0.023049358743851184,
+     "continuidad_1000": 0.9971239021041663,
+     "continuidad_3000": 0.8993190144280788,
+     "lesion_inmediata": 0.9290902487237901,
+     "lesion_recuperada": 0.9834388958349226
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3991846799730807,
+     "margen": 0.26791292951816315,
+     "continuidad_1000": 0.9449968912515642,
+     "continuidad_3000": 0.709337797159864,
+     "lesion_inmediata": 0.7922159993520997,
+     "lesion_recuperada": 0.9550014792221543
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6433678828904187,
+     "margen": 0.1596076575994498,
+     "continuidad_1000": 0.9753010219730635,
+     "continuidad_3000": 0.7990888535393351,
+     "lesion_inmediata": 0.8718424760793321,
+     "lesion_recuperada": 0.977286522530502
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8198575531125567,
+     "margen": 0.09277610152674416,
+     "continuidad_1000": 0.9968916008429803,
+     "continuidad_3000": 0.9370245386390733,
+     "lesion_inmediata": 0.9492651089028129,
+     "lesion_recuperada": 0.9870430951650766
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.12557498777022738,
+     "margen": 0.4749693999081393,
+     "continuidad_1000": 0.9725522267998686,
+     "continuidad_3000": 0.9178286542318018,
+     "lesion_inmediata": 0.9169743591388314,
+     "lesion_recuperada": 0.9778624444727247
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.40098732222434663,
+     "margen": 0.32307600663747754,
+     "continuidad_1000": 0.9869452824475776,
+     "continuidad_3000": 0.9306646945576026,
+     "lesion_inmediata": 0.9513231157644103,
+     "lesion_recuperada": 0.9880545605735499
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.628853282053539,
+     "margen": 0.20442797372748522,
+     "continuidad_1000": 0.9998981175607978,
+     "continuidad_3000": 0.999620937705497,
+     "lesion_inmediata": 0.9998981175607978,
+     "lesion_recuperada": 0.9999370719137953
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.628853282053539,
+     "margen": 0.20442797372748522,
+     "continuidad_1000": 0.9998981175607978,
+     "continuidad_3000": 0.999620937705497,
+     "lesion_inmediata": 0.9998981175607978,
+     "lesion_recuperada": 0.9999370719137953
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.628853282053539,
+     "margen": 0.20442797372748522,
+     "continuidad_1000": 0.9998981175607978,
+     "continuidad_3000": 0.999620937705497,
+     "lesion_inmediata": 0.9998981175607978,
+     "lesion_recuperada": 0.9999370719137953
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9331891290725627,
+     "margen": 0.03683730546083654,
+     "continuidad_1000": 0.9969218037064563,
+     "continuidad_3000": 0.7838733959674188,
+     "lesion_inmediata": 0.9488456562069091,
+     "lesion_recuperada": 0.9945140704805682
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.117452098085474,
+     "margen": 0.43682638956834646,
+     "continuidad_1000": 0.9198208657957276,
+     "continuidad_3000": 0.402433909714173,
+     "lesion_inmediata": 0.8198356295461737,
+     "lesion_recuperada": 0.9513164521158827
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.38372315168678883,
+     "margen": 0.33074456520633994,
+     "continuidad_1000": 0.9455929094775167,
+     "continuidad_3000": 0.46379686222544,
+     "lesion_inmediata": 0.8807574848300398,
+     "lesion_recuperada": 0.9759200482571212
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8250743436153106,
+     "margen": 0.08163440003729995,
+     "continuidad_1000": 0.996491322824847,
+     "continuidad_3000": 0.65380209743189,
+     "lesion_inmediata": 0.9404375946945681,
+     "lesion_recuperada": 0.9942607477313347
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.06339341064720072,
+     "margen": 0.4471792949809205,
+     "continuidad_1000": 0.9604836130392512,
+     "continuidad_3000": 0.23676838207790607,
+     "lesion_inmediata": 0.8924761735442274,
+     "lesion_recuperada": 0.9794469787156604
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32273328510182964,
+     "margen": 0.3399731537849773,
+     "continuidad_1000": 0.97517353774338,
+     "continuidad_3000": 0.3251487289801402,
+     "lesion_inmediata": 0.9134793503742923,
+     "lesion_recuperada": 0.9894700910444274
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6967370618029587,
+     "margen": 0.18706072123569584,
+     "continuidad_1000": 0.9998276474186528,
+     "continuidad_3000": 0.9996650513537023,
+     "lesion_inmediata": 0.9998276474186528,
+     "lesion_recuperada": 0.9998962145980478
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6967370618029587,
+     "margen": 0.18706072123569584,
+     "continuidad_1000": 0.9998276474186528,
+     "continuidad_3000": 0.9996650513537023,
+     "lesion_inmediata": 0.9998276474186528,
+     "lesion_recuperada": 0.9998962145980478
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6967370618029587,
+     "margen": 0.18706072123569584,
+     "continuidad_1000": 0.9998276474186528,
+     "continuidad_3000": 0.9996650513537023,
+     "lesion_inmediata": 0.9998276474186528,
+     "lesion_recuperada": 0.9998962145980478
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9274353225908853,
+     "margen": 0.046064851037125744,
+     "continuidad_1000": 0.9974677013552934,
+     "continuidad_3000": 0.9170470935414413,
+     "lesion_inmediata": 0.9151386835391414,
+     "lesion_recuperada": 0.9962703472516791
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.15892859591926534,
+     "margen": 0.5902013026257958,
+     "continuidad_1000": 0.9796990191821523,
+     "continuidad_3000": 0.3217393040172802,
+     "lesion_inmediata": 0.8232173569733913,
+     "lesion_recuperada": 0.8669502091239529
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4155317568437686,
+     "margen": 0.386698330154883,
+     "continuidad_1000": 0.9844994319097444,
+     "continuidad_3000": 0.5620341086006571,
+     "lesion_inmediata": 0.8565339587937139,
+     "lesion_recuperada": 0.9484082976436827
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8027245911532706,
+     "margen": 0.11681975524292514,
+     "continuidad_1000": 0.9967864484012446,
+     "continuidad_3000": 0.9082206782167227,
+     "lesion_inmediata": 0.911311471744709,
+     "lesion_recuperada": 0.9948463071966174
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.14088572147602607,
+     "margen": 0.5434835013320114,
+     "continuidad_1000": 0.9882259613604117,
+     "continuidad_3000": 0.6421426311182298,
+     "lesion_inmediata": 0.8578531123286339,
+     "lesion_recuperada": 0.9489834915351237
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3474863273277981,
+     "margen": 0.4000740014990109,
+     "continuidad_1000": 0.990652896441507,
+     "continuidad_3000": 0.749581507847319,
+     "lesion_inmediata": 0.8753178621284491,
+     "lesion_recuperada": 0.9785653230664115
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6081035934788493,
+     "margen": 0.2239401311327773,
+     "continuidad_1000": 0.9997193124793219,
+     "continuidad_3000": 0.999675543455831,
+     "lesion_inmediata": 0.9997193124793219,
+     "lesion_recuperada": 0.9999364283955025
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6081035934788493,
+     "margen": 0.2239401311327773,
+     "continuidad_1000": 0.9997193124793219,
+     "continuidad_3000": 0.999675543455831,
+     "lesion_inmediata": 0.9997193124793219,
+     "lesion_recuperada": 0.9999364283955025
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6081035934788493,
+     "margen": 0.2239401311327773,
+     "continuidad_1000": 0.9997193124793219,
+     "continuidad_3000": 0.999675543455831,
+     "lesion_inmediata": 0.9997193124793219,
+     "lesion_recuperada": 0.9999364283955025
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9034944391226353,
+     "margen": 0.051723436773753496,
+     "continuidad_1000": 0.9982302425890333,
+     "continuidad_3000": 0.840518208389253,
+     "lesion_inmediata": 0.8940170119367415,
+     "lesion_recuperada": 0.9908838154068373
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.1964340407313135,
+     "margen": 0.41844633280792337,
+     "continuidad_1000": 0.9727962955964592,
+     "continuidad_3000": 0.3201935764378037,
+     "lesion_inmediata": 0.8555871517229942,
+     "lesion_recuperada": 0.9472801273578302
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41386948888028685,
+     "margen": 0.30416148173025787,
+     "continuidad_1000": 0.9864064327485712,
+     "continuidad_3000": 0.5200536053487698,
+     "lesion_inmediata": 0.8508918638278509,
+     "lesion_recuperada": 0.9730739650336143
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8223525488404658,
+     "margen": 0.08251949075404348,
+     "continuidad_1000": 0.9971410009609478,
+     "continuidad_3000": 0.7999409834916542,
+     "lesion_inmediata": 0.8801036588873173,
+     "lesion_recuperada": 0.9918684436175972
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2793517354342537,
+     "margen": 0.38126349830335826,
+     "continuidad_1000": 0.9829148116738932,
+     "continuidad_3000": 0.4758287726370465,
+     "lesion_inmediata": 0.8375034030040046,
+     "lesion_recuperada": 0.9295215226259642
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42527632159221257,
+     "margen": 0.30306327825157564,
+     "continuidad_1000": 0.9893180078129102,
+     "continuidad_3000": 0.5869348480464035,
+     "lesion_inmediata": 0.8359389752498309,
+     "lesion_recuperada": 0.9631061556532386
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5205859651719594,
+     "margen": 0.30986823507515826,
+     "continuidad_1000": 0.9998180221923415,
+     "continuidad_3000": 0.9991695880954348,
+     "lesion_inmediata": 0.9998180221923415,
+     "lesion_recuperada": 0.9998607583847808
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5205859651719594,
+     "margen": 0.30986823507515826,
+     "continuidad_1000": 0.9998180221923415,
+     "continuidad_3000": 0.9991695880954348,
+     "lesion_inmediata": 0.9998180221923415,
+     "lesion_recuperada": 0.9998607583847808
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5205859651719594,
+     "margen": 0.30986823507515826,
+     "continuidad_1000": 0.9998180221923415,
+     "continuidad_3000": 0.9991695880954348,
+     "lesion_inmediata": 0.9998180221923415,
+     "lesion_recuperada": 0.9998607583847808
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9075623774984055,
+     "margen": 0.0551761622770226,
+     "continuidad_1000": 0.9967974708790911,
+     "continuidad_3000": 0.9087533003107501,
+     "lesion_inmediata": 0.9105244236160727,
+     "lesion_recuperada": 0.9829544882811718
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.13982258420908186,
+     "margen": 0.4482041289381469,
+     "continuidad_1000": 0.9382500240332611,
+     "continuidad_3000": 0.6092649697298197,
+     "lesion_inmediata": 0.7282527738781878,
+     "lesion_recuperada": 0.9382492617800285
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3742862279465194,
+     "margen": 0.3322732302629521,
+     "continuidad_1000": 0.9661850177976931,
+     "continuidad_3000": 0.7049068229395048,
+     "lesion_inmediata": 0.7872118747040964,
+     "lesion_recuperada": 0.9660891757003554
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7960431006050428,
+     "margen": 0.12048550532410328,
+     "continuidad_1000": 0.9967645997107365,
+     "continuidad_3000": 0.9067245347934779,
+     "lesion_inmediata": 0.8379741772843478,
+     "lesion_recuperada": 0.9753378316915126
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.11378629513885766,
+     "margen": 0.5156246377789154,
+     "continuidad_1000": 0.9765799012574633,
+     "continuidad_3000": 0.7556422009669856,
+     "lesion_inmediata": 0.6310875565349842,
+     "lesion_recuperada": 0.9480888668012266
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3047481467196951,
+     "margen": 0.4202863974651505,
+     "continuidad_1000": 0.9865181548278614,
+     "continuidad_3000": 0.7989256639429049,
+     "lesion_inmediata": 0.67250213746956,
+     "lesion_recuperada": 0.959748742806167
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5568274585630986,
+     "margen": 0.2875450807291419,
+     "continuidad_1000": 0.9998525907666886,
+     "continuidad_3000": 0.9996110693495863,
+     "lesion_inmediata": 0.9998525907666886,
+     "lesion_recuperada": 0.9998918762013645
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5568274585630986,
+     "margen": 0.2875450807291419,
+     "continuidad_1000": 0.9998525907666886,
+     "continuidad_3000": 0.9996110693495863,
+     "lesion_inmediata": 0.9998525907666886,
+     "lesion_recuperada": 0.9998918762013645
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5568274585630986,
+     "margen": 0.2875450807291419,
+     "continuidad_1000": 0.9998525907666886,
+     "continuidad_3000": 0.9996110693495863,
+     "lesion_inmediata": 0.9998525907666886,
+     "lesion_recuperada": 0.9998918762013645
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8585287581092301,
+     "margen": 0.05878923112525005,
+     "continuidad_1000": 0.9978365202636704,
+     "continuidad_3000": 0.9261515629600852,
+     "lesion_inmediata": 0.8285082201490722,
+     "lesion_recuperada": 0.975235573272133
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.18530860264154816,
+     "margen": 0.38233744281568754,
+     "continuidad_1000": 0.9693915732665545,
+     "continuidad_3000": 0.7804218060391824,
+     "lesion_inmediata": 0.8610659309491093,
+     "lesion_recuperada": 0.881486295765193
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43165831923134784,
+     "margen": 0.2682249617846401,
+     "continuidad_1000": 0.9864795663528038,
+     "continuidad_3000": 0.8468737729045511,
+     "lesion_inmediata": 0.8146477623105554,
+     "lesion_recuperada": 0.9473586298461362
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7126881098262179,
+     "margen": 0.1269362000923189,
+     "continuidad_1000": 0.99721616174384,
+     "continuidad_3000": 0.9517643681127802,
+     "lesion_inmediata": 0.7685413030904152,
+     "lesion_recuperada": 0.9769731284032543
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.07829568859974449,
+     "margen": 0.42590873289876024,
+     "continuidad_1000": 0.9821879312022425,
+     "continuidad_3000": 0.9013323844347735,
+     "lesion_inmediata": 0.7129555099259148,
+     "lesion_recuperada": 0.9227476147448027
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29363871518160295,
+     "margen": 0.3182478703772367,
+     "continuidad_1000": 0.9911104111307676,
+     "continuidad_3000": 0.9332025368272711,
+     "lesion_inmediata": 0.7014366967859029,
+     "lesion_recuperada": 0.9648390158717245
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5221698940511408,
+     "margen": 0.28136434094148877,
+     "continuidad_1000": 0.9997253286607005,
+     "continuidad_3000": 0.9992650109775867,
+     "lesion_inmediata": 0.9997253286607005,
+     "lesion_recuperada": 0.9999440721850975
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5221698940511408,
+     "margen": 0.28136434094148877,
+     "continuidad_1000": 0.9997253286607005,
+     "continuidad_3000": 0.9992650109775867,
+     "lesion_inmediata": 0.9997253286607005,
+     "lesion_recuperada": 0.9999440721850975
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5221698940511408,
+     "margen": 0.28136434094148877,
+     "continuidad_1000": 0.9997253286607005,
+     "continuidad_3000": 0.9992650109775867,
+     "lesion_inmediata": 0.9997253286607005,
+     "lesion_recuperada": 0.9999440721850975
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9250505056454122,
+     "margen": 0.033884328415906474,
+     "continuidad_1000": 0.9965439448104078,
+     "continuidad_3000": 0.8936185728033575,
+     "lesion_inmediata": 0.8772922524022851,
+     "lesion_recuperada": 0.98727616519442
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.07633494177343085,
+     "margen": 0.4520341610456173,
+     "continuidad_1000": 0.9611900412576713,
+     "continuidad_3000": 0.37122209420383157,
+     "lesion_inmediata": 0.8023366418774974,
+     "lesion_recuperada": 0.8889560613937864
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3980976175621889,
+     "margen": 0.2998695376469948,
+     "continuidad_1000": 0.9735195406179695,
+     "continuidad_3000": 0.5798621655660361,
+     "lesion_inmediata": 0.7892982142729915,
+     "lesion_recuperada": 0.9557537546173626
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.820539554401371,
+     "margen": 0.0724725298847837,
+     "continuidad_1000": 0.9970133928739496,
+     "continuidad_3000": 0.9008484992474516,
+     "lesion_inmediata": 0.8361931556373143,
+     "lesion_recuperada": 0.9845465876888263
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.06601619688204499,
+     "margen": 0.35823448112324474,
+     "continuidad_1000": 0.9869514097362174,
+     "continuidad_3000": 0.7246491507280588,
+     "lesion_inmediata": 0.7296740815926454,
+     "lesion_recuperada": 0.9082940846049207
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3311252416087924,
+     "margen": 0.2626177576526832,
+     "continuidad_1000": 0.9904303122116037,
+     "continuidad_3000": 0.7921443278820752,
+     "lesion_inmediata": 0.7236846878506471,
+     "lesion_recuperada": 0.9567181629620177
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785307692195618,
+     "margen": 0.21120333507969655,
+     "continuidad_1000": 0.999722507178304,
+     "continuidad_3000": 0.9991048574743363,
+     "lesion_inmediata": 0.999722507178304,
+     "lesion_recuperada": 0.9999072064004396
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785307692195618,
+     "margen": 0.21120333507969655,
+     "continuidad_1000": 0.999722507178304,
+     "continuidad_3000": 0.9991048574743363,
+     "lesion_inmediata": 0.999722507178304,
+     "lesion_recuperada": 0.9999072064004396
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5785307692195618,
+     "margen": 0.21120333507969655,
+     "continuidad_1000": 0.999722507178304,
+     "continuidad_3000": 0.9991048574743363,
+     "lesion_inmediata": 0.999722507178304,
+     "lesion_recuperada": 0.9999072064004396
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9152745461588957,
+     "margen": 0.055425423170657996,
+     "continuidad_1000": 0.9969674976699835,
+     "continuidad_3000": 0.8367383606854647,
+     "lesion_inmediata": 0.9228349255955482,
+     "lesion_recuperada": 0.9800940446327226
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.03919494847963971,
+     "margen": 0.7395962892288338,
+     "continuidad_1000": 0.9719059913411264,
+     "continuidad_3000": 0.3329171902952165,
+     "lesion_inmediata": 0.7974454697983283,
+     "lesion_recuperada": 0.859815822743399
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3566317599129321,
+     "margen": 0.4804366871127778,
+     "continuidad_1000": 0.9813351496091541,
+     "continuidad_3000": 0.5106021905819342,
+     "lesion_inmediata": 0.8607599694066964,
+     "lesion_recuperada": 0.9501910417933375
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8027060660571899,
+     "margen": 0.09250916801422972,
+     "continuidad_1000": 0.9956749092875836,
+     "continuidad_3000": 0.7892848020810229,
+     "lesion_inmediata": 0.9397338538883329,
+     "lesion_recuperada": 0.9895992475558638
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.05090401793945471,
+     "margen": 0.4189892452373645,
+     "continuidad_1000": 0.9804100785648564,
+     "continuidad_3000": 0.4751248154375251,
+     "lesion_inmediata": 0.8584179208248899,
+     "lesion_recuperada": 0.9376259178721266
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.29901516706825987,
+     "margen": 0.32821817800168657,
+     "continuidad_1000": 0.9854932334200571,
+     "continuidad_3000": 0.571742879708215,
+     "lesion_inmediata": 0.9049927988734486,
+     "lesion_recuperada": 0.9815454807069809
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6278025122671248,
+     "margen": 0.2366186029562135,
+     "continuidad_1000": 0.9998524345950145,
+     "continuidad_3000": 0.9995134040798442,
+     "lesion_inmediata": 0.9998524345950145,
+     "lesion_recuperada": 0.9999287423397046
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6278025122671248,
+     "margen": 0.2366186029562135,
+     "continuidad_1000": 0.9998524345950145,
+     "continuidad_3000": 0.9995134040798442,
+     "lesion_inmediata": 0.9998524345950145,
+     "lesion_recuperada": 0.9999287423397046
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6278025122671248,
+     "margen": 0.2366186029562135,
+     "continuidad_1000": 0.9998524345950145,
+     "continuidad_3000": 0.9995134040798442,
+     "lesion_inmediata": 0.9998524345950145,
+     "lesion_recuperada": 0.9999287423397046
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9235388345969205,
+     "margen": 0.043442520076185175,
+     "continuidad_1000": 0.9977748752833878,
+     "continuidad_3000": 0.9694441768019191,
+     "lesion_inmediata": 0.9145046266758311,
+     "lesion_recuperada": 0.9893087162752905
+    },
+    "distintivo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.17385764547991428,
+     "margen": 0.40099449475560883,
+     "continuidad_1000": 0.9528196971287518,
+     "continuidad_3000": 0.6635608011155866,
+     "lesion_inmediata": 0.771034769592602,
+     "lesion_recuperada": 0.860693799492851
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4519956329647035,
+     "margen": 0.2889485055096857,
+     "continuidad_1000": 0.9772937872395572,
+     "continuidad_3000": 0.8156403514548272,
+     "lesion_inmediata": 0.8215102854946132,
+     "lesion_recuperada": 0.9460645722497615
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7910843998552545,
+     "margen": 0.11455191885975391,
+     "continuidad_1000": 0.9966248761393284,
+     "continuidad_3000": 0.9813351721704988,
+     "lesion_inmediata": 0.8971781803616272,
+     "lesion_recuperada": 0.9911774819658689
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.16703438567557208,
+     "margen": 0.4976000697965846,
+     "continuidad_1000": 0.9799195035657164,
+     "continuidad_3000": 0.885061856555461,
+     "lesion_inmediata": 0.7654474032187828,
+     "lesion_recuperada": 0.9500406897390868
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36805682822620833,
+     "margen": 0.3886141420144423,
+     "continuidad_1000": 0.9870641781429342,
+     "continuidad_3000": 0.9356337394817569,
+     "lesion_inmediata": 0.8034158951488909,
+     "lesion_recuperada": 0.9792986570901135
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49502386154889405,
+     "margen": 0.2784298216454444,
+     "continuidad_1000": 0.9998078664385573,
+     "continuidad_3000": 0.9995743819633652,
+     "lesion_inmediata": 0.9998078664385573,
+     "lesion_recuperada": 0.9998892524242904
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49502386154889405,
+     "margen": 0.2784298216454444,
+     "continuidad_1000": 0.9998078664385573,
+     "continuidad_3000": 0.9995743819633652,
+     "lesion_inmediata": 0.9998078664385573,
+     "lesion_recuperada": 0.9998892524242904
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49502386154889405,
+     "margen": 0.2784298216454444,
+     "continuidad_1000": 0.9998078664385573,
+     "continuidad_3000": 0.9995743819633652,
+     "lesion_inmediata": 0.9998078664385573,
+     "lesion_recuperada": 0.9998892524242904
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.928047015593874,
+     "margen": 0.04658613943928758,
+     "continuidad_1000": 0.9964557912102397,
+     "continuidad_3000": 0.8897221706941897,
+     "lesion_inmediata": 0.9298765087584823,
+     "lesion_recuperada": 0.9876990692513236
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.33362047509178916,
+     "margen": 0.4619745615925832,
+     "continuidad_1000": 0.9750938364649758,
+     "continuidad_3000": 0.48348178563205396,
+     "lesion_inmediata": 0.8927835455480521,
+     "lesion_recuperada": 0.9285540412583916
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5637184333548764,
+     "margen": 0.2975069330933357,
+     "continuidad_1000": 0.98566698854945,
+     "continuidad_3000": 0.6868371811902536,
+     "lesion_inmediata": 0.9112480755227962,
+     "lesion_recuperada": 0.9703874706725216
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8334174583035218,
+     "margen": 0.10482313193289967,
+     "continuidad_1000": 0.996348040826805,
+     "continuidad_3000": 0.8855303175500603,
+     "lesion_inmediata": 0.9302216498865419,
+     "lesion_recuperada": 0.988243469066734
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.19632035710737708,
+     "margen": 0.5357628768539233,
+     "continuidad_1000": 0.9899484509885407,
+     "continuidad_3000": 0.6470940179882386,
+     "lesion_inmediata": 0.9299282188618113,
+     "lesion_recuperada": 0.9654688851569803
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.41242372905197655,
+     "margen": 0.3919107533071819,
+     "continuidad_1000": 0.9929337233837964,
+     "continuidad_3000": 0.7662198847071972,
+     "lesion_inmediata": 0.9318742159007836,
+     "lesion_recuperada": 0.9828093395580604
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6094576142839107,
+     "margen": 0.2531879249402647,
+     "continuidad_1000": 0.9999480304269367,
+     "continuidad_3000": 0.9995909551315005,
+     "lesion_inmediata": 0.9999480304269367,
+     "lesion_recuperada": 0.9998940408354011
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6094576142839107,
+     "margen": 0.2531879249402647,
+     "continuidad_1000": 0.9999480304269367,
+     "continuidad_3000": 0.9995909551315005,
+     "lesion_inmediata": 0.9999480304269367,
+     "lesion_recuperada": 0.9998940408354011
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6094576142839107,
+     "margen": 0.2531879249402647,
+     "continuidad_1000": 0.9999480304269367,
+     "continuidad_3000": 0.9995909551315005,
+     "lesion_inmediata": 0.9999480304269367,
+     "lesion_recuperada": 0.9998940408354011
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9216237130894545,
+     "margen": 0.04324153286576917,
+     "continuidad_1000": 0.9977788865409019,
+     "continuidad_3000": 0.9666304366731118,
+     "lesion_inmediata": 0.9352740651402653,
+     "lesion_recuperada": 0.9925007663277183
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.18737635301561004,
+     "margen": 0.43357420595724844,
+     "continuidad_1000": 0.9734203256033616,
+     "continuidad_3000": 0.6283399839828965,
+     "lesion_inmediata": 0.8133841029373668,
+     "lesion_recuperada": 0.9046120087083648
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4302549611264916,
+     "margen": 0.3015707915823121,
+     "continuidad_1000": 0.9833641811714257,
+     "continuidad_3000": 0.7771068045223748,
+     "lesion_inmediata": 0.8661838378294116,
+     "lesion_recuperada": 0.9532916567020729
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8708672535491592,
+     "margen": 0.07399947641690903,
+     "continuidad_1000": 0.9975657738902348,
+     "continuidad_3000": 0.9731867907977311,
+     "lesion_inmediata": 0.8967318827486556,
+     "lesion_recuperada": 0.9768085107420422
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.24858776044916062,
+     "margen": 0.41275968616645525,
+     "continuidad_1000": 0.9846212453746311,
+     "continuidad_3000": 0.8415287280902161,
+     "lesion_inmediata": 0.6884288968626252,
+     "lesion_recuperada": 0.8731838157324646
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5010026612832159,
+     "margen": 0.2610808169393408,
+     "continuidad_1000": 0.9906697170628371,
+     "continuidad_3000": 0.9061935285266104,
+     "lesion_inmediata": 0.7623854903431794,
+     "lesion_recuperada": 0.9241503757548034
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6424561229200685,
+     "margen": 0.23706898576321253,
+     "continuidad_1000": 0.9998209246701802,
+     "continuidad_3000": 0.9996339862458831,
+     "lesion_inmediata": 0.9998209246701802,
+     "lesion_recuperada": 0.9998198460861839
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6424561229200685,
+     "margen": 0.23706898576321253,
+     "continuidad_1000": 0.9998209246701802,
+     "continuidad_3000": 0.9996339862458831,
+     "lesion_inmediata": 0.9998209246701802,
+     "lesion_recuperada": 0.9998198460861839
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6424561229200685,
+     "margen": 0.23706898576321253,
+     "continuidad_1000": 0.9998209246701802,
+     "continuidad_3000": 0.9996339862458831,
+     "lesion_inmediata": 0.9998209246701802,
+     "lesion_recuperada": 0.9998198460861839
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9362122919785062,
+     "margen": 0.031070732495342573,
+     "continuidad_1000": 0.9967425112767642,
+     "continuidad_3000": 0.9355423891946913,
+     "lesion_inmediata": 0.9247499769933608,
+     "lesion_recuperada": 0.9903486391445112
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.054639872431086235,
+     "margen": 0.41172245651912903,
+     "continuidad_1000": 0.9223533124498692,
+     "continuidad_3000": 0.5315033264921464,
+     "lesion_inmediata": 0.6875797732524601,
+     "lesion_recuperada": 0.8206342502488969
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3166281938200777,
+     "margen": 0.2962574034769017,
+     "continuidad_1000": 0.9514096762149125,
+     "continuidad_3000": 0.7040597251897527,
+     "lesion_inmediata": 0.7623427450166149,
+     "lesion_recuperada": 0.9057381872120759
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.887412801370086,
+     "margen": 0.05070579555681246,
+     "continuidad_1000": 0.9973351895555133,
+     "continuidad_3000": 0.9593664506011779,
+     "lesion_inmediata": 0.8893028006741468,
+     "lesion_recuperada": 0.9840806085649025
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.32518877969832943,
+     "margen": 0.33642704608181456,
+     "continuidad_1000": 0.973046098575812,
+     "continuidad_3000": 0.8516364087128602,
+     "lesion_inmediata": 0.7440455217298,
+     "lesion_recuperada": 0.9154457813118241
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5090020566848776,
+     "margen": 0.22768742565366548,
+     "continuidad_1000": 0.9859270205260335,
+     "continuidad_3000": 0.9092651850546197,
+     "lesion_inmediata": 0.7685851679330186,
+     "lesion_recuperada": 0.9513244373255435
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7033223307373594,
+     "margen": 0.15150069724171758,
+     "continuidad_1000": 0.9997404989737264,
+     "continuidad_3000": 0.9994690590594858,
+     "lesion_inmediata": 0.9997404989737264,
+     "lesion_recuperada": 0.9998749736932809
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7033223307373594,
+     "margen": 0.15150069724171758,
+     "continuidad_1000": 0.9997404989737264,
+     "continuidad_3000": 0.9994690590594858,
+     "lesion_inmediata": 0.9997404989737264,
+     "lesion_recuperada": 0.9998749736932809
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7033223307373594,
+     "margen": 0.15150069724171758,
+     "continuidad_1000": 0.9997404989737264,
+     "continuidad_3000": 0.9994690590594858,
+     "lesion_inmediata": 0.9997404989737264,
+     "lesion_recuperada": 0.9998749736932809
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9393926120623325,
+     "margen": 0.030620369686298277,
+     "continuidad_1000": 0.997895098654959,
+     "continuidad_3000": 0.8342954072863261,
+     "lesion_inmediata": 0.9050001335964293,
+     "lesion_recuperada": 0.9862733624984413
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20606957325840108,
+     "margen": 0.4026557353159035,
+     "continuidad_1000": 0.9614418317142123,
+     "continuidad_3000": 0.3165369656935902,
+     "lesion_inmediata": 0.8617217272145402,
+     "lesion_recuperada": 0.8617079225320813
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4784756789471621,
+     "margen": 0.2811755324478558,
+     "continuidad_1000": 0.981594867167526,
+     "continuidad_3000": 0.4602466465544713,
+     "lesion_inmediata": 0.8768333610416614,
+     "lesion_recuperada": 0.9508668820427463
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.856066106770227,
+     "margen": 0.07106945254166952,
+     "continuidad_1000": 0.9969403438872276,
+     "continuidad_3000": 0.8241590631969608,
+     "lesion_inmediata": 0.9267902880024366,
+     "lesion_recuperada": 0.9888454143533947
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.10894525728281794,
+     "margen": 0.5030819269081616,
+     "continuidad_1000": 0.9776269686169553,
+     "continuidad_3000": 0.4872427568386723,
+     "lesion_inmediata": 0.9234634374697116,
+     "lesion_recuperada": 0.9219805861289491
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3665219705263546,
+     "margen": 0.3498119735679903,
+     "continuidad_1000": 0.9871461390318252,
+     "continuidad_3000": 0.5837577572994714,
+     "lesion_inmediata": 0.9368771795304683,
+     "lesion_recuperada": 0.971794501180209
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5945944179376167,
+     "margen": 0.2382734051950881,
+     "continuidad_1000": 0.9998169540676098,
+     "continuidad_3000": 0.9992188368067833,
+     "lesion_inmediata": 0.9998169540676098,
+     "lesion_recuperada": 0.9997915223887416
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5945944179376167,
+     "margen": 0.2382734051950881,
+     "continuidad_1000": 0.9998169540676098,
+     "continuidad_3000": 0.9992188368067833,
+     "lesion_inmediata": 0.9998169540676098,
+     "lesion_recuperada": 0.9997915223887416
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5945944179376167,
+     "margen": 0.2382734051950881,
+     "continuidad_1000": 0.9998169540676098,
+     "continuidad_3000": 0.9992188368067833,
+     "lesion_inmediata": 0.9998169540676098,
+     "lesion_recuperada": 0.9997915223887416
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9077692930241495,
+     "margen": 0.046986374928582465,
+     "continuidad_1000": 0.9954097178826409,
+     "continuidad_3000": 0.8829226275914205,
+     "lesion_inmediata": 0.9351704883884637,
+     "lesion_recuperada": 0.9956106615096375
+    },
+    "distintivo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.14822103895337205,
+     "margen": 0.3338315477692702,
+     "continuidad_1000": 0.9550708243800599,
+     "continuidad_3000": 0.40914016646297857,
+     "lesion_inmediata": 0.7852411980083852,
+     "lesion_recuperada": 0.8072977553445978
+    },
+    "combinado": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3652250422659924,
+     "margen": 0.24567190557438226,
+     "continuidad_1000": 0.9643206941618326,
+     "continuidad_3000": 0.5548971454418195,
+     "lesion_inmediata": 0.828653989175124,
+     "lesion_recuperada": 0.904343787488395
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8074372100789783,
+     "margen": 0.06722746971348396,
+     "continuidad_1000": 0.9956358754172497,
+     "continuidad_3000": 0.8379158142684374,
+     "lesion_inmediata": 0.9533755063004975,
+     "lesion_recuperada": 0.9955741357998734
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.10035264158126718,
+     "margen": 0.36653548678464204,
+     "continuidad_1000": 0.9772826315174964,
+     "continuidad_3000": 0.42922345694657055,
+     "lesion_inmediata": 0.9144876201418017,
+     "lesion_recuperada": 0.921113355428381
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3225342522704354,
+     "margen": 0.24830444335306287,
+     "continuidad_1000": 0.9833407047845498,
+     "continuidad_3000": 0.5543332388935718,
+     "lesion_inmediata": 0.9392395630831089,
+     "lesion_recuperada": 0.9689972396284984
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6015690728755423,
+     "margen": 0.20970191512887673,
+     "continuidad_1000": 0.999823311007145,
+     "continuidad_3000": 0.999523962306323,
+     "lesion_inmediata": 0.999823311007145,
+     "lesion_recuperada": 0.9999514119539784
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6015690728755423,
+     "margen": 0.20970191512887673,
+     "continuidad_1000": 0.999823311007145,
+     "continuidad_3000": 0.999523962306323,
+     "lesion_inmediata": 0.999823311007145,
+     "lesion_recuperada": 0.9999514119539784
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6015690728755423,
+     "margen": 0.20970191512887673,
+     "continuidad_1000": 0.999823311007145,
+     "continuidad_3000": 0.999523962306323,
+     "lesion_inmediata": 0.999823311007145,
+     "lesion_recuperada": 0.9999514119539784
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9377470050899844,
+     "margen": 0.03070286812301289,
+     "continuidad_1000": 0.9957967222757084,
+     "continuidad_3000": 0.9265820920099253,
+     "lesion_inmediata": 0.9188314751559047,
+     "lesion_recuperada": 0.9980802117919291
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20659299107831022,
+     "margen": 0.34058709099722445,
+     "continuidad_1000": 0.9513012739857211,
+     "continuidad_3000": 0.46171119955592793,
+     "lesion_inmediata": 0.8195065249473613,
+     "lesion_recuperada": 0.8969615500208318
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3640101935631722,
+     "margen": 0.27051609989025166,
+     "continuidad_1000": 0.9614770606445237,
+     "continuidad_3000": 0.5848071767503937,
+     "lesion_inmediata": 0.7918479323862199,
+     "lesion_recuperada": 0.9524890568783552
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8361770279588605,
+     "margen": 0.07855508808422006,
+     "continuidad_1000": 0.9959182897061427,
+     "continuidad_3000": 0.925716718225694,
+     "lesion_inmediata": 0.8796752213675515,
+     "lesion_recuperada": 0.9939224335911607
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.12199581564823828,
+     "margen": 0.4433507581490932,
+     "continuidad_1000": 0.9759968348759881,
+     "continuidad_3000": 0.7284655264353561,
+     "lesion_inmediata": 0.7971657792871433,
+     "lesion_recuperada": 0.9385378895474125
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2564485855704683,
+     "margen": 0.3640856139867688,
+     "continuidad_1000": 0.9802597430988297,
+     "continuidad_3000": 0.7660945052068177,
+     "lesion_inmediata": 0.7639879001518932,
+     "lesion_recuperada": 0.9680806216798784
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7091364623981735,
+     "margen": 0.14693604383150308,
+     "continuidad_1000": 0.9997353113445206,
+     "continuidad_3000": 0.9993095466119216,
+     "lesion_inmediata": 0.9997353113445206,
+     "lesion_recuperada": 0.9999515396481861
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7091364623981735,
+     "margen": 0.14693604383150308,
+     "continuidad_1000": 0.9997353113445206,
+     "continuidad_3000": 0.9993095466119216,
+     "lesion_inmediata": 0.9997353113445206,
+     "lesion_recuperada": 0.9999515396481861
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7091364623981735,
+     "margen": 0.14693604383150308,
+     "continuidad_1000": 0.9997353113445206,
+     "continuidad_3000": 0.9993095466119216,
+     "lesion_inmediata": 0.9997353113445206,
+     "lesion_recuperada": 0.9999515396481861
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9358317605117242,
+     "margen": 0.026818905443050028,
+     "continuidad_1000": 0.9971958950829953,
+     "continuidad_3000": 0.9657081077610165,
+     "lesion_inmediata": 0.9299571682808826,
+     "lesion_recuperada": 0.9943278400152362
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.25088788613077107,
+     "margen": 0.3674461971743956,
+     "continuidad_1000": 0.9531831307340138,
+     "continuidad_3000": 0.6380772640376743,
+     "lesion_inmediata": 0.7555991844569548,
+     "lesion_recuperada": 0.8977553463254186
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.45554365514366335,
+     "margen": 0.2704443769631422,
+     "continuidad_1000": 0.9719182198766082,
+     "continuidad_3000": 0.7517443269015062,
+     "lesion_inmediata": 0.8081178891783428,
+     "lesion_recuperada": 0.9590990868558463
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8607271861456928,
+     "margen": 0.058005103064486065,
+     "continuidad_1000": 0.996150398932082,
+     "continuidad_3000": 0.9749293123797459,
+     "lesion_inmediata": 0.9183556598571382,
+     "lesion_recuperada": 0.9889316660244707
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.16651998663371478,
+     "margen": 0.36739697529020415,
+     "continuidad_1000": 0.9673159442478831,
+     "continuidad_3000": 0.836646071460764,
+     "lesion_inmediata": 0.7953205035548049,
+     "lesion_recuperada": 0.9233305289698955
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3601091942188558,
+     "margen": 0.28704284707391875,
+     "continuidad_1000": 0.9779282162331152,
+     "continuidad_3000": 0.8905275875917185,
+     "lesion_inmediata": 0.8284340657386619,
+     "lesion_recuperada": 0.9605330834553817
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6934664127814766,
+     "margen": 0.15602658877747136,
+     "continuidad_1000": 0.9998729706180542,
+     "continuidad_3000": 0.9996743073912876,
+     "lesion_inmediata": 0.9998729706180542,
+     "lesion_recuperada": 0.9999292498694768
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6934664127814766,
+     "margen": 0.15602658877747136,
+     "continuidad_1000": 0.9998729706180542,
+     "continuidad_3000": 0.9996743073912876,
+     "lesion_inmediata": 0.9998729706180542,
+     "lesion_recuperada": 0.9999292498694768
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6934664127814766,
+     "margen": 0.15602658877747136,
+     "continuidad_1000": 0.9998729706180542,
+     "continuidad_3000": 0.9996743073912876,
+     "lesion_inmediata": 0.9998729706180542,
+     "lesion_recuperada": 0.9999292498694768
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9211074753771286,
+     "margen": 0.031133344332086237,
+     "continuidad_1000": 0.997695183747035,
+     "continuidad_3000": 0.8797301370976469,
+     "lesion_inmediata": 0.891329344449209,
+     "lesion_recuperada": 0.9914024295157238
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.04019823673885496,
+     "margen": 0.36721400630555107,
+     "continuidad_1000": 0.9691545589596888,
+     "continuidad_3000": 0.4391426220420549,
+     "lesion_inmediata": 0.8819242448233116,
+     "lesion_recuperada": 0.8966752229581928
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4285550929139641,
+     "margen": 0.2044058829904463,
+     "continuidad_1000": 0.9806315148690173,
+     "continuidad_3000": 0.6384066209029092,
+     "lesion_inmediata": 0.8817131953805051,
+     "lesion_recuperada": 0.9542701368586002
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8188257263219308,
+     "margen": 0.07524314977314682,
+     "continuidad_1000": 0.9974518017929145,
+     "continuidad_3000": 0.9103460043291154,
+     "lesion_inmediata": 0.8942597265569562,
+     "lesion_recuperada": 0.9915168796394926
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.060343359733015065,
+     "margen": 0.3286592728481308,
+     "continuidad_1000": 0.9848135709108462,
+     "continuidad_3000": 0.7103902530248899,
+     "lesion_inmediata": 0.8550999923752958,
+     "lesion_recuperada": 0.9477252327234337
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3693135613971464,
+     "margen": 0.2199272647950434,
+     "continuidad_1000": 0.9895265900424688,
+     "continuidad_3000": 0.7988861964230113,
+     "lesion_inmediata": 0.8714039160112358,
+     "lesion_recuperada": 0.9759771687965565
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46177437776087255,
+     "margen": 0.17164473636300662,
+     "continuidad_1000": 0.9995645310057234,
+     "continuidad_3000": 0.9993038996011498,
+     "lesion_inmediata": 0.9995645310057234,
+     "lesion_recuperada": 0.9998662597515136
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46177437776087255,
+     "margen": 0.17164473636300662,
+     "continuidad_1000": 0.9995645310057234,
+     "continuidad_3000": 0.9993038996011498,
+     "lesion_inmediata": 0.9995645310057234,
+     "lesion_recuperada": 0.9998662597515136
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46177437776087255,
+     "margen": 0.17164473636300662,
+     "continuidad_1000": 0.9995645310057234,
+     "continuidad_3000": 0.9993038996011498,
+     "lesion_inmediata": 0.9995645310057234,
+     "lesion_recuperada": 0.9998662597515136
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9136600229873734,
+     "margen": 0.038370301289555354,
+     "continuidad_1000": 0.9950925061582628,
+     "continuidad_3000": 0.8616809919567792,
+     "lesion_inmediata": 0.8945236698338088,
+     "lesion_recuperada": 0.98895820646428
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.22372024412105246,
+     "margen": 0.3779277009623925,
+     "continuidad_1000": 0.9449331421278275,
+     "continuidad_3000": 0.5161994004358486,
+     "lesion_inmediata": 0.7437683064535277,
+     "lesion_recuperada": 0.929636432237786
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4682303313024236,
+     "margen": 0.27613920280372467,
+     "continuidad_1000": 0.9695903242014224,
+     "continuidad_3000": 0.6370266632836713,
+     "lesion_inmediata": 0.8234243680529243,
+     "lesion_recuperada": 0.9695499634533692
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8079704282160487,
+     "margen": 0.09095115227111432,
+     "continuidad_1000": 0.9952758000540497,
+     "continuidad_3000": 0.832241755777171,
+     "lesion_inmediata": 0.8870510552956995,
+     "lesion_recuperada": 0.9905720945278315
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.1772181724768456,
+     "margen": 0.3794301108028392,
+     "continuidad_1000": 0.9643014219756564,
+     "continuidad_3000": 0.6357638362860056,
+     "lesion_inmediata": 0.8040892626041588,
+     "lesion_recuperada": 0.9553209537605686
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.40453466564543794,
+     "margen": 0.29787618056261395,
+     "continuidad_1000": 0.9806154751378253,
+     "continuidad_3000": 0.7126374014725158,
+     "lesion_inmediata": 0.8538623682572016,
+     "lesion_recuperada": 0.9800772783296513
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5731032223230738,
+     "margen": 0.22482371203878979,
+     "continuidad_1000": 0.9995449121518165,
+     "continuidad_3000": 0.9990615265001602,
+     "lesion_inmediata": 0.9995449121518165,
+     "lesion_recuperada": 0.9998946154388632
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5731032223230738,
+     "margen": 0.22482371203878979,
+     "continuidad_1000": 0.9995449121518165,
+     "continuidad_3000": 0.9990615265001602,
+     "lesion_inmediata": 0.9995449121518165,
+     "lesion_recuperada": 0.9998946154388632
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5731032223230738,
+     "margen": 0.22482371203878979,
+     "continuidad_1000": 0.9995449121518165,
+     "continuidad_3000": 0.9990615265001602,
+     "lesion_inmediata": 0.9995449121518165,
+     "lesion_recuperada": 0.9998946154388632
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9152765946443352,
+     "margen": 0.048352124755977756,
+     "continuidad_1000": 0.9975775533624551,
+     "continuidad_3000": 0.9299944200586431,
+     "lesion_inmediata": 0.9381699612142964,
+     "lesion_recuperada": 0.9964501262168661
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.2649891821832782,
+     "margen": 0.4909746487129873,
+     "continuidad_1000": 0.9773767256258149,
+     "continuidad_3000": 0.35733918649376745,
+     "lesion_inmediata": 0.745541277836558,
+     "lesion_recuperada": 0.8845143557797552
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4239597843147061,
+     "margen": 0.3457778364300312,
+     "continuidad_1000": 0.982907664537986,
+     "continuidad_3000": 0.5642047097496145,
+     "lesion_inmediata": 0.8452314890851315,
+     "lesion_recuperada": 0.9528195136361545
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8105167033999979,
+     "margen": 0.09140958638739745,
+     "continuidad_1000": 0.9968367539219162,
+     "continuidad_3000": 0.9084229201655559,
+     "lesion_inmediata": 0.9325438516641658,
+     "lesion_recuperada": 0.9952137739974246
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.15771868991369034,
+     "margen": 0.4614976194570551,
+     "continuidad_1000": 0.9818106535677563,
+     "continuidad_3000": 0.53236484312307,
+     "lesion_inmediata": 0.8032391273884748,
+     "lesion_recuperada": 0.9319717593804482
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.35661523756396757,
+     "margen": 0.35168171669153936,
+     "continuidad_1000": 0.9867446879272279,
+     "continuidad_3000": 0.6734096046052569,
+     "lesion_inmediata": 0.8773395093745888,
+     "lesion_recuperada": 0.9743513104231423
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6316915479194655,
+     "margen": 0.1714279121737561,
+     "continuidad_1000": 0.9996656295224632,
+     "continuidad_3000": 0.9990208007435312,
+     "lesion_inmediata": 0.9996656295224632,
+     "lesion_recuperada": 0.9999082240148812
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6316915479194655,
+     "margen": 0.1714279121737561,
+     "continuidad_1000": 0.9996656295224632,
+     "continuidad_3000": 0.9990208007435312,
+     "lesion_inmediata": 0.9996656295224632,
+     "lesion_recuperada": 0.9999082240148812
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6316915479194655,
+     "margen": 0.1714279121737561,
+     "continuidad_1000": 0.9996656295224632,
+     "continuidad_3000": 0.9990208007435312,
+     "lesion_inmediata": 0.9996656295224632,
+     "lesion_recuperada": 0.9999082240148812
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9211252015428937,
+     "margen": 0.043951777063637364,
+     "continuidad_1000": 0.9974518724695699,
+     "continuidad_3000": 0.9374919602920585,
+     "lesion_inmediata": 0.8926955896779928,
+     "lesion_recuperada": 0.9740489411570934
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3163529681204231,
+     "margen": 0.37716142208830816,
+     "continuidad_1000": 0.948461741344794,
+     "continuidad_3000": 0.6077504137683076,
+     "lesion_inmediata": 0.7994499130833289,
+     "lesion_recuperada": 0.9257034853108229
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5487469956757965,
+     "margen": 0.24449548363047932,
+     "continuidad_1000": 0.9767670644266832,
+     "continuidad_3000": 0.7825852590849881,
+     "lesion_inmediata": 0.8268318060058334,
+     "lesion_recuperada": 0.9614963291791324
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8810266171864406,
+     "margen": 0.05988151705235406,
+     "continuidad_1000": 0.9961805874319715,
+     "continuidad_3000": 0.9561172282347812,
+     "lesion_inmediata": 0.8730240121714549,
+     "lesion_recuperada": 0.9702517393081619
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.38699978061719903,
+     "margen": 0.2904258331428299,
+     "continuidad_1000": 0.9628404064026429,
+     "continuidad_3000": 0.7578908510942531,
+     "lesion_inmediata": 0.7749088425952344,
+     "lesion_recuperada": 0.9212704652136106
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5700226649223138,
+     "margen": 0.2115412172118912,
+     "continuidad_1000": 0.982021634359371,
+     "continuidad_3000": 0.873307650176692,
+     "lesion_inmediata": 0.8069428793941106,
+     "lesion_recuperada": 0.9526002188899708
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7562110181220277,
+     "margen": 0.15858663839653955,
+     "continuidad_1000": 0.9998574827702648,
+     "continuidad_3000": 0.9994963786114592,
+     "lesion_inmediata": 0.9998574827702648,
+     "lesion_recuperada": 0.9999534250212325
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7562110181220277,
+     "margen": 0.15858663839653955,
+     "continuidad_1000": 0.9998574827702648,
+     "continuidad_3000": 0.9994963786114592,
+     "lesion_inmediata": 0.9998574827702648,
+     "lesion_recuperada": 0.9999534250212325
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7562110181220277,
+     "margen": 0.15858663839653955,
+     "continuidad_1000": 0.9998574827702648,
+     "continuidad_3000": 0.9994963786114592,
+     "lesion_inmediata": 0.9998574827702648,
+     "lesion_recuperada": 0.9999534250212325
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9330044931291575,
+     "margen": 0.03909781250428451,
+     "continuidad_1000": 0.9981185436900067,
+     "continuidad_3000": 0.977948109711185,
+     "lesion_inmediata": 0.9072294179106167,
+     "lesion_recuperada": 0.9950494494025541
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4867663820116469,
+     "margen": 0.28335293893716856,
+     "continuidad_1000": 0.9903293283807955,
+     "continuidad_3000": 0.7514675289110996,
+     "lesion_inmediata": 0.8836460798621842,
+     "lesion_recuperada": 0.9122785008310567
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6887561501255941,
+     "margen": 0.17614246778420287,
+     "continuidad_1000": 0.9931214278194616,
+     "continuidad_3000": 0.8722590849843627,
+     "lesion_inmediata": 0.9028744455796671,
+     "lesion_recuperada": 0.9710359748119419
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8312057797130222,
+     "margen": 0.10562202574571501,
+     "continuidad_1000": 0.9980861731590428,
+     "continuidad_3000": 0.9846879902580922,
+     "lesion_inmediata": 0.9083043752333985,
+     "lesion_recuperada": 0.9943946956883574
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37190423809829193,
+     "margen": 0.38234650004167525,
+     "continuidad_1000": 0.9944111728022221,
+     "continuidad_3000": 0.8709701889094377,
+     "lesion_inmediata": 0.871910221196564,
+     "lesion_recuperada": 0.957846305305217
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5539327633589243,
+     "margen": 0.26954398071239516,
+     "continuidad_1000": 0.9956009104176123,
+     "continuidad_3000": 0.9399870188431785,
+     "lesion_inmediata": 0.8991736579100578,
+     "lesion_recuperada": 0.9845612593159546
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6502822429855505,
+     "margen": 0.18707214440412856,
+     "continuidad_1000": 0.999754466705745,
+     "continuidad_3000": 0.9996152807412023,
+     "lesion_inmediata": 0.999754466705745,
+     "lesion_recuperada": 0.9997472430239073
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6502822429855505,
+     "margen": 0.18707214440412856,
+     "continuidad_1000": 0.999754466705745,
+     "continuidad_3000": 0.9996152807412023,
+     "lesion_inmediata": 0.999754466705745,
+     "lesion_recuperada": 0.9997472430239073
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6502822429855505,
+     "margen": 0.18707214440412856,
+     "continuidad_1000": 0.999754466705745,
+     "continuidad_3000": 0.9996152807412023,
+     "lesion_inmediata": 0.999754466705745,
+     "lesion_recuperada": 0.9997472430239073
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9320642932488494,
+     "margen": 0.030599255365407658,
+     "continuidad_1000": 0.9977052380142132,
+     "continuidad_3000": 0.8900473792562119,
+     "lesion_inmediata": 0.9282033349522224,
+     "lesion_recuperada": 0.9940951751237636
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.21527003470290992,
+     "margen": 0.3024870265510726,
+     "continuidad_1000": 0.9814656106917021,
+     "continuidad_3000": 0.1456383843819376,
+     "lesion_inmediata": 0.7378833533330865,
+     "lesion_recuperada": 0.879060968448577
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4487093709810147,
+     "margen": 0.21921483199439115,
+     "continuidad_1000": 0.9864502365131488,
+     "continuidad_3000": 0.42301936665551026,
+     "lesion_inmediata": 0.8158974481170747,
+     "lesion_recuperada": 0.9544052282128189
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8558567715436513,
+     "margen": 0.0794943121579068,
+     "continuidad_1000": 0.996135113912281,
+     "continuidad_3000": 0.8370446968643647,
+     "lesion_inmediata": 0.8827221355148233,
+     "lesion_recuperada": 0.9805144020567087
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.13981587536123988,
+     "margen": 0.4808437626331969,
+     "continuidad_1000": 0.983137051968682,
+     "continuidad_3000": 0.3727846725810891,
+     "lesion_inmediata": 0.6278659153287504,
+     "lesion_recuperada": 0.9588133371152706
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.37256161399218646,
+     "margen": 0.35402840116975526,
+     "continuidad_1000": 0.9875278248970715,
+     "continuidad_3000": 0.5180870947000793,
+     "lesion_inmediata": 0.7133556102210928,
+     "lesion_recuperada": 0.9709738765096344
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6614612746263481,
+     "margen": 0.20660665233663159,
+     "continuidad_1000": 0.999765282635024,
+     "continuidad_3000": 0.9995279502601582,
+     "lesion_inmediata": 0.999765282635024,
+     "lesion_recuperada": 0.9999546757444175
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6614612746263481,
+     "margen": 0.20660665233663159,
+     "continuidad_1000": 0.999765282635024,
+     "continuidad_3000": 0.9995279502601582,
+     "lesion_inmediata": 0.999765282635024,
+     "lesion_recuperada": 0.9999546757444175
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6614612746263481,
+     "margen": 0.20660665233663159,
+     "continuidad_1000": 0.999765282635024,
+     "continuidad_3000": 0.9995279502601582,
+     "lesion_inmediata": 0.999765282635024,
+     "lesion_recuperada": 0.9999546757444175
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.809457238272088,
+     "margen": 0.05989058129370036,
+     "continuidad_1000": 0.9942660547715315,
+     "continuidad_3000": 0.7811037024623717,
+     "lesion_inmediata": 0.7980052941068524,
+     "lesion_recuperada": 0.9867773327956515
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.15177935582307217,
+     "margen": 0.27134781280882864,
+     "continuidad_1000": 0.9838122547793988,
+     "continuidad_3000": 0.35772204548598224,
+     "lesion_inmediata": 0.7469905355280492,
+     "lesion_recuperada": 0.9330472090829348
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.27493035912715746,
+     "margen": 0.2348661703339466,
+     "continuidad_1000": 0.9844323444472112,
+     "continuidad_3000": 0.45182083103787746,
+     "lesion_inmediata": 0.699209573145406,
+     "lesion_recuperada": 0.9641560703153987
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6819789122276918,
+     "margen": 0.18744686172553118,
+     "continuidad_1000": 0.993159726025375,
+     "continuidad_3000": 0.7638486052991261,
+     "lesion_inmediata": 0.8125966959445566,
+     "lesion_recuperada": 0.9843587391941124
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.11146052524421486,
+     "margen": 0.5242933908716813,
+     "continuidad_1000": 0.9854555085820887,
+     "continuidad_3000": 0.5400976692750571,
+     "lesion_inmediata": 0.8346113954173381,
+     "lesion_recuperada": 0.9485562856479283
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20982327848992588,
+     "margen": 0.47298657160118623,
+     "continuidad_1000": 0.9862871240371698,
+     "continuidad_3000": 0.585191260415274,
+     "lesion_inmediata": 0.7946690148593946,
+     "lesion_recuperada": 0.9693348534644756
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49523210046774885,
+     "margen": 0.22934541669759242,
+     "continuidad_1000": 0.9997464374069104,
+     "continuidad_3000": 0.9988949138609314,
+     "lesion_inmediata": 0.9997464374069104,
+     "lesion_recuperada": 0.9996806148213707
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49523210046774885,
+     "margen": 0.22934541669759242,
+     "continuidad_1000": 0.9997464374069104,
+     "continuidad_3000": 0.9988949138609314,
+     "lesion_inmediata": 0.9997464374069104,
+     "lesion_recuperada": 0.9996806148213707
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49523210046774885,
+     "margen": 0.22934541669759242,
+     "continuidad_1000": 0.9997464374069104,
+     "continuidad_3000": 0.9988949138609314,
+     "lesion_inmediata": 0.9997464374069104,
+     "lesion_recuperada": 0.9996806148213707
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9569877934154116,
+     "margen": 0.026646618808224647,
+     "continuidad_1000": 0.9975275055360385,
+     "continuidad_3000": 0.9339612331497883,
+     "lesion_inmediata": 0.9268109787103819,
+     "lesion_recuperada": 0.9941356312568218
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3740361765497792,
+     "margen": 0.42028204064801916,
+     "continuidad_1000": 0.9639033146897401,
+     "continuidad_3000": 0.31043291710486093,
+     "lesion_inmediata": 0.7974464289774756,
+     "lesion_recuperada": 0.9286325608725204
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4817341964024506,
+     "margen": 0.3556477257925854,
+     "continuidad_1000": 0.9761021973770845,
+     "continuidad_3000": 0.5102998756102941,
+     "lesion_inmediata": 0.8178823399973489,
+     "lesion_recuperada": 0.9556509779946886
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9030547703014736,
+     "margen": 0.04832338002526254,
+     "continuidad_1000": 0.9976941571033198,
+     "continuidad_3000": 0.8849905669563354,
+     "lesion_inmediata": 0.8777551928652083,
+     "lesion_recuperada": 0.990888928224531
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.519404321987252,
+     "margen": 0.2933582914503045,
+     "continuidad_1000": 0.9881257019251143,
+     "continuidad_3000": 0.4743668915016242,
+     "lesion_inmediata": 0.7856328353914982,
+     "lesion_recuperada": 0.9619982915621964
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5760297548850641,
+     "margen": 0.24415470021000407,
+     "continuidad_1000": 0.992141379252454,
+     "continuidad_3000": 0.5734305664908089,
+     "lesion_inmediata": 0.7656462796296801,
+     "lesion_recuperada": 0.9727105679598068
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7363035700367958,
+     "margen": 0.14942409397491002,
+     "continuidad_1000": 0.9999069479433068,
+     "continuidad_3000": 0.9995835806448851,
+     "lesion_inmediata": 0.9999069479433068,
+     "lesion_recuperada": 0.9999550512797208
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7363035700367958,
+     "margen": 0.14942409397491002,
+     "continuidad_1000": 0.9999069479433068,
+     "continuidad_3000": 0.9995835806448851,
+     "lesion_inmediata": 0.9999069479433068,
+     "lesion_recuperada": 0.9999550512797208
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7363035700367958,
+     "margen": 0.14942409397491002,
+     "continuidad_1000": 0.9999069479433068,
+     "continuidad_3000": 0.9995835806448851,
+     "lesion_inmediata": 0.9999069479433068,
+     "lesion_recuperada": 0.9999550512797208
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8907147049413003,
+     "margen": 0.04599299358530166,
+     "continuidad_1000": 0.9974538886162937,
+     "continuidad_3000": 0.8008830117606524,
+     "lesion_inmediata": 0.9097900026389589,
+     "lesion_recuperada": 0.9944437477860181
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.14423539116162465,
+     "margen": 0.3759189006363694,
+     "continuidad_1000": 0.9712622816374011,
+     "continuidad_3000": 0.31851554318673214,
+     "lesion_inmediata": 0.7762577563098264,
+     "lesion_recuperada": 0.8498993567476213
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3561773015257802,
+     "margen": 0.2733846704439546,
+     "continuidad_1000": 0.9797611568887574,
+     "continuidad_3000": 0.44141934992046866,
+     "lesion_inmediata": 0.8241219407164858,
+     "lesion_recuperada": 0.9315595806107648
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7811113225386909,
+     "margen": 0.11263945218845062,
+     "continuidad_1000": 0.9961139511500029,
+     "continuidad_3000": 0.7455807044015844,
+     "lesion_inmediata": 0.9116964997072503,
+     "lesion_recuperada": 0.992039337707464
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.25041880678499895,
+     "margen": 0.419954285945846,
+     "continuidad_1000": 0.9788393222539135,
+     "continuidad_3000": 0.41160292793298675,
+     "lesion_inmediata": 0.849351335364116,
+     "lesion_recuperada": 0.9170086487294306
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.35440176360834025,
+     "margen": 0.36023151509123297,
+     "continuidad_1000": 0.9834043762569832,
+     "continuidad_3000": 0.5013756434800409,
+     "lesion_inmediata": 0.874980763631397,
+     "lesion_recuperada": 0.964014558880301
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48110009993637365,
+     "margen": 0.2572477604890817,
+     "continuidad_1000": 0.9998045622623465,
+     "continuidad_3000": 0.9990453860653575,
+     "lesion_inmediata": 0.9998045622623465,
+     "lesion_recuperada": 0.9999405627174233
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48110009993637365,
+     "margen": 0.2572477604890817,
+     "continuidad_1000": 0.9998045622623465,
+     "continuidad_3000": 0.9990453860653575,
+     "lesion_inmediata": 0.9998045622623465,
+     "lesion_recuperada": 0.9999405627174233
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48110009993637365,
+     "margen": 0.2572477604890817,
+     "continuidad_1000": 0.9998045622623465,
+     "continuidad_3000": 0.9990453860653575,
+     "lesion_inmediata": 0.9998045622623465,
+     "lesion_recuperada": 0.9999405627174233
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.92670723975252,
+     "margen": 0.04518911505662202,
+     "continuidad_1000": 0.9975590706067258,
+     "continuidad_3000": 0.9447872629308552,
+     "lesion_inmediata": 0.9213076270962494,
+     "lesion_recuperada": 0.9864614435698064
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.23392790338024352,
+     "margen": 0.49810178891237133,
+     "continuidad_1000": 0.9727305648695704,
+     "continuidad_3000": 0.3601907993066875,
+     "lesion_inmediata": 0.8815336204300112,
+     "lesion_recuperada": 0.8642897903242036
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4938983049753662,
+     "margen": 0.3156257271957554,
+     "continuidad_1000": 0.9824772390650757,
+     "continuidad_3000": 0.643394358256759,
+     "lesion_inmediata": 0.9003245731096684,
+     "lesion_recuperada": 0.9454902965895795
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8195360632976479,
+     "margen": 0.09544415545535756,
+     "continuidad_1000": 0.9963838373266793,
+     "continuidad_3000": 0.9160356768442672,
+     "lesion_inmediata": 0.9279497613778895,
+     "lesion_recuperada": 0.9803720094109797
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.18502523703232407,
+     "margen": 0.4951177629321619,
+     "continuidad_1000": 0.9868645140680831,
+     "continuidad_3000": 0.5966523001778791,
+     "lesion_inmediata": 0.8453983832585698,
+     "lesion_recuperada": 0.9310405148682817
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4175884857775929,
+     "margen": 0.3408965123218744,
+     "continuidad_1000": 0.9900350774430997,
+     "continuidad_3000": 0.7466647830410672,
+     "lesion_inmediata": 0.8884120469939133,
+     "lesion_recuperada": 0.9635556712595262
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5669157110216189,
+     "margen": 0.27411163272072936,
+     "continuidad_1000": 0.9996868021436348,
+     "continuidad_3000": 0.9992549313551039,
+     "lesion_inmediata": 0.9996868021436348,
+     "lesion_recuperada": 0.9999635484792813
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5669157110216189,
+     "margen": 0.27411163272072936,
+     "continuidad_1000": 0.9996868021436348,
+     "continuidad_3000": 0.9992549313551039,
+     "lesion_inmediata": 0.9996868021436348,
+     "lesion_recuperada": 0.9999635484792813
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5669157110216189,
+     "margen": 0.27411163272072936,
+     "continuidad_1000": 0.9996868021436348,
+     "continuidad_3000": 0.9992549313551039,
+     "lesion_inmediata": 0.9996868021436348,
+     "lesion_recuperada": 0.9999635484792813
+    }
+   }
+  },
+  {
+   "estructural": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.9003068010065838,
+     "margen": 0.050503110390277016,
+     "continuidad_1000": 0.9971278784319156,
+     "continuidad_3000": 0.9466923890609191,
+     "lesion_inmediata": 0.9108164118710739,
+     "lesion_recuperada": 0.9978588915971693
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.20449564404126608,
+     "margen": 0.31694753772724127,
+     "continuidad_1000": 0.9785221770566612,
+     "continuidad_3000": 0.5850703217629915,
+     "lesion_inmediata": 0.7954514359176352,
+     "lesion_recuperada": 0.9006904260016403
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.412675567256928,
+     "margen": 0.2360093264309837,
+     "continuidad_1000": 0.9834639378328508,
+     "continuidad_3000": 0.7615248672155385,
+     "lesion_inmediata": 0.8181601836813007,
+     "lesion_recuperada": 0.9628213439320983
+    }
+   },
+   "sin_tope_de_peso": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7840920160826473,
+     "margen": 0.11358468297763541,
+     "continuidad_1000": 0.9957634061652718,
+     "continuidad_3000": 0.9606224919311431,
+     "lesion_inmediata": 0.838795939636617,
+     "lesion_recuperada": 0.9907075478994313
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.21920296290310903,
+     "margen": 0.43797131840144354,
+     "continuidad_1000": 0.9907442107136223,
+     "continuidad_3000": 0.8036004002046071,
+     "lesion_inmediata": 0.693207569580121,
+     "lesion_recuperada": 0.9473516285194225
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36119885208324154,
+     "margen": 0.34205324376101665,
+     "continuidad_1000": 0.9915367322436962,
+     "continuidad_3000": 0.8915328831483266,
+     "lesion_inmediata": 0.7025893057353843,
+     "lesion_recuperada": 0.9739195315418927
+    }
+   },
+   "constitucion": {
+    "peso": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.52560368125023,
+     "margen": 0.2400400767510941,
+     "continuidad_1000": 0.999701267234616,
+     "continuidad_3000": 0.9995465456899528,
+     "lesion_inmediata": 0.999701267234616,
+     "lesion_recuperada": 0.9998220146999971
+    },
+    "distintivo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.52560368125023,
+     "margen": 0.2400400767510941,
+     "continuidad_1000": 0.999701267234616,
+     "continuidad_3000": 0.9995465456899528,
+     "lesion_inmediata": 0.999701267234616,
+     "lesion_recuperada": 0.9998220146999971
+    },
+    "combinado": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.52560368125023,
+     "margen": 0.2400400767510941,
+     "continuidad_1000": 0.999701267234616,
+     "continuidad_3000": 0.9995465456899528,
+     "lesion_inmediata": 0.999701267234616,
+     "lesion_recuperada": 0.9998220146999971
+    }
+   }
+  }
+ ],
+ "decision": {
+  "C1_distintivo": {
+   "pasa": true,
+   "diferencia_margen": 0.06460471756577345,
+   "ic95": [
+    0.03799732182159124,
+    0.09223579904318475
+   ],
+   "aciertos": 0.9944444444444446
+  },
+  "C2_se_mantiene": {
+   "pasa": true,
+   "continuidad_1000": 0.9775241035516137,
+   "lesion_recuperada": 0.9543362538738356
+  },
+  "hipotesis_las_dos_cosas": true
+ }
+}

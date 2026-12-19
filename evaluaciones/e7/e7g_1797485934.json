@@ -1,0 +1,2130 @@
+{
+ "semillas": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605,
+  606,
+  607,
+  608,
+  609,
+  610,
+  611,
+  612,
+  613,
+  614,
+  615,
+  616,
+  617,
+  618,
+  619,
+  620,
+  621,
+  622,
+  623,
+  624,
+  625,
+  626,
+  627,
+  628,
+  629
+ ],
+ "por_mundo": [
+  {
+   "temas_de_supervivencia": [
+    0,
+    4,
+    6,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.2988438031588203,
+     "margen": 0.1430811539128685,
+     "continuidad_1000": 0.8932055502179491,
+     "recuperada": 0.9049138422646966
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3150310138546447,
+     "margen": 0.25236395034669135,
+     "continuidad_1000": 0.9505187022681302,
+     "recuperada": 0.9598615364371833
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.29782400329956266,
+     "margen": 0.23768695272686244,
+     "continuidad_1000": 0.8821402483630357,
+     "recuperada": 0.9249326428317755
+    },
+    "puentes": {
+     "puentes_final": 3.0,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 10.833333333333334,
+     "espurios_nacidos": 8.333333333333334,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6888639884785459,
+     "margen": 0.1758994722114939,
+     "continuidad_1000": 0.9999905420085041,
+     "recuperada": 0.9999999996698511
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    6,
+    7,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4405507967206775,
+     "margen": 0.2740476591643146,
+     "continuidad_1000": 0.9674636113273141,
+     "recuperada": 0.9141161076903055
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.5,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6322144470084304,
+     "margen": 0.13111686431482467,
+     "continuidad_1000": 0.9811344603205635,
+     "recuperada": 0.9768001593113657
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.5,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3971490392594398,
+     "margen": 0.25646471266607973,
+     "continuidad_1000": 0.9530855578893473,
+     "recuperada": 0.8612848310754536
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 4.166666666666667,
+     "recall_final": 0.0,
+     "puentes_nacidos": 12.666666666666666,
+     "espurios_nacidos": 9.333333333333334,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7117858099855253,
+     "margen": 0.15651770900353687,
+     "continuidad_1000": 0.9999871146352325,
+     "recuperada": 0.999994303919205
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    7,
+    8,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6974054145065717,
+     "margen": 0.0876636890813416,
+     "continuidad_1000": 0.9533654634083879,
+     "recuperada": 0.9438630514330084
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.0,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.625
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.869185822666178,
+     "margen": 0.038062532528948166,
+     "continuidad_1000": 0.9763640756861625,
+     "recuperada": 0.9752397556660637
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.0,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.625
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6360966905483392,
+     "margen": 0.17579214421177905,
+     "continuidad_1000": 0.9550240018980993,
+     "recuperada": 0.928224126255182
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.0,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.593643423752059,
+     "margen": 0.23445111646790298,
+     "continuidad_1000": 0.9999889237221934,
+     "recuperada": 0.9999999999564312
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    2,
+    3,
+    7,
+    9
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.659435535534627,
+     "margen": 0.05024169247069312,
+     "continuidad_1000": 0.9065917019452598,
+     "recuperada": 0.9208215575201257
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5166061612607088,
+     "margen": 0.13390230364814484,
+     "continuidad_1000": 0.9382723434035937,
+     "recuperada": 0.9506090022632652
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 3.1666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3899149014618961,
+     "margen": 0.19522263813062132,
+     "continuidad_1000": 0.8803130326571385,
+     "recuperada": 0.8872405394449693
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 3.8333333333333335,
+     "recall_final": 0.0,
+     "puentes_nacidos": 14.333333333333334,
+     "espurios_nacidos": 12.0,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6507809913529847,
+     "margen": 0.18585406049696485,
+     "continuidad_1000": 0.999990134614437,
+     "recuperada": 0.99999999981256
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    7,
+    9,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.34347476513336284,
+     "margen": 0.2781938146029328,
+     "continuidad_1000": 0.943194656878786,
+     "recuperada": 0.9022182449541104
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5660995375165674,
+     "margen": 0.10189106440659035,
+     "continuidad_1000": 0.97902686301491,
+     "recuperada": 0.9656414897549263
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4303333266736428,
+     "margen": 0.27077051829139515,
+     "continuidad_1000": 0.9613251820756626,
+     "recuperada": 0.9017225674298738
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.25,
+     "puentes_nacidos": 7.5,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7210371676128534,
+     "margen": 0.1384372440999437,
+     "continuidad_1000": 0.9999950198224196,
+     "recuperada": 0.9999999999215111
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    2,
+    8,
+    9
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5894362988939278,
+     "margen": 0.18997932374949944,
+     "continuidad_1000": 0.9587281434874799,
+     "recuperada": 0.9365360907265589
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.7513364370937972,
+     "margen": 0.08963535773281985,
+     "continuidad_1000": 0.9675672651683692,
+     "recuperada": 0.9548774899417563
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.6666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.6892048261918866,
+     "margen": 0.07916292004611473,
+     "continuidad_1000": 0.9119946887216922,
+     "recuperada": 0.9504996317729103
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 9.0,
+     "espurios_nacidos": 6.166666666666667,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5111363886312392,
+     "margen": 0.3201994201127728,
+     "continuidad_1000": 0.999981431667524,
+     "recuperada": 0.9999676565176306
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    4,
+    8,
+    9,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43051272924309,
+     "margen": 0.3059135841798814,
+     "continuidad_1000": 0.9212127033561822,
+     "recuperada": 0.8035712604748527
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 7.0,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6501602857294121,
+     "margen": 0.1067960258196589,
+     "continuidad_1000": 0.9627340944041508,
+     "recuperada": 0.9374188116618392
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4583333333333333,
+     "puentes_nacidos": 7.0,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4181886118999916,
+     "margen": 0.3195035374058535,
+     "continuidad_1000": 0.9587955444156447,
+     "recuperada": 0.8575312423610894
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 4.166666666666667,
+     "recall_final": 0.125,
+     "puentes_nacidos": 9.666666666666666,
+     "espurios_nacidos": 6.166666666666667,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7002593406016504,
+     "margen": 0.15518600798550486,
+     "continuidad_1000": 0.9999891322564145,
+     "recuperada": 0.9999999966596884
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    5,
+    10,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2968028148255584,
+     "margen": 0.17750573516276402,
+     "continuidad_1000": 0.9769893410472901,
+     "recuperada": 0.8238768499764709
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 2.0,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5103144647446298,
+     "margen": 0.26780855267203924,
+     "continuidad_1000": 0.9705749156083466,
+     "recuperada": 0.9136666144574671
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 2.0,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5028302130416774,
+     "margen": 0.1687174578073192,
+     "continuidad_1000": 0.9559325148017607,
+     "recuperada": 0.889303678775106
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 3.6666666666666665,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 9.166666666666666,
+     "espurios_nacidos": 6.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5791701212694413,
+     "margen": 0.20230351624557055,
+     "continuidad_1000": 0.9999819609297141,
+     "recuperada": 0.9999995504075861
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    2,
+    4,
+    9
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4467387039109951,
+     "margen": 0.28821127063600366,
+     "continuidad_1000": 0.9669907572243259,
+     "recuperada": 0.950730983542488
+    },
+    "puentes": {
+     "puentes_final": 5.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.75,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6730514020244142,
+     "margen": 0.14339667244997378,
+     "continuidad_1000": 0.9810043044321267,
+     "recuperada": 0.9853671065522644
+    },
+    "puentes": {
+     "puentes_final": 5.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.75,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4126178415414735,
+     "margen": 0.3452377514550982,
+     "continuidad_1000": 0.9659619156426548,
+     "recuperada": 0.9460795683017623
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 3.8333333333333335,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6464334090799829,
+     "margen": 0.1741248782698667,
+     "continuidad_1000": 0.9999697787909806,
+     "recuperada": 0.9999980623867325
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    2,
+    5,
+    7
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3807644360221605,
+     "margen": 0.29631895769571837,
+     "continuidad_1000": 0.9525981326023026,
+     "recuperada": 0.932445692758835
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.0,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.39926404047537656,
+     "margen": 0.043090352517756426,
+     "continuidad_1000": 0.9291819564828465,
+     "recuperada": 0.9768508799025527
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.0,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.48865390853004365,
+     "margen": 0.16907116663273114,
+     "continuidad_1000": 0.918049490872992,
+     "recuperada": 0.8817153666828205
+    },
+    "puentes": {
+     "puentes_final": 3.3333333333333335,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 12.166666666666666,
+     "espurios_nacidos": 9.833333333333334,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6310351023932358,
+     "margen": 0.23906583813725324,
+     "continuidad_1000": 0.9999959357299709,
+     "recuperada": 0.9999999749143237
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.21784259369595366,
+     "margen": 0.35748559827815135,
+     "continuidad_1000": 0.9549628219399722,
+     "recuperada": 0.9184859147744149
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3621413952279713,
+     "margen": 0.2166519149853506,
+     "continuidad_1000": 0.9250808361805664,
+     "recuperada": 0.954476318579383
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36869200268246877,
+     "margen": 0.3437066601664944,
+     "continuidad_1000": 0.9211077220429579,
+     "recuperada": 0.8581567325573571
+    },
+    "puentes": {
+     "puentes_final": 3.6666666666666665,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.20833333333333334,
+     "puentes_nacidos": 8.0,
+     "espurios_nacidos": 5.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.535819495187942,
+     "margen": 0.2882117022350512,
+     "continuidad_1000": 0.9999707696278844,
+     "recuperada": 0.9999999998354853
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.35620384588462145,
+     "margen": 0.30858301756310536,
+     "continuidad_1000": 0.9704379959161392,
+     "recuperada": 0.9533882308486729
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.3562783878985048,
+     "margen": 0.20603407717989475,
+     "continuidad_1000": 0.9712501573724968,
+     "recuperada": 0.9367715520891395
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.3333333333333335,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3451217750544167,
+     "margen": 0.28495404365276417,
+     "continuidad_1000": 0.9463929546662576,
+     "recuperada": 0.9407976595898626
+    },
+    "puentes": {
+     "puentes_final": 3.5,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 5.333333333333333,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5429587082309336,
+     "margen": 0.33357964007292756,
+     "continuidad_1000": 0.9999879882356651,
+     "recuperada": 0.9999958402090231
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    6,
+    7,
+    9,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.20362949547757359,
+     "margen": 0.3309905792424895,
+     "continuidad_1000": 0.9737833398042349,
+     "recuperada": 0.9149586857707797
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.0,
+     "espurios_nacidos": 1.3333333333333333,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.33212658075042695,
+     "margen": 0.1338051396914171,
+     "continuidad_1000": 0.9715110738660244,
+     "recuperada": 0.9557035720457622
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.3333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 4.0,
+     "espurios_nacidos": 1.3333333333333333,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.28666325351707034,
+     "margen": 0.2908686836738938,
+     "continuidad_1000": 0.9617185016874171,
+     "recuperada": 0.8043254174829801
+    },
+    "puentes": {
+     "puentes_final": 3.3333333333333335,
+     "espurios_final": 2.5,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 5.166666666666667,
+     "recall_nacidos": 0.7916666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5157639518478576,
+     "margen": 0.2960172328047931,
+     "continuidad_1000": 0.9999796335970662,
+     "recuperada": 0.9999949635184798
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5713928067720769,
+     "margen": 0.15449437056423707,
+     "continuidad_1000": 0.8784960958547771,
+     "recuperada": 0.910316647774137
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.375,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.4166666666666667
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.5,
+     "similitud_entre_agentes": 0.8719851550542618,
+     "margen": -0.005110444208696237,
+     "continuidad_1000": 0.9286761891930979,
+     "recuperada": 0.9681821926964099
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.375,
+     "puentes_nacidos": 6.166666666666667,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.4166666666666667
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5544129640820774,
+     "margen": 0.22615892299523432,
+     "continuidad_1000": 0.9092864495136532,
+     "recuperada": 0.943397961329572
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.20833333333333334,
+     "puentes_nacidos": 9.333333333333334,
+     "espurios_nacidos": 7.5,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6518575657447788,
+     "margen": 0.1882440853712162,
+     "continuidad_1000": 0.9999885994046912,
+     "recuperada": 0.9999811957640238
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    5,
+    9,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.42227508144476583,
+     "margen": 0.19907713568982724,
+     "continuidad_1000": 0.8955568815630719,
+     "recuperada": 0.8265352013606423
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.0,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6273740829236657,
+     "margen": 0.07448956733000289,
+     "continuidad_1000": 0.940825288068329,
+     "recuperada": 0.9014169837902536
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.0,
+     "recall_final": 0.625,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.40127989865417757,
+     "margen": 0.24571444021518266,
+     "continuidad_1000": 0.9288385608765782,
+     "recuperada": 0.8689270663159906
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.6666666666666665,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6232629789014148,
+     "margen": 0.21774463904034747,
+     "continuidad_1000": 0.999990488437601,
+     "recuperada": 0.9999777468221666
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    3,
+    6,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3912357673187578,
+     "margen": 0.29275513150779103,
+     "continuidad_1000": 0.9319163128031561,
+     "recuperada": 0.9230972943026922
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7264845480233958,
+     "margen": 0.10678183799164835,
+     "continuidad_1000": 0.969614322577597,
+     "recuperada": 0.9893023969561945
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.491938054486266,
+     "margen": 0.1690403412282743,
+     "continuidad_1000": 0.9295560803976611,
+     "recuperada": 0.9289526224324091
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 3.6666666666666665,
+     "recall_final": 0.16666666666666666,
+     "puentes_nacidos": 9.833333333333334,
+     "espurios_nacidos": 7.333333333333333,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6375841015761669,
+     "margen": 0.18831510970019413,
+     "continuidad_1000": 0.9999512559565208,
+     "recuperada": 0.9999338602771726
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.22651460354190037,
+     "margen": 0.25176347970613516,
+     "continuidad_1000": 0.8842208576289292,
+     "recuperada": 0.9369335495504751
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.44166603472554417,
+     "margen": 0.22473697442546378,
+     "continuidad_1000": 0.9217356771373012,
+     "recuperada": 0.9369778615357061
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.6666666666666666,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.8333333333333335,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.27889460395830856,
+     "margen": 0.2661918901389977,
+     "continuidad_1000": 0.8882942817370707,
+     "recuperada": 0.8561861503742466
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 3.0,
+     "recall_final": 0.20833333333333334,
+     "puentes_nacidos": 11.5,
+     "espurios_nacidos": 8.0,
+     "recall_nacidos": 0.75
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6581332959650145,
+     "margen": 0.20177644968965028,
+     "continuidad_1000": 0.9999911656442784,
+     "recuperada": 0.9999911656442784
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    4,
+    5,
+    8
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4680171504204323,
+     "margen": 0.218446186512254,
+     "continuidad_1000": 0.9621692607798348,
+     "recuperada": 0.9203188422272666
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5658716594274247,
+     "margen": 0.09351124928807726,
+     "continuidad_1000": 0.9409725951356674,
+     "recuperada": 0.8834834872607921
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.3333333333333335,
+     "recall_final": 0.5,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 4.166666666666667,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.38184714056838814,
+     "margen": 0.2290494079416979,
+     "continuidad_1000": 0.8497060174197713,
+     "recuperada": 0.8127214144321137
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 4.0,
+     "recall_final": 0.0,
+     "puentes_nacidos": 12.0,
+     "espurios_nacidos": 9.666666666666666,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6291041076647491,
+     "margen": 0.23149749730979577,
+     "continuidad_1000": 0.999930682115425,
+     "recuperada": 0.9999789936373848
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    2,
+    3,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6554875963365582,
+     "margen": 0.10911538316542481,
+     "continuidad_1000": 0.9562472146837524,
+     "recuperada": 0.9123384474321754
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.0,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.5
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5497979091263865,
+     "margen": 0.1685429097751098,
+     "continuidad_1000": 0.9750426157299859,
+     "recuperada": 0.9471535521826846
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.0,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.333333333333333,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.5
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6665396909467226,
+     "margen": 0.09216849383516397,
+     "continuidad_1000": 0.9422986375168216,
+     "recuperada": 0.8236757945033061
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 3.6666666666666665,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 11.333333333333334,
+     "espurios_nacidos": 9.0,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6187509096503636,
+     "margen": 0.21095769913507426,
+     "continuidad_1000": 0.9999926209969058,
+     "recuperada": 0.9999978885071138
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    3,
+    6,
+    8,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2630253247618413,
+     "margen": 0.2641091969283627,
+     "continuidad_1000": 0.9824878967628233,
+     "recuperada": 0.9135859998718115
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6473358592474466,
+     "margen": 0.11236638059893106,
+     "continuidad_1000": 0.9820683750593755,
+     "recuperada": 0.9604554262069723
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.625,
+     "puentes_nacidos": 6.5,
+     "espurios_nacidos": 3.5,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.25578191566414643,
+     "margen": 0.3619214020290767,
+     "continuidad_1000": 0.9480366287433464,
+     "recuperada": 0.8520421113913428
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 3.1666666666666665,
+     "recall_final": 0.20833333333333334,
+     "puentes_nacidos": 8.166666666666666,
+     "espurios_nacidos": 5.833333333333333,
+     "recall_nacidos": 0.5
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6307561091084434,
+     "margen": 0.19120611375079685,
+     "continuidad_1000": 0.99997606053878,
+     "recuperada": 0.9999999921394961
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    3,
+    5,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3407752461057256,
+     "margen": 0.2902393068053157,
+     "continuidad_1000": 0.9774939398629582,
+     "recuperada": 0.8733889286555921
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6815454609541508,
+     "margen": 0.11693477992096873,
+     "continuidad_1000": 0.9473795996672454,
+     "recuperada": 0.9364760780112166
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.6666666666666667,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 2.1666666666666665,
+     "recall_nacidos": 0.5833333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.31103405474495244,
+     "margen": 0.3531911373594449,
+     "continuidad_1000": 0.9715835864258681,
+     "recuperada": 0.8984399660830641
+    },
+    "puentes": {
+     "puentes_final": 3.8333333333333335,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.25,
+     "puentes_nacidos": 9.833333333333334,
+     "espurios_nacidos": 6.333333333333333,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5803197693163179,
+     "margen": 0.25987289658809304,
+     "continuidad_1000": 0.9999874470916249,
+     "recuperada": 0.9999999999727951
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    5,
+    6,
+    8,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.46852225212940474,
+     "margen": 0.28682003606551837,
+     "continuidad_1000": 0.9776758023512272,
+     "recuperada": 0.9430561230331982
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.75,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.75
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7284725588680098,
+     "margen": 0.10213942746462068,
+     "continuidad_1000": 0.9731317037912858,
+     "recuperada": 0.9298466348935165
+    },
+    "puentes": {
+     "puentes_final": 4.833333333333333,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.75,
+     "puentes_nacidos": 5.5,
+     "espurios_nacidos": 2.5,
+     "recall_nacidos": 0.75
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.47724849928016133,
+     "margen": 0.21377653772729585,
+     "continuidad_1000": 0.9591695455819226,
+     "recuperada": 0.9362606409529942
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.25,
+     "puentes_nacidos": 10.0,
+     "espurios_nacidos": 7.0,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7071661073070904,
+     "margen": 0.17180033805168585,
+     "continuidad_1000": 0.9999877284966779,
+     "recuperada": 0.9999999999621632
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    4,
+    5,
+    7
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4267008691806454,
+     "margen": 0.2217486271009976,
+     "continuidad_1000": 0.9145232721136343,
+     "recuperada": 0.9218444789722199
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.0,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.5
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.544385567278128,
+     "margen": 0.026274733302008302,
+     "continuidad_1000": 0.9798289765776144,
+     "recuperada": 0.9475758771155934
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 2.0,
+     "recall_final": 0.5,
+     "puentes_nacidos": 5.166666666666667,
+     "espurios_nacidos": 3.0,
+     "recall_nacidos": 0.5
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4654243537104029,
+     "margen": 0.09815852819048593,
+     "continuidad_1000": 0.8303732775602968,
+     "recuperada": 0.8786468603086376
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 3.8333333333333335,
+     "recall_final": 0.08333333333333333,
+     "puentes_nacidos": 11.166666666666666,
+     "espurios_nacidos": 8.666666666666666,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.632080458657089,
+     "margen": 0.21471047024529497,
+     "continuidad_1000": 0.9999693144400896,
+     "recuperada": 0.9999953129856172
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    2,
+    8,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.36710022240505663,
+     "margen": 0.23642320421360297,
+     "continuidad_1000": 0.906638890425751,
+     "recuperada": 0.8522623307545074
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5292283158322779,
+     "margen": 0.1362837846784306,
+     "continuidad_1000": 0.9408380176233518,
+     "recuperada": 0.9494430682137606
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.5,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 5.666666666666667,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 0.6666666666666666,
+     "similitud_entre_agentes": 0.5741435706803626,
+     "margen": 0.1537485189184072,
+     "continuidad_1000": 0.933142541616144,
+     "recuperada": 0.9196687067315392
+    },
+    "puentes": {
+     "puentes_final": 3.5,
+     "espurios_final": 3.0,
+     "recall_final": 0.125,
+     "puentes_nacidos": 11.0,
+     "espurios_nacidos": 8.333333333333334,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5835368436865982,
+     "margen": 0.2559909091987234,
+     "continuidad_1000": 0.9999903113236085,
+     "recuperada": 0.9999920454778503
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.43157425248624376,
+     "margen": 0.22025239934775823,
+     "continuidad_1000": 0.9646398003159707,
+     "recuperada": 0.9051664406742991
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5331834334401221,
+     "margen": 0.14670165345181366,
+     "continuidad_1000": 0.9448550899720093,
+     "recuperada": 0.9514224477942896
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 5.833333333333333,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4290786416378904,
+     "margen": 0.20050923533586137,
+     "continuidad_1000": 0.9232448042393764,
+     "recuperada": 0.8780126132203736
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 4.166666666666667,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 14.166666666666666,
+     "espurios_nacidos": 11.666666666666666,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.7146465414612166,
+     "margen": 0.1620339132225392,
+     "continuidad_1000": 0.9999870985786629,
+     "recuperada": 0.9999779286415184
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    1,
+    3,
+    4,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.23173782260541906,
+     "margen": 0.39310471859960133,
+     "continuidad_1000": 0.9050697221401962,
+     "recuperada": 0.9002766711559801
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.4843988180240899,
+     "margen": 0.15238590546894124,
+     "continuidad_1000": 0.913647395372482,
+     "recuperada": 0.9285321932559448
+    },
+    "puentes": {
+     "puentes_final": 4.666666666666667,
+     "espurios_final": 1.8333333333333333,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 2.0,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.3097666838398752,
+     "margen": 0.29847961277293594,
+     "continuidad_1000": 0.8776224321499391,
+     "recuperada": 0.7598699189462893
+    },
+    "puentes": {
+     "puentes_final": 2.8333333333333335,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.0,
+     "puentes_nacidos": 9.166666666666666,
+     "espurios_nacidos": 6.166666666666667,
+     "recall_nacidos": 0.75
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5769827428716144,
+     "margen": 0.27904923852735464,
+     "continuidad_1000": 0.9999767246628425,
+     "recuperada": 0.9999778831044637
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    2,
+    5,
+    6,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2762688894088603,
+     "margen": 0.3875590208776285,
+     "continuidad_1000": 0.9715150794172956,
+     "recuperada": 0.9208809977008466
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.5113379980325592,
+     "margen": 0.12212820467566525,
+     "continuidad_1000": 0.9180350789862843,
+     "recuperada": 0.9704499111987391
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5833333333333334,
+     "puentes_nacidos": 6.0,
+     "espurios_nacidos": 3.3333333333333335,
+     "recall_nacidos": 0.6666666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.2527975330562405,
+     "margen": 0.3522279078115129,
+     "continuidad_1000": 0.9323077506778659,
+     "recuperada": 0.8981335478422855
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 4.0,
+     "recall_final": 0.041666666666666664,
+     "puentes_nacidos": 10.0,
+     "espurios_nacidos": 7.333333333333333,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.5718378525810167,
+     "margen": 0.23277305477078444,
+     "continuidad_1000": 0.9999760750906854,
+     "recuperada": 0.999999690515395
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    2,
+    9,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4386777824936983,
+     "margen": 0.3013630591114194,
+     "continuidad_1000": 0.9579346021647296,
+     "recuperada": 0.9624473201459257
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 0.8333333333333334,
+     "similitud_entre_agentes": 0.515480539321016,
+     "margen": 0.17542206556532025,
+     "continuidad_1000": 0.9494199320138436,
+     "recuperada": 0.9460160903014159
+    },
+    "puentes": {
+     "puentes_final": 4.5,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.4166666666666667,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 4.5,
+     "recall_nacidos": 0.4583333333333333
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4025465173818263,
+     "margen": 0.3607098139464388,
+     "continuidad_1000": 0.9552829841309128,
+     "recuperada": 0.9535737895183315
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 3.8333333333333335,
+     "recall_final": 0.125,
+     "puentes_nacidos": 10.333333333333334,
+     "espurios_nacidos": 8.166666666666666,
+     "recall_nacidos": 0.5
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.49594645197483067,
+     "margen": 0.2718444558873801,
+     "continuidad_1000": 0.9999707566924112,
+     "recuperada": 0.9999564822844537
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    1,
+    5,
+    10
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.26580483947192723,
+     "margen": 0.28211964187182365,
+     "continuidad_1000": 0.9608486453239459,
+     "recuperada": 0.9651655113194683
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 1.8333333333333333,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.34833131933146616,
+     "margen": 0.16978694351773319,
+     "continuidad_1000": 0.9788341983450911,
+     "recuperada": 0.9854223365750524
+    },
+    "puentes": {
+     "puentes_final": 4.0,
+     "espurios_final": 1.1666666666666667,
+     "recall_final": 0.7083333333333334,
+     "puentes_nacidos": 4.666666666666667,
+     "espurios_nacidos": 1.8333333333333333,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.39772698368785986,
+     "margen": 0.23758045379878875,
+     "continuidad_1000": 0.9163612770981949,
+     "recuperada": 0.9112959788942882
+    },
+    "puentes": {
+     "puentes_final": 3.3333333333333335,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.125,
+     "puentes_nacidos": 8.5,
+     "espurios_nacidos": 5.666666666666667,
+     "recall_nacidos": 0.7083333333333334
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.4194526641023343,
+     "margen": 0.32537184828496796,
+     "continuidad_1000": 0.9999855068872797,
+     "recuperada": 0.9999855068872797
+    }
+   }
+  },
+  {
+   "temas_de_supervivencia": [
+    0,
+    3,
+    5,
+    11
+   ],
+   "referencia": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6603563310036695,
+     "margen": 0.15858795719458263,
+     "continuidad_1000": 0.9809886830928254,
+     "recuperada": 0.9480112689670039
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "peso_al_leer": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.8407456772665163,
+     "margen": 0.057605814114359145,
+     "continuidad_1000": 0.9890476686942947,
+     "recuperada": 0.9759326395012965
+    },
+    "puentes": {
+     "puentes_final": 4.333333333333333,
+     "espurios_final": 2.1666666666666665,
+     "recall_final": 0.5416666666666666,
+     "puentes_nacidos": 4.833333333333333,
+     "espurios_nacidos": 2.6666666666666665,
+     "recall_nacidos": 0.5416666666666666
+    }
+   },
+   "retencion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.6091808096251746,
+     "margen": 0.17737666991047008,
+     "continuidad_1000": 0.9775731378441734,
+     "recuperada": 0.9537451729658538
+    },
+    "puentes": {
+     "puentes_final": 4.166666666666667,
+     "espurios_final": 2.8333333333333335,
+     "recall_final": 0.3333333333333333,
+     "puentes_nacidos": 6.333333333333333,
+     "espurios_nacidos": 3.8333333333333335,
+     "recall_nacidos": 0.625
+    }
+   },
+   "constitucion": {
+    "yo": {
+     "aciertos": 1.0,
+     "similitud_entre_agentes": 0.602581101587973,
+     "margen": 0.1988125109624749,
+     "continuidad_1000": 0.9999670956108271,
+     "recuperada": 0.9999804596513974
+    }
+   }
+  }
+ ],
+ "decision": {
+  "retencion": {
+   "pasa": false,
+   "B_puentes": {
+    "pasa": false,
+    "diferencia_espurios": 1.1944444444444442,
+    "ic95": [
+     1.0000000000000002,
+     1.3833333333333333
+    ],
+    "caida_recall": 0.4208333333333333
+   },
+   "C1": {
+    "pasa": false,
+    "diferencia_margen": 0.01571044777141068,
+    "ic95": [
+     -0.019056759647541003,
+     0.04944704042749596
+    ],
+    "aciertos": 0.9666666666666667
+   },
+   "C2": {
+    "pasa": false,
+    "continuidad_1000": 0.9281506449754752,
+    "recuperada": 0.8901788106934593
+   }
+  },
+  "peso_al_leer": {
+   "pasa": false,
+   "B_puentes": {
+    "pasa": false,
+    "diferencia_espurios": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "caida_recall": 0.0
+   },
+   "C1": {
+    "pasa": false,
+    "diferencia_margen": -0.09521041574084826,
+    "ic95": [
+     -0.12167791178564337,
+     -0.0675553751299855
+    ],
+    "aciertos": 0.8833333333333331
+   },
+   "C2": {
+    "pasa": true,
+    "continuidad_1000": 0.9566057924051048,
+    "recuperada": 0.9517124488717601
+   }
+  }
+ }
+}
